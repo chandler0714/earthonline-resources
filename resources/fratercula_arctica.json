@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "fratercula_arctica",
+  "name": {
+    "zh": "北极海鹦（Fratercula arctica）",
+    "en": "Atlantic Puffin (Fratercula arctica)",
+    "fr": "Macareux moine (Fratercula arctica)",
+    "es": "Fratercula arctica",
+    "ja": "ニシツノメドリ（Fratercula arctica）",
+    "ko": "코뿔바다오리 (Fratercula arctica)"
+  },
+  "category": "biological",
+  "description": "北极海鹦（Fratercula arctica）属于 Alcidae，为飞行鸟类，在生态系统中属于消费者。文献记录其可能出现于远洋、海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Atlantic Puffin (Fratercula arctica) is a flying bird species in family Alcidae and functions as a consumer. Reference records associate this taxon with the open ocean and coastal intertidal zones; local occurrence and ecological links require independent verification.",
+    "fr": "Macareux moine (Fratercula arctica) est une espèce d’oiseau volant de la famille Alcidae, jouant un rôle de consommateur. Les données de référence l’associent au large océanique et les zones intertidales côtières ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Fratercula arctica es una especie de ave voladora de la familia Alcidae que actúa como consumidor. Los registros de referencia la asocian con el océano abierto y las zonas intermareales costeras; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ニシツノメドリ（Fratercula arctica）は Alcidae に属する飛翔性鳥類であり、生態系では消費者として位置づけられる。参照資料では外洋、沿岸潮間帯などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "코뿔바다오리 (Fratercula arctica)는 Alcidae에 속하는 비행성 조류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 외양, 연안 조간대 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具飞羽与喙部结构的恒温脊椎动物；野外观察须结合羽色、翼形、喙型与鸣声辨认。（分类归属：Animalia > Chordata > Aves > Charadriiformes > Alcidae）。"
+  },
+  "properties": [],
+  "formation": "卵生筑巢或地面孵卵繁殖，部分物种具有季节性迁徙习性。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别远洋、海岸潮间带生境中的消费者（Fratercula arctica）",
+    "记录 Fratercula arctica 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Fratercula arctica 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Fratercula arctica（Alcidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "双筒望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2481353",
+      "title": "GBIF Backbone Taxonomy: Fratercula arctica (Linnaeus, 1758)",
+      "locator": "Taxon key 2481353 (Fratercula arctica); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Aves > Charadriiformes > Alcidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Atlantic_puffin",
+      "title": "Wikipedia: Atlantic puffin",
+      "locator": "Summary and taxobox for Atlantic puffin (taxon Fratercula arctica).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q26685",
+      "title": "Wikidata: Fratercula arctica (Q26685)",
+      "locator": "Entity Q26685 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

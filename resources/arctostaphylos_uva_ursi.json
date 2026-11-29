@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "arctostaphylos_uva_ursi",
+  "name": {
+    "zh": "熊果（Arctostaphylos uva-ursi）",
+    "en": "Bearberry (Arctostaphylos uva-ursi)",
+    "fr": "Arctostaphylos uva-ursi",
+    "es": "Arctostaphylos uva-ursi",
+    "ja": "クマコケモモ（Arctostaphylos uva-ursi）",
+    "ko": "곰들쭉 (Arctostaphylos uva-ursi)"
+  },
+  "category": "biological",
+  "description": "熊果（Arctostaphylos uva-ursi）属于 Ericaceae，为灌木植物，在生态系统中属于初级生产者。文献记录其可能出现于苔原、寒带针叶林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Bearberry (Arctostaphylos uva-ursi) is a shrub species in family Ericaceae and functions as a primary producer. Reference records associate this taxon with tundra and boreal forests; local occurrence and ecological links require independent verification.",
+    "fr": "Arctostaphylos uva-ursi est une espèce d’arbuste de la famille Ericaceae, jouant un rôle de producteur primaire. Les données de référence l’associent à la toundra et les forêts boréales ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Arctostaphylos uva-ursi es una especie arbustiva de la familia Ericaceae que actúa como productor primario. Los registros de referencia la asocian con la tundra y los bosques boreales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "クマコケモモ（Arctostaphylos uva-ursi）は Ericaceae に属する低木種であり、生態系では一次生産者として位置づけられる。参照資料ではツンドラ、亜寒帯針葉樹林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "곰들쭉 (Arctostaphylos uva-ursi)는 Ericaceae에 속하는 관목종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 툰드라, 아한대 침엽수림 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "多分枝的木本或半木本灌木；须依据叶片、茎枝与繁殖器官特征核验物种。（分类归属：Plantae > Tracheophyta > Magnoliopsida > Ericales > Ericaceae）。"
+  },
+  "properties": [],
+  "formation": "主要通过种子或营养繁殖更新，常见于对应灌丛、林缘或极端气候生境。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别苔原、寒带针叶林生境中的初级生产者（Arctostaphylos uva-ursi）",
+    "记录 Arctostaphylos uva-ursi 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Arctostaphylos uva-ursi 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Arctostaphylos uva-ursi（Ericaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2882580",
+      "title": "GBIF Backbone Taxonomy: Arctostaphylos uva-ursi (L.) Spreng.",
+      "locator": "Taxon key 2882580 (Arctostaphylos uva-ursi); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Magnoliopsida > Ericales > Ericaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Arctostaphylos_uva-ursi",
+      "title": "Wikipedia: Arctostaphylos uva-ursi",
+      "locator": "Summary and taxobox for Arctostaphylos uva-ursi (taxon Arctostaphylos uva-ursi).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q208032",
+      "title": "Wikidata: Arctostaphylos uva-ursi (Q208032)",
+      "locator": "Entity Q208032 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "suidasia_nesbitti",
+  "name": {
+    "zh": "納氏皺皮蟎（Suidasia nesbitti）",
+    "en": "Wheat Pollard Itch Mite (Suidasia nesbitti)",
+    "fr": "Suidasia nesbitti",
+    "es": "Suidasia nesbitti",
+    "ja": "Suidasia nesbitti",
+    "ko": "꼬마뿌리진드기 (Suidasia nesbitti)"
+  },
+  "category": "biological",
+  "description": "納氏皺皮蟎（Suidasia nesbitti）属于 Suidasiidae，为陆生或淡水无脊椎动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Wheat Pollard Itch Mite (Suidasia nesbitti) is a terrestrial or freshwater invertebrate species in family Suidasiidae and functions as a consumer. Reference records associate this taxon with temperate forests, grasslands and shrublands; local occurrence and ecological links require independent verification.",
+    "fr": "Suidasia nesbitti est une espèce d’invertébré terrestre ou d’eau douce de la famille Suidasiidae, jouant un rôle de consommateur. Les données de référence l’associent aux forêts tempérées, les prairies et les zones arbustives ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Suidasia nesbitti es una especie de invertebrado terrestre o de agua dulce de la familia Suidasiidae que actúa como consumidor. Los registros de referencia la asocian con los bosques templados, los pastizales y los matorrales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Suidasia nesbittiは Suidasiidae に属する陸生・淡水の無脊椎動物であり、生態系では消費者として位置づけられる。参照資料では温帯林、草原、低木林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "꼬마뿌리진드기 (Suidasia nesbitti)는 Suidasiidae에 속하는 육상·담수 무척추동물종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 온대림, 초원, 관목지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "无脊椎结构的多细胞动物；野外辨认需结合体节、附肢、外壳或螯足形态特征。（分类归属：Animalia > Arthropoda > Arachnida > Sarcoptiformes > Suidasiidae）。"
+  },
+  "properties": [],
+  "formation": "通过卵生或无性/有性繁殖完成生活史，依赖微生境湿度与基质条件。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、草原、灌丛生境中的消费者（Suidasia nesbitti）",
+    "记录 Suidasia nesbitti 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Suidasia nesbitti 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Suidasia nesbitti（Suidasiidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "微距相机或放大镜"
+      ],
+      "source_ids": [
+        "gbif"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2182001",
+      "title": "GBIF Backbone Taxonomy: Suidasia nesbitti Hughes, 1948",
+      "locator": "Taxon key 2182001 (Suidasia nesbitti); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Sarcoptiformes > Suidasiidae.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

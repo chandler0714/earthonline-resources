@@ -1,0 +1,106 @@
+{
+  "schema_version": "1.0",
+  "id": "beryl",
+  "name": {
+    "zh": "绿柱石",
+    "en": "Beryl",
+    "fr": "Béryl",
+    "es": "Berilo",
+    "ja": "緑柱石",
+    "ko": "녹주석"
+  },
+  "category": "mineral",
+  "description": "绿柱石是化学式为 Be3Al2Si6O18 的硅酸盐矿物（环状）。天然矿石样品常与其他矿物共生并含杂质，具体品位与产状需按矿床分别核实。",
+  "descriptions": {
+    "en": "Beryl is a mineral species with idealized chemical formula Be3Al2Si6O18. Natural specimens often co-occur with associated minerals and impurities; ore grade and deposit characteristics require site-specific verification.",
+    "fr": "Béryl est une espèce minérale de formule chimique idéalisée Be3Al2Si6O18. Les spécimens naturels peuvent contenir des impuretés et d’autres minéraux associés ; la teneur du gisement doit être vérifiée séparément.",
+    "es": "Berilo es una especie mineral con fórmula química idealizada Be3Al2Si6O18. Las muestras naturales suelen presentarse con impurezas y minerales asociados; la ley del yacimiento debe verificarse por separado.",
+    "ja": "緑柱石は理想化学式 Be3Al2Si6O18 で表される鉱物種である。天然試料には他の鉱物や不純物が共存することがあり、鉱床ごとの品位や産状は個別に確認する必要がある。",
+    "ko": "녹주석는 이상 화학식 Be3Al2Si6O18로 나타나는 광물종이다. 천연 시료에는 수반 광물과 불순물이 포함될 수 있으므로 광상별 품위와 산출 상태는 별도로 확인해야 한다."
+  },
+  "composition": {
+    "formula": "Be3Al2Si6O18",
+    "source_ids": [
+      "handbook"
+    ]
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "固态晶质或块状矿物，晶体形态、颜色与光泽随产地及微量杂质变化；须结合晶系、条痕与硬度特征鉴定。"
+  },
+  "properties": [
+    {
+      "name": "hardness",
+      "value": 7.5,
+      "unit": "Mohs",
+      "conditions": "Room temperature, standard mineral specimen; Handbook of Mineralogy Physical Properties reports Mohs hardness 7.5.",
+      "source_ids": [
+        "handbook"
+      ]
+    },
+    {
+      "name": "density",
+      "value": 2630.0,
+      "unit": "kg/m3",
+      "conditions": "Room temperature (~20°C), 1 atm, pure mineral phase; Handbook of Mineralogy reports specific gravity 2.63 g/cm3.",
+      "source_ids": [
+        "handbook"
+      ]
+    }
+  ],
+  "formation": "形成于特定的岩浆、热液、变质或沉积地质作用环境中，具体成矿条件与共生组合须按矿区地质资料核实。",
+  "storage": "按固体矿物标本分类标记存放；含重金属、硫化物或易潮解/氧化的矿物须注意干燥、通风与防粉尘防护。",
+  "applications": [
+    "矿物学研究与岩石矿物标本（绿柱石）",
+    "核实品位与工艺条件后作为对应元素或工业矿物原料（化学式 Be3Al2Si6O18）"
+  ],
+  "acquisition": [
+    {
+      "kind": "digging",
+      "operation": "mine",
+      "description": "在已查证存在 绿柱石（Be3Al2Si6O18）且具备合法作业权限的矿体或地质露头采集矿石或矿物样品。",
+      "conditions": [
+        "当地经地质勘查确认存在 绿柱石 矿化或露头。",
+        "具备合法的进入、采样或开采许可并遵守安全规程。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "地质锤、采样袋或对应矿山采掘设备"
+      ],
+      "source_ids": [
+        "handbook",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "handbook",
+      "url": "https://www.handbookofmineralogy.org/pdfs/beryl.pdf",
+      "title": "Handbook of Mineralogy: Beryl",
+      "locator": "Formula, Crystal Data, Physical Properties (Hardness and Density), and Occurrence sections.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Beryl",
+      "title": "Wikipedia: Beryl",
+      "locator": "Mineral infobox and lead summary for Beryl.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q103480",
+      "title": "Wikidata: Beryl (Q103480)",
+      "locator": "Entity Q103480 labels and sitelinks for multilingual mineral names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community mineral expansion (verified via Handbook of Mineralogy, Wikipedia, and Wikidata)"
+  }
+}

@@ -28,7 +28,26 @@
     "phase": "solid",
     "description": "可呈晶体或块状，颜色随杂质变化。"
   },
-  "properties": [],
+  "properties": [
+    {
+      "name": "hardness",
+      "value": 7.0,
+      "unit": "Mohs",
+      "conditions": "Room temperature, standard mineral specimen; Handbook of Mineralogy Physical Properties reports Mohs hardness 7.",
+      "source_ids": [
+        "handbook"
+      ]
+    },
+    {
+      "name": "density",
+      "value": 2650.0,
+      "unit": "kg/m3",
+      "conditions": "Room temperature (~20°C), 1 atm, pure mineral phase; Handbook of Mineralogy reports specific gravity 2.65 g/cm3.",
+      "source_ids": [
+        "handbook"
+      ]
+    }
+  ],
   "formation": "存在多种地质形成环境，具体矿床条件需分别核实。",
   "storage": "按样品形态存放，避免产生或吸入粉尘。",
   "applications": [
@@ -58,6 +77,13 @@
       "title": "Handbook of Mineralogy Quartz",
       "locator": "Formula and occurrence",
       "accessed": "2026-10-27"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Quartz",
+      "title": "Wikipedia: Quartz",
+      "locator": "Mineral infobox for Quartz.",
+      "accessed": "2026-11-29"
     }
   ],
   "review": {

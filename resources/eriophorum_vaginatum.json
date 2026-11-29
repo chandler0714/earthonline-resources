@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "eriophorum_vaginatum",
+  "name": {
+    "zh": "羊胡子草（Eriophorum vaginatum）",
+    "en": "Hare's-tail Cottongrass (Eriophorum vaginatum)",
+    "fr": "Eriophorum vaginatum",
+    "es": "Eriophorum vaginatum",
+    "ja": "ワタスゲ（Eriophorum vaginatum）",
+    "ko": "황새풀 (Eriophorum vaginatum)"
+  },
+  "category": "biological",
+  "description": "羊胡子草（Eriophorum vaginatum）属于 Cyperaceae，为莎草科植物，在生态系统中属于初级生产者。文献记录其可能出现于苔原、湿地等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Hare's-tail Cottongrass (Eriophorum vaginatum) is a sedge species in family Cyperaceae and functions as a primary producer. Reference records associate this taxon with tundra and wetlands; local occurrence and ecological links require independent verification.",
+    "fr": "Eriophorum vaginatum est une espèce de cypéracée de la famille Cyperaceae, jouant un rôle de producteur primaire. Les données de référence l’associent à la toundra et les zones humides ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Eriophorum vaginatum es una especie de ciperácea de la familia Cyperaceae que actúa como productor primario. Los registros de referencia la asocian con la tundra y los humedales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ワタスゲ（Eriophorum vaginatum）は Cyperaceae に属するカヤツリグサ科の植物種であり、生態系では一次生産者として位置づけられる。参照資料ではツンドラ、湿地などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "황새풀 (Eriophorum vaginatum)는 Cyperaceae에 속하는 사초과 식물종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 툰드라, 습지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "常具三棱形茎与聚生花序的湿生草本；需依据茎截面及果囊或小穗鉴定。（分类归属：Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae）。"
+  },
+  "properties": [],
+  "formation": "通过种子及地下根茎繁殖，多适应湿润或浅水生境。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别苔原、湿地生境中的初级生产者（Eriophorum vaginatum）",
+    "记录 Eriophorum vaginatum 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Eriophorum vaginatum 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Eriophorum vaginatum（Cyperaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机或放大镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2730185",
+      "title": "GBIF Backbone Taxonomy: Eriophorum vaginatum L.",
+      "locator": "Taxon key 2730185 (Eriophorum vaginatum); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Eriophorum_vaginatum",
+      "title": "Wikipedia: Eriophorum vaginatum",
+      "locator": "Summary and taxobox for Eriophorum vaginatum (taxon Eriophorum vaginatum).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q161797",
+      "title": "Wikidata: Eriophorum vaginatum (Q161797)",
+      "locator": "Entity Q161797 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

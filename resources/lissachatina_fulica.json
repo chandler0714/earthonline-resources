@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "lissachatina_fulica",
+  "name": {
+    "zh": "褐云滑胚玛瑙螺（Lissachatina fulica）",
+    "en": "Giant African snail, East African Land Snail (Lissachatina fulica)",
+    "fr": "Lissachatina fulica",
+    "es": "Lissachatina fulica",
+    "ja": "Lissachatina fulica",
+    "ko": "왕달팽이 (Lissachatina fulica)"
+  },
+  "category": "biological",
+  "description": "褐云滑胚玛瑙螺（Lissachatina fulica）属于 Achatinidae，为陆生或淡水无脊椎动物，在生态系统中属于消费者。文献记录其可能出现于热带雨林、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Giant African snail, East African Land Snail (Lissachatina fulica) is a terrestrial or freshwater invertebrate species in family Achatinidae and functions as a consumer. Reference records associate this taxon with tropical rainforests and shrublands; local occurrence and ecological links require independent verification.",
+    "fr": "Lissachatina fulica est une espèce d’invertébré terrestre ou d’eau douce de la famille Achatinidae, jouant un rôle de consommateur. Les données de référence l’associent aux forêts tropicales humides et les zones arbustives ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Lissachatina fulica es una especie de invertebrado terrestre o de agua dulce de la familia Achatinidae que actúa como consumidor. Los registros de referencia la asocian con las selvas tropicales y los matorrales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Lissachatina fulicaは Achatinidae に属する陸生・淡水の無脊椎動物であり、生態系では消費者として位置づけられる。参照資料では熱帯雨林、低木林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "왕달팽이 (Lissachatina fulica)는 Achatinidae에 속하는 육상·담수 무척추동물종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 열대우림, 관목지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "无脊椎结构的多细胞动物；野外辨认需结合体节、附肢、外壳或螯足形态特征。（分类归属：Animalia > Mollusca > Gastropoda > Stylommatophora > Achatinidae）。"
+  },
+  "properties": [],
+  "formation": "通过卵生或无性/有性繁殖完成生活史，依赖微生境湿度与基质条件。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别热带雨林、灌丛生境中的消费者（Lissachatina fulica）",
+    "记录 Lissachatina fulica 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Lissachatina fulica 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Lissachatina fulica（Achatinidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "微距相机或放大镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/8790531",
+      "title": "GBIF Backbone Taxonomy: Lissachatina fulica (Bowdich, 1822)",
+      "locator": "Taxon key 8790531 (Lissachatina fulica); rank SPECIES, status ACCEPTED; classification: Animalia > Mollusca > Gastropoda > Stylommatophora > Achatinidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Lissachatina_fulica",
+      "title": "Wikipedia: Lissachatina fulica",
+      "locator": "Summary and taxobox for Lissachatina fulica (taxon Lissachatina fulica).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q103781974",
+      "title": "Wikidata: Lissachatina fulica (Q103781974)",
+      "locator": "Entity Q103781974 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

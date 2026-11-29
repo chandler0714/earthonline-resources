@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "swietenia_macrophylla",
+  "name": {
+    "zh": "大叶桃花心木（Swietenia macrophylla）",
+    "en": "Honduras Mahogany (Swietenia macrophylla)",
+    "fr": "Swietenia macrophylla",
+    "es": "Swietenia macrophylla",
+    "ja": "オオバマホガニー（Swietenia macrophylla）",
+    "ko": "Swietenia macrophylla"
+  },
+  "category": "biological",
+  "description": "大叶桃花心木（Swietenia macrophylla）属于 Meliaceae，为木本乔木植物，在生态系统中属于初级生产者。文献记录其可能出现于热带雨林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Honduras Mahogany (Swietenia macrophylla) is a woody tree species in family Meliaceae and functions as a primary producer. Reference records associate this taxon with tropical rainforests; local occurrence and ecological links require independent verification.",
+    "fr": "Swietenia macrophylla est une espèce d’arbre ligneux de la famille Meliaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux forêts tropicales humides ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Swietenia macrophylla es una especie arbórea leñosa de la familia Meliaceae que actúa como productor primario. Los registros de referencia la asocian con las selvas tropicales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "オオバマホガニー（Swietenia macrophylla）は Meliaceae に属する木本性の高木種であり、生態系では一次生産者として位置づけられる。参照資料では熱帯雨林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Swietenia macrophylla는 Meliaceae에 속하는 목본성 교목종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 열대우림 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具木质树干与树冠的乔木；野外辨认须结合叶形、树皮、花或球果等植物学特征。（分类归属：Plantae > Tracheophyta > Magnoliopsida > Sapindales > Meliaceae）。"
+  },
+  "properties": [],
+  "formation": "通过种子或孢子繁殖，生长与更新受当地气候、土壤与光照条件影响。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别热带雨林生境中的初级生产者（Swietenia macrophylla）",
+    "记录 Swietenia macrophylla 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Swietenia macrophylla 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Swietenia macrophylla（Meliaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机或望远镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/3190484",
+      "title": "GBIF Backbone Taxonomy: Swietenia macrophylla G.King",
+      "locator": "Taxon key 3190484 (Swietenia macrophylla); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Magnoliopsida > Sapindales > Meliaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Swietenia_macrophylla",
+      "title": "Wikipedia: Swietenia macrophylla",
+      "locator": "Summary and taxobox for Swietenia macrophylla (taxon Swietenia macrophylla).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q12955947",
+      "title": "Wikidata: Swietenia macrophylla (Q12955947)",
+      "locator": "Entity Q12955947 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

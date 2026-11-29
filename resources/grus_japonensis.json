@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "grus_japonensis",
+  "name": {
+    "zh": "丹顶鹤（Grus japonensis）",
+    "en": "Red-crowned Crane (Grus japonensis)",
+    "fr": "Grue du Japon (Grus japonensis)",
+    "es": "Grus japonensis",
+    "ja": "タンチョウ（Grus japonensis）",
+    "ko": "두루미 (Grus japonensis)"
+  },
+  "category": "biological",
+  "description": "丹顶鹤（Grus japonensis）属于 Gruidae，为飞行鸟类，在生态系统中属于消费者。文献记录其可能出现于湿地等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Red-crowned Crane (Grus japonensis) is a flying bird species in family Gruidae and functions as a consumer. Reference records associate this taxon with wetlands; local occurrence and ecological links require independent verification.",
+    "fr": "Grue du Japon (Grus japonensis) est une espèce d’oiseau volant de la famille Gruidae, jouant un rôle de consommateur. Les données de référence l’associent aux zones humides ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Grus japonensis es una especie de ave voladora de la familia Gruidae que actúa como consumidor. Los registros de referencia la asocian con los humedales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "タンチョウ（Grus japonensis）は Gruidae に属する飛翔性鳥類であり、生態系では消費者として位置づけられる。参照資料では湿地などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "두루미 (Grus japonensis)는 Gruidae에 속하는 비행성 조류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 습지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具飞羽与喙部结构的恒温脊椎动物；野外观察须结合羽色、翼形、喙型与鸣声辨认。（分类归属：Animalia > Chordata > Aves > Gruiformes > Gruidae）。"
+  },
+  "properties": [],
+  "formation": "卵生筑巢或地面孵卵繁殖，部分物种具有季节性迁徙习性。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别湿地生境中的消费者（Grus japonensis）",
+    "记录 Grus japonensis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Grus japonensis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Grus japonensis（Gruidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "双筒望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2474944",
+      "title": "GBIF Backbone Taxonomy: Grus japonensis (Statius Muller, 1776)",
+      "locator": "Taxon key 2474944 (Grus japonensis); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Aves > Gruiformes > Gruidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Red-crowned_crane",
+      "title": "Wikipedia: Red-crowned crane",
+      "locator": "Summary and taxobox for Red-crowned crane (taxon Grus japonensis).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q232906",
+      "title": "Wikidata: Grus japonensis (Q232906)",
+      "locator": "Entity Q232906 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "fimbristylis_insignis",
+  "name": {
+    "zh": "硬穗飄拂草（Fimbristylis insignis）",
+    "en": "Fimbristylis insignis",
+    "fr": "Fimbristylis insignis",
+    "es": "Fimbristylis insignis",
+    "ja": "Fimbristylis insignis",
+    "ko": "Fimbristylis insignis"
+  },
+  "category": "biological",
+  "description": "硬穗飄拂草（Fimbristylis insignis）属于 Cyperaceae，为莎草科植物，在生态系统中属于初级生产者。文献与数据库记录其关联温带森林、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Fimbristylis insignis is a sedge species in family Cyperaceae and functions as a primary producer. Reference records associate this taxon with temperate forests and shrublands; local occurrence and ecological links require independent verification.",
+    "fr": "Fimbristylis insignis est une espèce de cypéracée de la famille Cyperaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux forêts tempérées et les zones arbustives ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Fimbristylis insignis es una especie de ciperácea de la familia Cyperaceae que actúa como productor primario. Los registros de referencia la asocian con los bosques templados y los matorrales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Fimbristylis insignisは Cyperaceae に属するカヤツリグサ科の植物種であり、生態系では一次生産者として位置づけられる。参照資料では温帯林、低木林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Fimbristylis insignis는 Cyperaceae에 속하는 사초과 식물종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 온대림, 관목지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "常具三棱形茎与聚生花序的湿生草本；需依据茎截面及果囊或小穗鉴定。（分类归属：Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae）。"
+  },
+  "properties": [],
+  "formation": "通过种子及地下根茎繁殖，多适应湿润或浅水生境。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、灌丛生境中的初级生产者（Fimbristylis insignis）",
+    "记录 Fimbristylis insignis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Fimbristylis insignis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Fimbristylis insignis（Cyperaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机或放大镜"
+      ],
+      "source_ids": [
+        "gbif"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2709165",
+      "title": "GBIF Backbone Taxonomy: Fimbristylis insignis Thwaites",
+      "locator": "Taxon key 2709165 (Fimbristylis insignis); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

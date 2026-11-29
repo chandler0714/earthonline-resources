@@ -1,0 +1,74 @@
+{
+  "schema_version": "1.0",
+  "id": "cumathamnion_sympodophyllum",
+  "name": {
+    "zh": "Cumathamnion sympodophyllum",
+    "en": "Cumathamnion sympodophyllum",
+    "fr": "Cumathamnion sympodophyllum",
+    "es": "Cumathamnion sympodophyllum",
+    "ja": "Cumathamnion sympodophyllum",
+    "ko": "Cumathamnion sympodophyllum"
+  },
+  "category": "biological",
+  "description": "Cumathamnion sympodophyllum属于 Delesseriaceae，为海洋大型红藻，在生态系统中属于初级生产者。文献与数据库记录其关联海岸潮间带、温带海藻林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Cumathamnion sympodophyllum is a marine red macroalga species in family Delesseriaceae and functions as a primary producer. Reference records associate this taxon with coastal intertidal zones and temperate kelp forests; local occurrence and ecological links require independent verification.",
+    "fr": "Cumathamnion sympodophyllum est une espèce de macroalgue rouge marine de la famille Delesseriaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux zones intertidales côtières et les forêts tempérées de kelp ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Cumathamnion sympodophyllum es una especie de macroalga roja marina de la familia Delesseriaceae que actúa como productor primario. Los registros de referencia la asocian con las zonas intermareales costeras y los bosques templados de kelp; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Cumathamnion sympodophyllumは Delesseriaceae に属する海産の大型紅藻類であり、生態系では一次生産者として位置づけられる。参照資料では沿岸潮間帯、温帯ケルプ林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Cumathamnion sympodophyllum는 Delesseriaceae에 속하는 해양 대형 홍조류종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 연안 조간대, 온대 켈프 숲 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "含藻红素呈紫红或红褐色的海生藻体（部分具钙化节片）；需结合分枝与生殖结构辨认。（分类归属：Plantae > Rhodophyta > Florideophyceae > Ceramiales > Delesseriaceae）。"
+  },
+  "properties": [],
+  "formation": "多具三相生活史并释放孢子固着于潮间带或浅海基质。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别海岸潮间带、温带海藻林生境中的初级生产者（Cumathamnion sympodophyllum）",
+    "记录 Cumathamnion sympodophyllum 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可开展观测的近岸、海带林、珊瑚礁或海域环境中，保持安全距离原地观察并拍摄 Cumathamnion sympodophyllum 的外部特征。",
+      "conditions": [
+        "已核实观测对象属于 Cumathamnion sympodophyllum（Delesseriaceae），且在对应海域或潮间带合法开放观测。",
+        "遵循海洋与野生生物保护规范，不干扰、捕捉或破坏原位基质与栖息个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "潮间带或水下观测相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "worms"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2661748",
+      "title": "GBIF Backbone Taxonomy: Cumathamnion sympodophyllum",
+      "locator": "Taxon key 2661748 (Cumathamnion sympodophyllum); rank SPECIES, status ACCEPTED; classification: Plantae > Rhodophyta > Florideophyceae > Ceramiales > Delesseriaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "worms",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=372803",
+      "title": "World Register of Marine Species (WoRMS): Cumathamnion sympodophyllum",
+      "locator": "AphiaID 372803; marine flag isMarine=1, isBrackish=None, status=accepted.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

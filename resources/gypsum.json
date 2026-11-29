@@ -28,7 +28,26 @@
     "phase": "solid",
     "description": "可见白色或近白色结晶体；天然样本的外观受杂质和产状影响。"
   },
-  "properties": [],
+  "properties": [
+    {
+      "name": "hardness",
+      "value": 1.75,
+      "unit": "Mohs",
+      "conditions": "Room temperature, standard mineral specimen; Handbook of Mineralogy Physical Properties reports Mohs hardness 1.5–2.",
+      "source_ids": [
+        "handbook"
+      ]
+    },
+    {
+      "name": "density",
+      "value": 2317.0,
+      "unit": "kg/m3",
+      "conditions": "Room temperature (~20°C), 1 atm, pure mineral phase; Handbook of Mineralogy reports specific gravity 2.317 g/cm3.",
+      "source_ids": [
+        "handbook"
+      ]
+    }
+  ],
   "formation": "可在盐水蒸发形成的沉积蒸发岩层中出现，具体矿床需要地质条件支持。",
   "storage": "矿石样本按固体矿物保存，避免与其他样本混杂。",
   "applications": [
@@ -60,6 +79,20 @@
       "title": "USGS Open-File Report 93-329: Bedded Gypsum",
       "locator": "Background and Geology sections",
       "accessed": "2026-11-08"
+    },
+    {
+      "id": "handbook",
+      "url": "https://www.handbookofmineralogy.org/pdfs/gypsum.pdf",
+      "title": "Handbook of Mineralogy: Gypsum",
+      "locator": "Formula, Crystal Data, and Physical Properties (Hardness and Density).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Gypsum",
+      "title": "Wikipedia: Gypsum",
+      "locator": "Mineral infobox for Gypsum.",
+      "accessed": "2026-11-29"
     }
   ],
   "review": {

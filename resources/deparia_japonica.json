@@ -1,0 +1,66 @@
+{
+  "schema_version": "1.0",
+  "id": "deparia_japonica",
+  "name": {
+    "zh": "東洋對囊蕨（Deparia japonica）",
+    "en": "False spleenwort (Deparia japonica)",
+    "fr": "Deparia japonica",
+    "es": "Deparia japonica",
+    "ja": "シケシダ（Deparia japonica）",
+    "ko": "진고사리 (Deparia japonica)"
+  },
+  "category": "biological",
+  "description": "東洋對囊蕨（Deparia japonica）属于 Athyriaceae，为蕨类植物，在生态系统中属于初级生产者。文献与数据库记录其关联温带森林、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "False spleenwort (Deparia japonica) is a fern species in family Athyriaceae and functions as a primary producer. Reference records associate this taxon with temperate forests and shrublands; local occurrence and ecological links require independent verification.",
+    "fr": "Deparia japonica est une espèce de fougère de la famille Athyriaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux forêts tempérées et les zones arbustives ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Deparia japonica es una especie de helecho de la familia Athyriaceae que actúa como productor primario. Los registros de referencia la asocian con los bosques templados y los matorrales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "シケシダ（Deparia japonica）は Athyriaceae に属するシダ植物種であり、生態系では一次生産者として位置づけられる。参照資料では温帯林、低木林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "진고사리 (Deparia japonica)는 Athyriaceae에 속하는 양치식물종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 온대림, 관목지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具羽状复叶与孢子囊群的维管孢子植物；鉴定须核对叶脉与孢子囊群位置。（分类归属：Plantae > Tracheophyta > Polypodiopsida > Polypodiales > Athyriaceae）。"
+  },
+  "properties": [],
+  "formation": "通过孢子散播及配子体世代交替繁殖。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、灌丛生境中的初级生产者（Deparia japonica）",
+    "记录 Deparia japonica 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Deparia japonica 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Deparia japonica（Athyriaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机或放大镜"
+      ],
+      "source_ids": [
+        "gbif"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2650993",
+      "title": "GBIF Backbone Taxonomy: Deparia japonica (Thunb.) M.Kato",
+      "locator": "Taxon key 2650993 (Deparia japonica); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Polypodiopsida > Polypodiales > Athyriaceae.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

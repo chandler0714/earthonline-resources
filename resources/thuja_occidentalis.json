@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "thuja_occidentalis",
+  "name": {
+    "zh": "北美香柏（Thuja occidentalis）",
+    "en": "White-cedar (Thuja occidentalis)",
+    "fr": "Thuya occidental (Thuja occidentalis)",
+    "es": "Tuya occidental (Thuja occidentalis)",
+    "ja": "ニオイヒバ（Thuja occidentalis）",
+    "ko": "서양측백 (Thuja occidentalis)"
+  },
+  "category": "biological",
+  "description": "北美香柏（Thuja occidentalis）属于 Cupressaceae，为木本乔木植物，在生态系统中属于初级生产者。文献与数据库记录其关联寒带针叶林、温带森林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "White-cedar (Thuja occidentalis) is a woody tree species in family Cupressaceae and functions as a primary producer. Reference records associate this taxon with boreal forests and temperate forests; local occurrence and ecological links require independent verification.",
+    "fr": "Thuya occidental (Thuja occidentalis) est une espèce d’arbre ligneux de la famille Cupressaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux forêts boréales et les forêts tempérées ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Tuya occidental (Thuja occidentalis) es una especie arbórea leñosa de la familia Cupressaceae que actúa como productor primario. Los registros de referencia la asocian con los bosques boreales y los bosques templados; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ニオイヒバ（Thuja occidentalis）は Cupressaceae に属する木本性の高木種であり、生態系では一次生産者として位置づけられる。参照資料では亜寒帯針葉樹林、温帯林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "서양측백 (Thuja occidentalis)는 Cupressaceae에 속하는 목본성 교목종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 아한대 침엽수림, 온대림 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具木质树干与树冠的乔木；野外辨认须结合叶形、树皮、花或球果等植物学特征。（分类归属：Plantae > Tracheophyta > Pinopsida > Pinales > Cupressaceae）。"
+  },
+  "properties": [],
+  "formation": "通过种子或孢子繁殖，生长与更新受当地气候、土壤与光照条件影响。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别寒带针叶林、温带森林生境中的初级生产者（Thuja occidentalis）",
+    "记录 Thuja occidentalis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Thuja occidentalis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Thuja occidentalis（Cupressaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机或望远镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2684178",
+      "title": "GBIF Backbone Taxonomy: Thuja occidentalis L.",
+      "locator": "Taxon key 2684178 (Thuja occidentalis); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Pinopsida > Pinales > Cupressaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Thuja_occidentalis",
+      "title": "Wikipedia: Thuja occidentalis",
+      "locator": "Summary and taxobox for Thuja occidentalis (taxon Thuja occidentalis).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q147468",
+      "title": "Wikidata: Thuja occidentalis (Q147468)",
+      "locator": "Entity Q147468 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "cycas_revoluta",
+  "name": {
+    "zh": "琉球苏铁（Cycas revoluta）",
+    "en": "Sago Palm (Cycas revoluta)",
+    "fr": "Cycas du Japon (Cycas revoluta)",
+    "es": "Cycas revoluta",
+    "ja": "ソテツ（Cycas revoluta）",
+    "ko": "소철 (Cycas revoluta)"
+  },
+  "category": "biological",
+  "description": "琉球苏铁（Cycas revoluta）属于 Cycadaceae，为草本植物，在生态系统中属于初级生产者。文献与数据库记录其关联温带森林、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Sago Palm (Cycas revoluta) is a herbaceous plant species in family Cycadaceae and functions as a primary producer. Reference records associate this taxon with temperate forests and shrublands; local occurrence and ecological links require independent verification.",
+    "fr": "Cycas du Japon (Cycas revoluta) est une espèce herbacée de la famille Cycadaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux forêts tempérées et les zones arbustives ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Cycas revoluta es una especie herbácea de la familia Cycadaceae que actúa como productor primario. Los registros de referencia la asocian con los bosques templados y los matorrales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ソテツ（Cycas revoluta）は Cycadaceae に属する草本植物種であり、生態系では一次生産者として位置づけられる。参照資料では温帯林、低木林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "소철 (Cycas revoluta)는 Cycadaceae에 속하는 초본 식물종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 온대림, 관목지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "非木质茎草本植物；野外鉴定须核对叶片排列、花部构造与果实形态。（分类归属：Plantae > Tracheophyta > Cycadopsida > Cycadales > Cycadaceae）。"
+  },
+  "properties": [],
+  "formation": "主要以种子或地下营养器官完成生活史，物候受季节与水分调节。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、灌丛生境中的初级生产者（Cycas revoluta）",
+    "记录 Cycas revoluta 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Cycas revoluta 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Cycas revoluta（Cycadaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2683217",
+      "title": "GBIF Backbone Taxonomy: Cycas revoluta Thunb.",
+      "locator": "Taxon key 2683217 (Cycas revoluta); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Cycadopsida > Cycadales > Cycadaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Cycas_revoluta",
+      "title": "Wikipedia: Cycas revoluta",
+      "locator": "Summary and taxobox for Cycas revoluta (taxon Cycas revoluta).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q161517",
+      "title": "Wikidata: Cycas revoluta (Q161517)",
+      "locator": "Entity Q161517 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

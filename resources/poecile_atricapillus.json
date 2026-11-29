@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "poecile_atricapillus",
+  "name": {
+    "zh": "黑盖山雀（Poecile atricapillus）",
+    "en": "Black-capped Chickadee (Poecile atricapillus)",
+    "fr": "Mésange à tête noire (Poecile atricapillus)",
+    "es": "Poecile atricapillus",
+    "ja": "アメリカコガラ（Poecile atricapillus）",
+    "ko": "Poecile atricapillus"
+  },
+  "category": "biological",
+  "description": "黑盖山雀（Poecile atricapillus）属于 Paridae，为飞行鸟类，在生态系统中属于消费者。文献记录其可能出现于温带森林、寒带针叶林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Black-capped Chickadee (Poecile atricapillus) is a flying bird species in family Paridae and functions as a consumer. Reference records associate this taxon with temperate forests and boreal forests; local occurrence and ecological links require independent verification.",
+    "fr": "Mésange à tête noire (Poecile atricapillus) est une espèce d’oiseau volant de la famille Paridae, jouant un rôle de consommateur. Les données de référence l’associent aux forêts tempérées et les forêts boréales ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Poecile atricapillus es una especie de ave voladora de la familia Paridae que actúa como consumidor. Los registros de referencia la asocian con los bosques templados y los bosques boreales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "アメリカコガラ（Poecile atricapillus）は Paridae に属する飛翔性鳥類であり、生態系では消費者として位置づけられる。参照資料では温帯林、亜寒帯針葉樹林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Poecile atricapillus는 Paridae에 속하는 비행성 조류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 온대림, 아한대 침엽수림 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具飞羽与喙部结构的恒温脊椎动物；野外观察须结合羽色、翼形、喙型与鸣声辨认。（分类归属：Animalia > Chordata > Aves > Passeriformes > Paridae）。"
+  },
+  "properties": [],
+  "formation": "卵生筑巢或地面孵卵繁殖，部分物种具有季节性迁徙习性。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、寒带针叶林生境中的消费者（Poecile atricapillus）",
+    "记录 Poecile atricapillus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Poecile atricapillus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Poecile atricapillus（Paridae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "双筒望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2487805",
+      "title": "GBIF Backbone Taxonomy: Poecile atricapillus (Linnaeus, 1766)",
+      "locator": "Taxon key 2487805 (Poecile atricapillus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Aves > Passeriformes > Paridae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Black-capped_chickadee",
+      "title": "Wikipedia: Black-capped chickadee",
+      "locator": "Summary and taxobox for Black-capped chickadee (taxon Poecile atricapillus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q282687",
+      "title": "Wikidata: Poecile atricapillus (Q282687)",
+      "locator": "Entity Q282687 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

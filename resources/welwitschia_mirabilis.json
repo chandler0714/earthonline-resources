@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "welwitschia_mirabilis",
+  "name": {
+    "zh": "Welwitschia mirabilis",
+    "en": "Angolan Welwitschia (Welwitschia mirabilis)",
+    "fr": "Welwitschia mirabilis",
+    "es": "Welwitschia mirabilis",
+    "ja": "Welwitschia mirabilis",
+    "ko": "Welwitschia mirabilis"
+  },
+  "category": "biological",
+  "description": "Welwitschia mirabilis属于 Welwitschiaceae，为裸子植物，在生态系统中属于初级生产者。文献记录其可能出现于沙漠等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Angolan Welwitschia (Welwitschia mirabilis) is a gymnosperm plant species in family Welwitschiaceae and functions as a primary producer. Reference records associate this taxon with deserts; local occurrence and ecological links require independent verification.",
+    "fr": "Welwitschia mirabilis est une espèce de gymnosperme de la famille Welwitschiaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux déserts ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Welwitschia mirabilis es una especie de gimnosperma de la familia Welwitschiaceae que actúa como productor primario. Los registros de referencia la asocian con los desiertos; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Welwitschia mirabilisは Welwitschiaceae に属する裸子植物種であり、生態系では一次生産者として位置づけられる。参照資料では砂漠などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Welwitschia mirabilis는 Welwitschiaceae에 속하는 겉씨식물종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 사막 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "不形成真花的裸子植物；物种辨认须依据其特有叶形与繁殖球果构造。（分类归属：Plantae > Tracheophyta > Gnetopsida > Welwitschiales > Welwitschiaceae）。"
+  },
+  "properties": [],
+  "formation": "通过裸露胚珠受精形成种子繁殖，适应其原生干旱环境。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别沙漠生境中的初级生产者（Welwitschia mirabilis）",
+    "记录 Welwitschia mirabilis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Welwitschia mirabilis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Welwitschia mirabilis（Welwitschiaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5275521",
+      "title": "GBIF Backbone Taxonomy: Welwitschia mirabilis Hook.f.",
+      "locator": "Taxon key 5275521 (Welwitschia mirabilis); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Gnetopsida > Welwitschiales > Welwitschiaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Welwitschia",
+      "title": "Wikipedia: Welwitschia",
+      "locator": "Summary and taxobox for Welwitschia (taxon Welwitschia mirabilis).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15044266",
+      "title": "Wikidata: Welwitschia mirabilis (Q15044266)",
+      "locator": "Entity Q15044266 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

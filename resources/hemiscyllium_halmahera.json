@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "hemiscyllium_halmahera",
+  "name": {
+    "zh": "哈馬黑拉長尾鬚鯊（Hemiscyllium halmahera）",
+    "en": "Halmahera Epaulette Shark (Hemiscyllium halmahera)",
+    "fr": "Hemiscyllium halmahera",
+    "es": "Hemiscyllium halmahera",
+    "ja": "Hemiscyllium halmahera",
+    "ko": "Hemiscyllium halmahera"
+  },
+  "category": "biological",
+  "description": "哈馬黑拉長尾鬚鯊（Hemiscyllium halmahera）属于 Hemiscylliidae，为海洋鱼类，在生态系统中属于消费者。文献与数据库记录其关联远洋、海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Halmahera Epaulette Shark (Hemiscyllium halmahera) is a marine fish species in family Hemiscylliidae and functions as a consumer. Reference records associate this taxon with the open ocean and coastal intertidal zones; local occurrence and ecological links require independent verification.",
+    "fr": "Hemiscyllium halmahera est une espèce de poisson marin de la famille Hemiscylliidae, jouant un rôle de consommateur. Les données de référence l’associent au large océanique et les zones intertidales côtières ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Hemiscyllium halmahera es una especie de pez marino de la familia Hemiscylliidae que actúa como consumidor. Los registros de referencia la asocian con el océano abierto y las zonas intermareales costeras; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Hemiscyllium halmaheraは Hemiscylliidae に属する海水魚類の一種であり、生態系では消費者として位置づけられる。参照資料では外洋、沿岸潮間帯などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Hemiscyllium halmahera는 Hemiscylliidae에 속하는 해양 어류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 외양, 연안 조간대 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "以鳃呼吸、具鳍的海洋水生脊椎动物；鉴定需核对鳍条、体形、侧线及体色斑纹。（分类归属：Animalia > Chordata > Elasmobranchii > Orectolobiformes > Hemiscylliidae）。"
+  },
+  "properties": [],
+  "formation": "通过产卵或卵胎生繁殖，生活史涵盖远洋、珊瑚礁、温带海藻林或深海等水层。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别远洋、海岸潮间带生境中的消费者（Hemiscyllium halmahera）",
+    "记录 Hemiscyllium halmahera 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可开展观测的近岸、海带林、珊瑚礁或海域环境中，保持安全距离原地观察并拍摄 Hemiscyllium halmahera 的外部特征。",
+      "conditions": [
+        "已核实观测对象属于 Hemiscyllium halmahera（Hemiscylliidae），且在对应海域或潮间带合法开放观测。",
+        "遵循海洋与野生生物保护规范，不干扰、捕捉或破坏原位基质与栖息个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "水下摄影设备"
+      ],
+      "source_ids": [
+        "gbif",
+        "worms",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/7499707",
+      "title": "GBIF Backbone Taxonomy: Hemiscyllium halmahera Allen & Erdmann, 2013",
+      "locator": "Taxon key 7499707 (Hemiscyllium halmahera); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Elasmobranchii > Orectolobiformes > Hemiscylliidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "worms",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=739293",
+      "title": "World Register of Marine Species (WoRMS): Hemiscyllium halmahera",
+      "locator": "AphiaID 739293; marine flag isMarine=1, isBrackish=0, status=accepted.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Hemiscyllium_halmahera",
+      "title": "Wikipedia: Hemiscyllium halmahera",
+      "locator": "Summary and taxobox for Hemiscyllium halmahera (taxon Hemiscyllium halmahera).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q14755901",
+      "title": "Wikidata: Hemiscyllium halmahera (Q14755901)",
+      "locator": "Entity Q14755901 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

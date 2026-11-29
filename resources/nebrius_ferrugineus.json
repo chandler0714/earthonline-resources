@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "nebrius_ferrugineus",
+  "name": {
+    "zh": "长尾光鳞鲨（Nebrius ferrugineus）",
+    "en": "Tawny nurse shark (Nebrius ferrugineus)",
+    "fr": "Requin nourrice, Requin dormeur (Nebrius ferrugineus)",
+    "es": "Gata nodriza atezada (Nebrius ferrugineus)",
+    "ja": "オオテンジクザメ（Nebrius ferrugineus）",
+    "ko": "Nebrius ferrugineus"
+  },
+  "category": "biological",
+  "description": "长尾光鳞鲨（Nebrius ferrugineus）属于 Ginglymostomatidae，为海洋鱼类，在生态系统中属于消费者。文献与数据库记录其关联远洋、海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Tawny nurse shark (Nebrius ferrugineus) is a marine fish species in family Ginglymostomatidae and functions as a consumer. Reference records associate this taxon with the open ocean and coastal intertidal zones; local occurrence and ecological links require independent verification.",
+    "fr": "Requin nourrice, Requin dormeur (Nebrius ferrugineus) est une espèce de poisson marin de la famille Ginglymostomatidae, jouant un rôle de consommateur. Les données de référence l’associent au large océanique et les zones intertidales côtières ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Gata nodriza atezada (Nebrius ferrugineus) es una especie de pez marino de la familia Ginglymostomatidae que actúa como consumidor. Los registros de referencia la asocian con el océano abierto y las zonas intermareales costeras; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "オオテンジクザメ（Nebrius ferrugineus）は Ginglymostomatidae に属する海水魚類の一種であり、生態系では消費者として位置づけられる。参照資料では外洋、沿岸潮間帯などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Nebrius ferrugineus는 Ginglymostomatidae에 속하는 해양 어류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 외양, 연안 조간대 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "以鳃呼吸、具鳍的海洋水生脊椎动物；鉴定需核对鳍条、体形、侧线及体色斑纹。（分类归属：Animalia > Chordata > Elasmobranchii > Orectolobiformes > Ginglymostomatidae）。"
+  },
+  "properties": [],
+  "formation": "通过产卵或卵胎生繁殖，生活史涵盖远洋、珊瑚礁、温带海藻林或深海等水层。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别远洋、海岸潮间带生境中的消费者（Nebrius ferrugineus）",
+    "记录 Nebrius ferrugineus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可开展观测的近岸、海带林、珊瑚礁或海域环境中，保持安全距离原地观察并拍摄 Nebrius ferrugineus 的外部特征。",
+      "conditions": [
+        "已核实观测对象属于 Nebrius ferrugineus（Ginglymostomatidae），且在对应海域或潮间带合法开放观测。",
+        "遵循海洋与野生生物保护规范，不干扰、捕捉或破坏原位基质与栖息个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "水下摄影设备"
+      ],
+      "source_ids": [
+        "gbif",
+        "worms",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2417496",
+      "title": "GBIF Backbone Taxonomy: Nebrius ferrugineus (Lesson, 1831)",
+      "locator": "Taxon key 2417496 (Nebrius ferrugineus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Elasmobranchii > Orectolobiformes > Ginglymostomatidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "worms",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=220030",
+      "title": "World Register of Marine Species (WoRMS): Nebrius ferrugineus",
+      "locator": "AphiaID 220030; marine flag isMarine=1, isBrackish=0, status=accepted.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Tawny_nurse_shark",
+      "title": "Wikipedia: Tawny nurse shark",
+      "locator": "Summary and taxobox for Tawny nurse shark (taxon Nebrius ferrugineus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q751258",
+      "title": "Wikidata: Nebrius ferrugineus (Q751258)",
+      "locator": "Entity Q751258 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

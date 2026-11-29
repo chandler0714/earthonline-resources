@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "chelydra_serpentina",
+  "name": {
+    "zh": "擬鱷龜（Chelydra serpentina）",
+    "en": "Common snapping turtle (Chelydra serpentina)",
+    "fr": "Tortue serpentine (Chelydra serpentina)",
+    "es": "Chelydra serpentina",
+    "ja": "カミツキガメ（Chelydra serpentina）",
+    "ko": "늑대거북 (Chelydra serpentina)"
+  },
+  "category": "biological",
+  "description": "擬鱷龜（Chelydra serpentina）属于 Chelydridae，为陆生爬行动物，在生态系统中属于消费者。文献记录其可能出现于湖泊与池塘、河流与溪流、湿地等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Common snapping turtle (Chelydra serpentina) is a terrestrial or freshwater reptile species in family Chelydridae and functions as a consumer. Reference records associate this taxon with lakes and ponds, rivers and streams and wetlands; local occurrence and ecological links require independent verification.",
+    "fr": "Tortue serpentine (Chelydra serpentina) est une espèce de reptile terrestre ou d’eau douce de la famille Chelydridae, jouant un rôle de consommateur. Les données de référence l’associent aux lacs et étangs, les rivières et ruisseaux et les zones humides ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Chelydra serpentina es una especie de reptil terrestre o de agua dulce de la familia Chelydridae que actúa como consumidor. Los registros de referencia la asocian con los lagos y estanques, los ríos y arroyos y los humedales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "カミツキガメ（Chelydra serpentina）は Chelydridae に属する陸生・淡水の爬虫類であり、生態系では消費者として位置づけられる。参照資料では湖沼、河川・渓流、湿地などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "늑대거북 (Chelydra serpentina)는 Chelydridae에 속하는 육상·담수 파충류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 호수와 연못, 하천과 시내, 습지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "体表覆角质鳞片或骨板的变温脊椎动物；物种鉴定须核对鳞序、体色斑纹及头部特征。（分类归属：Animalia > Chordata > Testudines > Chelydridae）。"
+  },
+  "properties": [],
+  "formation": "多为卵生（部分种类卵胎生），活动节律受环境温度影响显著。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别湖泊与池塘、河流与溪流、湿地生境中的消费者（Chelydra serpentina）",
+    "记录 Chelydra serpentina 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Chelydra serpentina 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Chelydra serpentina（Chelydridae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2441905",
+      "title": "GBIF Backbone Taxonomy: Chelydra serpentina (Linnaeus, 1758)",
+      "locator": "Taxon key 2441905 (Chelydra serpentina); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Testudines > Chelydridae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Common_snapping_turtle",
+      "title": "Wikipedia: Common snapping turtle",
+      "locator": "Summary and taxobox for Common snapping turtle (taxon Chelydra serpentina).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q289435",
+      "title": "Wikidata: Chelydra serpentina (Q289435)",
+      "locator": "Entity Q289435 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

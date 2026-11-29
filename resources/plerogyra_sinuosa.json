@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "plerogyra_sinuosa",
+  "name": {
+    "zh": "卷曲氣泡珊瑚（Plerogyra sinuosa）",
+    "en": "Bubble Coral (Plerogyra sinuosa)",
+    "fr": "Corail à bulles sinueux (Plerogyra sinuosa)",
+    "es": "Plerogyra sinuosa",
+    "ja": "ミズタマサンゴ（Plerogyra sinuosa）",
+    "ko": "Plerogyra sinuosa"
+  },
+  "category": "biological",
+  "description": "卷曲氣泡珊瑚（Plerogyra sinuosa）属于 Plerogyridae，为海洋刺胞动物，在生态系统中属于消费者。文献与数据库记录其关联珊瑚礁、深海等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Bubble Coral (Plerogyra sinuosa) is a marine cnidarian species in family Plerogyridae and functions as a consumer. Reference records associate this taxon with coral reefs and the deep sea; local occurrence and ecological links require independent verification.",
+    "fr": "Corail à bulles sinueux (Plerogyra sinuosa) est une espèce de cnidaire marin de la famille Plerogyridae, jouant un rôle de consommateur. Les données de référence l’associent aux récifs coralliens et les grands fonds marins ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Plerogyra sinuosa es una especie de cnidario marino de la familia Plerogyridae que actúa como consumidor. Los registros de referencia la asocian con los arrecifes de coral y las profundidades marinas; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ミズタマサンゴ（Plerogyra sinuosa）は Plerogyridae に属する海産刺胞動物であり、生態系では消費者として位置づけられる。参照資料ではサンゴ礁、深海などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Plerogyra sinuosa는 Plerogyridae에 속하는 해양 자포동물종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 산호초, 심해 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具辐射对称体形与刺细胞的海洋动物（水螅体、水母体或珊瑚虫群体）；需结合触手或珊瑚杯形态核验。（分类归属：Animalia > Cnidaria > Anthozoa > Scleractinia > Plerogyridae）。"
+  },
+  "properties": [],
+  "formation": "兼有水螅型无性出芽与有性浮浪幼虫散播生活史。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别珊瑚礁、深海生境中的消费者（Plerogyra sinuosa）",
+    "记录 Plerogyra sinuosa 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可开展观测的近岸、海带林、珊瑚礁或海域环境中，保持安全距离原地观察并拍摄 Plerogyra sinuosa 的外部特征。",
+      "conditions": [
+        "已核实观测对象属于 Plerogyra sinuosa（Plerogyridae），且在对应海域或潮间带合法开放观测。",
+        "遵循海洋与野生生物保护规范，不干扰、捕捉或破坏原位基质与栖息个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "水下或潮间带观测相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "worms",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2259273",
+      "title": "GBIF Backbone Taxonomy: Plerogyra sinuosa (Dana, 1846)",
+      "locator": "Taxon key 2259273 (Plerogyra sinuosa); rank SPECIES, status ACCEPTED; classification: Animalia > Cnidaria > Anthozoa > Scleractinia > Plerogyridae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "worms",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=207498",
+      "title": "World Register of Marine Species (WoRMS): Plerogyra sinuosa",
+      "locator": "AphiaID 207498; marine flag isMarine=1, isBrackish=None, status=accepted.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Plerogyra_sinuosa",
+      "title": "Wikipedia: Plerogyra sinuosa",
+      "locator": "Summary and taxobox for Plerogyra sinuosa (taxon Plerogyra sinuosa).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3320168",
+      "title": "Wikidata: Plerogyra sinuosa (Q3320168)",
+      "locator": "Entity Q3320168 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

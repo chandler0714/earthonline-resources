@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "istiophorus_platypterus",
+  "name": {
+    "zh": "平鳍旗鱼（Istiophorus platypterus）",
+    "en": "Indo-Pacific sailfish (Istiophorus platypterus)",
+    "fr": "Voilier de l'Indo-Pacifique (Istiophorus platypterus)",
+    "es": "Istiophorus platypterus",
+    "ja": "バショウカジキ（Istiophorus platypterus）",
+    "ko": "돛새치 (Istiophorus platypterus)"
+  },
+  "category": "biological",
+  "description": "平鳍旗鱼（Istiophorus platypterus）属于 Istiophoridae，为海洋鱼类，在生态系统中属于消费者。文献记录其可能出现于远洋等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Indo-Pacific sailfish (Istiophorus platypterus) is a marine fish species in family Istiophoridae and functions as a consumer. Reference records associate this taxon with the open ocean; local occurrence and ecological links require independent verification.",
+    "fr": "Voilier de l'Indo-Pacifique (Istiophorus platypterus) est une espèce de poisson marin de la famille Istiophoridae, jouant un rôle de consommateur. Les données de référence l’associent au large océanique ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Istiophorus platypterus es una especie de pez marino de la familia Istiophoridae que actúa como consumidor. Los registros de referencia la asocian con el océano abierto; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "バショウカジキ（Istiophorus platypterus）は Istiophoridae に属する海水魚類の一種であり、生態系では消費者として位置づけられる。参照資料では外洋などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "돛새치 (Istiophorus platypterus)는 Istiophoridae에 속하는 해양 어류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 외양 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "以鳃呼吸、具鳍的海洋水生脊椎动物；鉴定需核对鳍条、体形、侧线及体色斑纹。（分类归属：Animalia > Chordata > Perciformes > Istiophoridae）。"
+  },
+  "properties": [],
+  "formation": "通过产卵或卵胎生繁殖，生活史涵盖远洋、珊瑚礁、温带海藻林或深海等水层。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别远洋生境中的消费者（Istiophorus platypterus）",
+    "记录 Istiophorus platypterus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可开展观测的近岸、海带林、珊瑚礁或海域环境中，保持安全距离原地观察并拍摄 Istiophorus platypterus 的外部特征。",
+      "conditions": [
+        "已核实观测对象属于 Istiophorus platypterus（Istiophoridae），且在对应海域或潮间带合法开放观测。",
+        "遵循海洋与野生生物保护规范，不干扰、捕捉或破坏原位基质与栖息个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "水下摄影设备"
+      ],
+      "source_ids": [
+        "gbif",
+        "worms",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5211984",
+      "title": "GBIF Backbone Taxonomy: Istiophorus platypterus (Shaw, 1792)",
+      "locator": "Taxon key 5211984 (Istiophorus platypterus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Perciformes > Istiophoridae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "worms",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=158812",
+      "title": "World Register of Marine Species (WoRMS): Istiophorus platypterus",
+      "locator": "AphiaID 158812; marine flag isMarine=1, isBrackish=0, status=accepted.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Indo-Pacific_sailfish",
+      "title": "Wikipedia: Indo-Pacific sailfish",
+      "locator": "Summary and taxobox for Indo-Pacific sailfish (taxon Istiophorus platypterus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q694527",
+      "title": "Wikidata: Istiophorus platypterus (Q694527)",
+      "locator": "Entity Q694527 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

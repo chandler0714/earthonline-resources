@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "alces_alces",
+  "name": {
+    "zh": "驼鹿（Alces alces）",
+    "en": "Moose (Alces alces)",
+    "fr": "Élan (Alces alces)",
+    "es": "Alces alces",
+    "ja": "ヘラジカ（Alces alces）",
+    "ko": "말코손바닥사슴 (Alces alces)"
+  },
+  "category": "biological",
+  "description": "驼鹿（Alces alces）属于 Cervidae，为陆生哺乳动物，在生态系统中属于消费者。文献记录其可能出现于寒带针叶林、湿地、温带森林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Moose (Alces alces) is a terrestrial or semi-aquatic mammal species in family Cervidae and functions as a consumer. Reference records associate this taxon with boreal forests, wetlands and temperate forests; local occurrence and ecological links require independent verification.",
+    "fr": "Élan (Alces alces) est une espèce de mammifère terrestre ou semi-aquatique de la famille Cervidae, jouant un rôle de consommateur. Les données de référence l’associent aux forêts boréales, les zones humides et les forêts tempérées ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Alces alces es una especie de mamífero terrestre o semiacuático de la familia Cervidae que actúa como consumidor. Los registros de referencia la asocian con los bosques boreales, los humedales y los bosques templados; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ヘラジカ（Alces alces）は Cervidae に属する陸生・半水生の哺乳類であり、生態系では消費者として位置づけられる。参照資料では亜寒帯針葉樹林、湿地、温帯林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "말코손바닥사슴 (Alces alces)는 Cervidae에 속하는 육상·반수생 포유류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 아한대 침엽수림, 습지, 온대림 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具被毛的恒温脊椎动物；野外辨认需结合体型轮廓、毛色斑纹及头角或足迹线索。（分类归属：Animalia > Chordata > Mammalia > Artiodactyla > Cervidae）。"
+  },
+  "properties": [],
+  "formation": "哺乳动物繁殖方式依类群而异（胎生或单孔类卵生），种群受生境与食物网条件影响。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别寒带针叶林、湿地、温带森林生境中的消费者（Alces alces）",
+    "记录 Alces alces 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Alces alces 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Alces alces（Cervidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2440940",
+      "title": "GBIF Backbone Taxonomy: Alces alces (Linnaeus, 1758)",
+      "locator": "Taxon key 2440940 (Alces alces); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Mammalia > Artiodactyla > Cervidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Moose",
+      "title": "Wikipedia: Moose",
+      "locator": "Summary and taxobox for Moose (taxon Alces alces).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q35517",
+      "title": "Wikidata: Alces alces (Q35517)",
+      "locator": "Entity Q35517 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

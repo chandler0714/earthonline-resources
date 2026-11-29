@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "crotalus_atrox",
+  "name": {
+    "zh": "西部菱背響尾蛇（Crotalus atrox）",
+    "en": "Western diamondback rattlesnake (Crotalus atrox)",
+    "fr": "Crotalus atrox",
+    "es": "Crotalus atrox",
+    "ja": "ニシダイヤガラガラヘビ（Crotalus atrox）",
+    "ko": "Crotalus atrox"
+  },
+  "category": "biological",
+  "description": "西部菱背響尾蛇（Crotalus atrox）属于 Viperidae，为陆生爬行动物，在生态系统中属于消费者。文献记录其可能出现于沙漠、灌丛、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Western diamondback rattlesnake (Crotalus atrox) is a terrestrial or freshwater reptile species in family Viperidae and functions as a consumer. Reference records associate this taxon with deserts, shrublands and grasslands; local occurrence and ecological links require independent verification.",
+    "fr": "Crotalus atrox est une espèce de reptile terrestre ou d’eau douce de la famille Viperidae, jouant un rôle de consommateur. Les données de référence l’associent aux déserts, les zones arbustives et les prairies ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Crotalus atrox es una especie de reptil terrestre o de agua dulce de la familia Viperidae que actúa como consumidor. Los registros de referencia la asocian con los desiertos, los matorrales y los pastizales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ニシダイヤガラガラヘビ（Crotalus atrox）は Viperidae に属する陸生・淡水の爬虫類であり、生態系では消費者として位置づけられる。参照資料では砂漠、低木林、草原などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Crotalus atrox는 Viperidae에 속하는 육상·담수 파충류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 사막, 관목지, 초원 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "体表覆角质鳞片或骨板的变温脊椎动物；物种鉴定须核对鳞序、体色斑纹及头部特征。（分类归属：Animalia > Chordata > Squamata > Viperidae）。"
+  },
+  "properties": [],
+  "formation": "多为卵生（部分种类卵胎生），活动节律受环境温度影响显著。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别沙漠、灌丛、草原生境中的消费者（Crotalus atrox）",
+    "记录 Crotalus atrox 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Crotalus atrox 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Crotalus atrox（Viperidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2444356",
+      "title": "GBIF Backbone Taxonomy: Crotalus atrox Baird & Girard, 1853",
+      "locator": "Taxon key 2444356 (Crotalus atrox); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Squamata > Viperidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Western_diamondback_rattlesnake",
+      "title": "Wikipedia: Western diamondback rattlesnake",
+      "locator": "Summary and taxobox for Western diamondback rattlesnake (taxon Crotalus atrox).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q222287",
+      "title": "Wikidata: Crotalus atrox (Q222287)",
+      "locator": "Entity Q222287 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

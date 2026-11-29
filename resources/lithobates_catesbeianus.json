@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "lithobates_catesbeianus",
+  "name": {
+    "zh": "牛蛙（Lithobates catesbeianus）",
+    "en": "Rana catesbeiana (Lithobates catesbeianus)",
+    "fr": "Ouaouaron (Lithobates catesbeianus)",
+    "es": "Rana catesbeiana (Lithobates catesbeianus)",
+    "ja": "ウシガエル（Lithobates catesbeianus）",
+    "ko": "황소개구리 (Lithobates catesbeianus)"
+  },
+  "category": "biological",
+  "description": "牛蛙（Lithobates catesbeianus）属于 Ranidae，为两栖动物，在生态系统中属于消费者。文献记录其可能出现于湖泊与池塘、湿地、河流与溪流等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Rana catesbeiana (Lithobates catesbeianus) is a amphibian species in family Ranidae and functions as a consumer. Reference records associate this taxon with lakes and ponds, wetlands and rivers and streams; local occurrence and ecological links require independent verification.",
+    "fr": "Ouaouaron (Lithobates catesbeianus) est une espèce d’amphibien de la famille Ranidae, jouant un rôle de consommateur. Les données de référence l’associent aux lacs et étangs, les zones humides et les rivières et ruisseaux ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Rana catesbeiana (Lithobates catesbeianus) es una especie de anfibio de la familia Ranidae que actúa como consumidor. Los registros de referencia la asocian con los lagos y estanques, los humedales y los ríos y arroyos; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ウシガエル（Lithobates catesbeianus）は Ranidae に属する両生類の一種であり、生態系では消費者として位置づけられる。参照資料では湖沼、湿地、河川・渓流などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "황소개구리 (Lithobates catesbeianus)는 Ranidae에 속하는 양서류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 호수와 연못, 습지, 하천과 시내 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "皮肤裸露湿润、无鳞片的脊椎动物；须结合体型、皮肤腺体、斑纹与鸣声特征核验。（分类归属：Animalia > Chordata > Amphibia > Anura > Ranidae）。"
+  },
+  "properties": [],
+  "formation": "多在淡水或湿润生境中产卵并经历幼体变态发育（部分物种保留幼态特征）。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别湖泊与池塘、湿地、河流与溪流生境中的消费者（Lithobates catesbeianus）",
+    "记录 Lithobates catesbeianus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Lithobates catesbeianus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Lithobates catesbeianus（Ranidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2427091",
+      "title": "GBIF Backbone Taxonomy: Lithobates catesbeianus (Shaw, 1802)",
+      "locator": "Taxon key 2427091 (Lithobates catesbeianus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Amphibia > Anura > Ranidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/American_bullfrog",
+      "title": "Wikipedia: American bullfrog",
+      "locator": "Summary and taxobox for American bullfrog (taxon Lithobates catesbeianus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q159404",
+      "title": "Wikidata: Lithobates catesbeianus (Q159404)",
+      "locator": "Entity Q159404 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

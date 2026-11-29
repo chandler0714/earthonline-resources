@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "tadarida_brasiliensis",
+  "name": {
+    "zh": "墨西哥游离尾蝠（Tadarida brasiliensis）",
+    "en": "Mexican Free-tailed Bat (Tadarida brasiliensis)",
+    "fr": "Tadaride du Brésil (Tadarida brasiliensis)",
+    "es": "Tadarida brasiliensis",
+    "ja": "メキシコオヒキコウモリ（Tadarida brasiliensis）",
+    "ko": "멕시코자유꼬리박쥐 (Tadarida brasiliensis)"
+  },
+  "category": "biological",
+  "description": "墨西哥游离尾蝠（Tadarida brasiliensis）属于 Molossidae，为翼手目飞行哺乳动物（蝙蝠），在生态系统中属于消费者。文献记录其可能出现于沙漠、灌丛、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Mexican Free-tailed Bat (Tadarida brasiliensis) is a flying mammal species (bat) in family Molossidae and functions as a consumer. Reference records associate this taxon with deserts, shrublands and grasslands; local occurrence and ecological links require independent verification.",
+    "fr": "Tadaride du Brésil (Tadarida brasiliensis) est une espèce de mammifère volant (chauve-souris) de la famille Molossidae, jouant un rôle de consommateur. Les données de référence l’associent aux déserts, les zones arbustives et les prairies ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Tadarida brasiliensis es una especie de mamífero volador (murciélago) de la familia Molossidae que actúa como consumidor. Los registros de referencia la asocian con los desiertos, los matorrales y los pastizales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "メキシコオヒキコウモリ（Tadarida brasiliensis）は Molossidae に属する翼手目（コウモリ類）の一種であり、生態系では消費者として位置づけられる。参照資料では砂漠、低木林、草原などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "멕시코자유꼬리박쥐 (Tadarida brasiliensis)는 Molossidae에 속하는 익수목(박쥐류) 포유류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 사막, 관목지, 초원 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "前肢特化为翼膜的唯一具持续飞行能力哺乳动物；夜行观察须借助声学或安全影像核验。（分类归属：Animalia > Chordata > Mammalia > Chiroptera > Molossidae）。"
+  },
+  "properties": [],
+  "formation": "胎生哺乳，白天栖息于树洞、岩缝或洞穴，夜间出外觅食。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别沙漠、灌丛、草原生境中的消费者（Tadarida brasiliensis）",
+    "记录 Tadarida brasiliensis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Tadarida brasiliensis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Tadarida brasiliensis（Molossidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "超声波探测仪或红外记录设备"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2433011",
+      "title": "GBIF Backbone Taxonomy: Tadarida brasiliensis (I.Geoffroy, 1824)",
+      "locator": "Taxon key 2433011 (Tadarida brasiliensis); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Mammalia > Chiroptera > Molossidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Mexican_free-tailed_bat",
+      "title": "Wikipedia: Mexican free-tailed bat",
+      "locator": "Summary and taxobox for Mexican free-tailed bat (taxon Tadarida brasiliensis).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q913930",
+      "title": "Wikidata: Tadarida brasiliensis (Q913930)",
+      "locator": "Entity Q913930 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

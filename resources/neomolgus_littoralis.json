@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "neomolgus_littoralis",
+  "name": {
+    "zh": "Neomolgus littoralis",
+    "en": "Neomulgus littoralis (Neomolgus littoralis)",
+    "fr": "Neomolgus littoralis",
+    "es": "Ácaro de terciopelo rojo (Neomolgus littoralis)",
+    "ja": "イソテングダニ（Neomolgus littoralis）",
+    "ko": "Neomolgus littoralis"
+  },
+  "category": "biological",
+  "description": "Neomolgus littoralis属于 Bdellidae，为陆生或淡水无脊椎动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Neomulgus littoralis (Neomolgus littoralis) is a terrestrial or freshwater invertebrate species in family Bdellidae and functions as a consumer. Reference records associate this taxon with temperate forests, grasslands and shrublands; local occurrence and ecological links require independent verification.",
+    "fr": "Neomolgus littoralis est une espèce d’invertébré terrestre ou d’eau douce de la famille Bdellidae, jouant un rôle de consommateur. Les données de référence l’associent aux forêts tempérées, les prairies et les zones arbustives ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Ácaro de terciopelo rojo (Neomolgus littoralis) es una especie de invertebrado terrestre o de agua dulce de la familia Bdellidae que actúa como consumidor. Los registros de referencia la asocian con los bosques templados, los pastizales y los matorrales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "イソテングダニ（Neomolgus littoralis）は Bdellidae に属する陸生・淡水の無脊椎動物であり、生態系では消費者として位置づけられる。参照資料では温帯林、草原、低木林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Neomolgus littoralis는 Bdellidae에 속하는 육상·담수 무척추동물종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 온대림, 초원, 관목지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "无脊椎结构的多细胞动物；野外辨认需结合体节、附肢、外壳或螯足形态特征。（分类归属：Animalia > Arthropoda > Arachnida > Trombidiformes > Bdellidae）。"
+  },
+  "properties": [],
+  "formation": "通过卵生或无性/有性繁殖完成生活史，依赖微生境湿度与基质条件。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、草原、灌丛生境中的消费者（Neomolgus littoralis）",
+    "记录 Neomolgus littoralis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Neomolgus littoralis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Neomolgus littoralis（Bdellidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "微距相机或放大镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2180531",
+      "title": "GBIF Backbone Taxonomy: Neomolgus littoralis (Linnaeus, 1745)",
+      "locator": "Taxon key 2180531 (Neomolgus littoralis); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Trombidiformes > Bdellidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Neomolgus_littoralis",
+      "title": "Wikipedia: Neomolgus littoralis",
+      "locator": "Summary and taxobox for Neomolgus littoralis (taxon Neomolgus littoralis).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4629000",
+      "title": "Wikidata: Neomolgus littoralis (Q4629000)",
+      "locator": "Entity Q4629000 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

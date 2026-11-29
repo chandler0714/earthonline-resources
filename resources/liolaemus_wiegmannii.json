@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "liolaemus_wiegmannii",
+  "name": {
+    "zh": "Liolaemus wiegmannii",
+    "en": "Wiegmann's Tree Lizard (Liolaemus wiegmannii)",
+    "fr": "Liolaemus wiegmannii",
+    "es": "Lagartija de Wiegmann (Liolaemus wiegmannii)",
+    "ja": "Liolaemus wiegmannii",
+    "ko": "Liolaemus wiegmannii"
+  },
+  "category": "biological",
+  "description": "Liolaemus wiegmannii属于 Liolaemidae，为陆生爬行动物，在生态系统中属于消费者。文献与数据库记录其关联灌丛、温带森林、沙漠等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Wiegmann's Tree Lizard (Liolaemus wiegmannii) is a terrestrial or freshwater reptile species in family Liolaemidae and functions as a consumer. Reference records associate this taxon with shrublands, temperate forests and deserts; local occurrence and ecological links require independent verification.",
+    "fr": "Liolaemus wiegmannii est une espèce de reptile terrestre ou d’eau douce de la famille Liolaemidae, jouant un rôle de consommateur. Les données de référence l’associent aux zones arbustives, les forêts tempérées et les déserts ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Lagartija de Wiegmann (Liolaemus wiegmannii) es una especie de reptil terrestre o de agua dulce de la familia Liolaemidae que actúa como consumidor. Los registros de referencia la asocian con los matorrales, los bosques templados y los desiertos; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Liolaemus wiegmanniiは Liolaemidae に属する陸生・淡水の爬虫類であり、生態系では消費者として位置づけられる。参照資料では低木林、温帯林、砂漠などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Liolaemus wiegmannii는 Liolaemidae에 속하는 육상·담수 파충류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 관목지, 온대림, 사막 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "体表覆角质鳞片或骨板的变温脊椎动物；物种鉴定须核对鳞序、体色斑纹及头部特征。（分类归属：Animalia > Chordata > Squamata > Liolaemidae）。"
+  },
+  "properties": [],
+  "formation": "多为卵生（部分种类卵胎生），活动节律受环境温度影响显著。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别灌丛、温带森林、沙漠生境中的消费者（Liolaemus wiegmannii）",
+    "记录 Liolaemus wiegmannii 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Liolaemus wiegmannii 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Liolaemus wiegmannii（Liolaemidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2460403",
+      "title": "GBIF Backbone Taxonomy: Liolaemus wiegmannii (Duméril & Bibron, 1837)",
+      "locator": "Taxon key 2460403 (Liolaemus wiegmannii); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Squamata > Liolaemidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Liolaemus_wiegmannii",
+      "title": "Wikipedia: Liolaemus wiegmannii",
+      "locator": "Summary and taxobox for Liolaemus wiegmannii (taxon Liolaemus wiegmannii).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5066646",
+      "title": "Wikidata: Liolaemus wiegmannii (Q5066646)",
+      "locator": "Entity Q5066646 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

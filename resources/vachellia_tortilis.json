@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "vachellia_tortilis",
+  "name": {
+    "zh": "扭荚金合欢（Vachellia tortilis）",
+    "en": "Acacia tortilis (Vachellia tortilis)",
+    "fr": "Acacia tortilis (Vachellia tortilis)",
+    "es": "Acacia tortilis (Vachellia tortilis)",
+    "ja": "Vachellia tortilis",
+    "ko": "우산아카시아나무 (Vachellia tortilis)"
+  },
+  "category": "biological",
+  "description": "扭荚金合欢（Vachellia tortilis）属于 Fabaceae，为木本乔木植物，在生态系统中属于初级生产者。文献记录其可能出现于稀树草原、沙漠等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Acacia tortilis (Vachellia tortilis) is a woody tree species in family Fabaceae and functions as a primary producer. Reference records associate this taxon with savannas and deserts; local occurrence and ecological links require independent verification.",
+    "fr": "Acacia tortilis (Vachellia tortilis) est une espèce d’arbre ligneux de la famille Fabaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux savanes et les déserts ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Acacia tortilis (Vachellia tortilis) es una especie arbórea leñosa de la familia Fabaceae que actúa como productor primario. Los registros de referencia la asocian con las sabanas y los desiertos; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Vachellia tortilisは Fabaceae に属する木本性の高木種であり、生態系では一次生産者として位置づけられる。参照資料ではサバンナ、砂漠などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "우산아카시아나무 (Vachellia tortilis)는 Fabaceae에 속하는 목본성 교목종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 사바나, 사막 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具木质树干与树冠的乔木；野外辨认须结合叶形、树皮、花或球果等植物学特征。（分类归属：Plantae > Tracheophyta > Magnoliopsida > Fabales > Fabaceae）。"
+  },
+  "properties": [],
+  "formation": "通过种子或孢子繁殖，生长与更新受当地气候、土壤与光照条件影响。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别稀树草原、沙漠生境中的初级生产者（Vachellia tortilis）",
+    "记录 Vachellia tortilis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Vachellia tortilis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Vachellia tortilis（Fabaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机或望远镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/3974700",
+      "title": "GBIF Backbone Taxonomy: Vachellia tortilis (Forssk.) Galasso & Banfi",
+      "locator": "Taxon key 3974700 (Vachellia tortilis); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Magnoliopsida > Fabales > Fabaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Vachellia_tortilis",
+      "title": "Wikipedia: Vachellia tortilis",
+      "locator": "Summary and taxobox for Vachellia tortilis (taxon Vachellia tortilis).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1337058",
+      "title": "Wikidata: Vachellia tortilis (Q1337058)",
+      "locator": "Entity Q1337058 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

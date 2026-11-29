@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "tillandsia_pamelae",
+  "name": {
+    "zh": "Tillandsia pamelae",
+    "en": "Tillandsia pamelae",
+    "fr": "Tillandsia pamelae",
+    "es": "Tillandsia pamelae",
+    "ja": "Tillandsia pamelae",
+    "ko": "Tillandsia pamelae"
+  },
+  "category": "biological",
+  "description": "Tillandsia pamelae属于 Bromeliaceae，为草本植物，在生态系统中属于初级生产者。文献与数据库记录其关联热带雨林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Tillandsia pamelae is a herbaceous plant species in family Bromeliaceae and functions as a primary producer. Reference records associate this taxon with tropical rainforests; local occurrence and ecological links require independent verification.",
+    "fr": "Tillandsia pamelae est une espèce herbacée de la famille Bromeliaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux forêts tropicales humides ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Tillandsia pamelae es una especie herbácea de la familia Bromeliaceae que actúa como productor primario. Los registros de referencia la asocian con las selvas tropicales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Tillandsia pamelaeは Bromeliaceae に属する草本植物種であり、生態系では一次生産者として位置づけられる。参照資料では熱帯雨林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Tillandsia pamelae는 Bromeliaceae에 속하는 초본 식물종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 열대우림 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "非木质茎草本植物；野外鉴定须核对叶片排列、花部构造与果实形态。（分类归属：Plantae > Tracheophyta > Liliopsida > Poales > Bromeliaceae）。"
+  },
+  "properties": [],
+  "formation": "主要以种子或地下营养器官完成生活史，物候受季节与水分调节。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别热带雨林生境中的初级生产者（Tillandsia pamelae）",
+    "记录 Tillandsia pamelae 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Tillandsia pamelae 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Tillandsia pamelae（Bromeliaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2695290",
+      "title": "GBIF Backbone Taxonomy: Tillandsia pamelae Rauh",
+      "locator": "Taxon key 2695290 (Tillandsia pamelae); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Bromeliaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Tillandsia_pamelae",
+      "title": "Wikipedia: Tillandsia pamelae",
+      "locator": "Summary and taxobox for Tillandsia pamelae (taxon Tillandsia pamelae).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7802666",
+      "title": "Wikidata: Tillandsia pamelae (Q7802666)",
+      "locator": "Entity Q7802666 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

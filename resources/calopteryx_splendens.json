@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "calopteryx_splendens",
+  "name": {
+    "zh": "华丽色蟌（Calopteryx splendens）",
+    "en": "Banded Demoiselle (Calopteryx splendens)",
+    "fr": "Calopteryx splendens",
+    "es": "Calopteryx splendens",
+    "ja": "Calopteryx splendens",
+    "ko": "Calopteryx splendens"
+  },
+  "category": "biological",
+  "description": "华丽色蟌（Calopteryx splendens）属于 Calopterygidae，为有翅飞行昆虫，在生态系统中属于消费者。文献记录其可能出现于河流与溪流等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Banded Demoiselle (Calopteryx splendens) is a winged flying insect species in family Calopterygidae and functions as a consumer. Reference records associate this taxon with rivers and streams; local occurrence and ecological links require independent verification.",
+    "fr": "Calopteryx splendens est une espèce d’insecte ailé de la famille Calopterygidae, jouant un rôle de consommateur. Les données de référence l’associent aux rivières et ruisseaux ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Calopteryx splendens es una especie de insecto alado de la familia Calopterygidae que actúa como consumidor. Los registros de referencia la asocian con los ríos y arroyos; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Calopteryx splendensは Calopterygidae に属する有翅の飛翔性昆虫であり、生態系では消費者として位置づけられる。参照資料では河川・渓流などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Calopteryx splendens는 Calopterygidae에 속하는 날개 있는 비행 곤충종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 하천과 시내 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具六足、分节体躯及膜质或鳞翅结构的节肢动物；需依据翅脉、翅斑与触角辨认。（分类归属：Animalia > Arthropoda > Insecta > Odonata > Calopterygidae）。"
+  },
+  "properties": [],
+  "formation": "经卵、幼虫、蛹（完全变态）或若虫（不完全变态）阶段羽化为成虫。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别河流与溪流生境中的消费者（Calopteryx splendens）",
+    "记录 Calopteryx splendens 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Calopteryx splendens 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Calopteryx splendens（Calopterygidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "微距相机或望远镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/1427067",
+      "title": "GBIF Backbone Taxonomy: Calopteryx splendens (Harris, 1780)",
+      "locator": "Taxon key 1427067 (Calopteryx splendens); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Insecta > Odonata > Calopterygidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Banded_demoiselle",
+      "title": "Wikipedia: Banded demoiselle",
+      "locator": "Summary and taxobox for Banded demoiselle (taxon Calopteryx splendens).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q909597",
+      "title": "Wikidata: Calopteryx splendens (Q909597)",
+      "locator": "Entity Q909597 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

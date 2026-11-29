@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "nymphaea_alba",
+  "name": {
+    "zh": "白睡莲（Nymphaea alba）",
+    "en": "White Water-lily (Nymphaea alba)",
+    "fr": "Nénuphar blanc (Nymphaea alba)",
+    "es": "Nymphaea alba",
+    "ja": "セイヨウスイレン（Nymphaea alba）",
+    "ko": "알바수련 (Nymphaea alba)"
+  },
+  "category": "biological",
+  "description": "白睡莲（Nymphaea alba）属于 Nymphaeaceae，为淡水维管植物，在生态系统中属于初级生产者。文献记录其可能出现于湖泊与池塘、湿地等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "White Water-lily (Nymphaea alba) is a freshwater aquatic plant species in family Nymphaeaceae and functions as a primary producer. Reference records associate this taxon with lakes and ponds and wetlands; local occurrence and ecological links require independent verification.",
+    "fr": "Nénuphar blanc (Nymphaea alba) est une espèce de plante aquatique d’eau douce de la famille Nymphaeaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux lacs et étangs et les zones humides ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Nymphaea alba es una especie de planta acuática de agua dulce de la familia Nymphaeaceae que actúa como productor primario. Los registros de referencia la asocian con los lagos y estanques y los humedales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "セイヨウスイレン（Nymphaea alba）は Nymphaeaceae に属する淡水性の水生植物種であり、生態系では一次生産者として位置づけられる。参照資料では湖沼、湿地などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "알바수련 (Nymphaea alba)는 Nymphaeaceae에 속하는 담수 수생식물종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 호수와 연못, 습지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "浮水、沉水或挺水淡水维管植物；需依据叶片形态、根茎与花部特征辨认。（分类归属：Plantae > Tracheophyta > Magnoliopsida > Nymphaeales > Nymphaeaceae）。"
+  },
+  "properties": [],
+  "formation": "通过种子、块茎或无性分裂繁殖，依赖静水或缓流淡水环境。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别湖泊与池塘、湿地生境中的初级生产者（Nymphaea alba）",
+    "记录 Nymphaea alba 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Nymphaea alba 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Nymphaea alba（Nymphaeaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2882437",
+      "title": "GBIF Backbone Taxonomy: Nymphaea alba L.",
+      "locator": "Taxon key 2882437 (Nymphaea alba); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Magnoliopsida > Nymphaeales > Nymphaeaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Nymphaea_alba",
+      "title": "Wikipedia: Nymphaea alba",
+      "locator": "Summary and taxobox for Nymphaea alba (taxon Nymphaea alba).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q147030",
+      "title": "Wikidata: Nymphaea alba (Q147030)",
+      "locator": "Entity Q147030 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

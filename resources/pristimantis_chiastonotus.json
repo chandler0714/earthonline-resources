@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "pristimantis_chiastonotus",
+  "name": {
+    "zh": "Pristimantis chiastonotus",
+    "en": "Brownberg Robber Frog (Pristimantis chiastonotus)",
+    "fr": "Pristimante porte-X (Le), Éleuthérodactyle porte-X (Pristimantis chiastonotus)",
+    "es": "Pristimantis chiastonotus",
+    "ja": "Pristimantis chiastonotus",
+    "ko": "Pristimantis chiastonotus"
+  },
+  "category": "biological",
+  "description": "Pristimantis chiastonotus属于 Craugastoridae，为两栖动物，在生态系统中属于消费者。文献与数据库记录其关联湿地、温带森林、湖泊与池塘等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Brownberg Robber Frog (Pristimantis chiastonotus) is a amphibian species in family Craugastoridae and functions as a consumer. Reference records associate this taxon with wetlands, temperate forests and lakes and ponds; local occurrence and ecological links require independent verification.",
+    "fr": "Pristimante porte-X (Le), Éleuthérodactyle porte-X (Pristimantis chiastonotus) est une espèce d’amphibien de la famille Craugastoridae, jouant un rôle de consommateur. Les données de référence l’associent aux zones humides, les forêts tempérées et les lacs et étangs ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Pristimantis chiastonotus es una especie de anfibio de la familia Craugastoridae que actúa como consumidor. Los registros de referencia la asocian con los humedales, los bosques templados y los lagos y estanques; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Pristimantis chiastonotusは Craugastoridae に属する両生類の一種であり、生態系では消費者として位置づけられる。参照資料では湿地、温帯林、湖沼などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Pristimantis chiastonotus는 Craugastoridae에 속하는 양서류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 습지, 온대림, 호수와 연못 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "皮肤裸露湿润、无鳞片的脊椎动物；须结合体型、皮肤腺体、斑纹与鸣声特征核验。（分类归属：Animalia > Chordata > Amphibia > Anura > Craugastoridae）。"
+  },
+  "properties": [],
+  "formation": "多在淡水或湿润生境中产卵并经历幼体变态发育（部分物种保留幼态特征）。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别湿地、温带森林、湖泊与池塘生境中的消费者（Pristimantis chiastonotus）",
+    "记录 Pristimantis chiastonotus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Pristimantis chiastonotus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Pristimantis chiastonotus（Craugastoridae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2425320",
+      "title": "GBIF Backbone Taxonomy: Pristimantis chiastonotus (Lynch & Hoogmoed, 1977)",
+      "locator": "Taxon key 2425320 (Pristimantis chiastonotus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Amphibia > Anura > Craugastoridae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Pristimantis_chiastonotus",
+      "title": "Wikipedia: Pristimantis chiastonotus",
+      "locator": "Summary and taxobox for Pristimantis chiastonotus (taxon Pristimantis chiastonotus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4454540",
+      "title": "Wikidata: Pristimantis chiastonotus (Q4454540)",
+      "locator": "Entity Q4454540 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

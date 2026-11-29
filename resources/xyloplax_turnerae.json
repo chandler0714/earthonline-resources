@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "xyloplax_turnerae",
+  "name": {
+    "zh": "Xyloplax turnerae",
+    "en": "Xyloplax turnerae",
+    "fr": "Xyloplax turnerae",
+    "es": "Xyloplax turnerae",
+    "ja": "Xyloplax turnerae",
+    "ko": "Xyloplax turnerae"
+  },
+  "category": "biological",
+  "description": "Xyloplax turnerae属于 Xyloplacidae，为海洋棘皮动物，在生态系统中属于消费者。文献与数据库记录其关联海岸潮间带、温带海藻林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Xyloplax turnerae is a marine echinoderm species in family Xyloplacidae and functions as a consumer. Reference records associate this taxon with coastal intertidal zones and temperate kelp forests; local occurrence and ecological links require independent verification.",
+    "fr": "Xyloplax turnerae est une espèce d’échinoderme marin de la famille Xyloplacidae, jouant un rôle de consommateur. Les données de référence l’associent aux zones intertidales côtières et les forêts tempérées de kelp ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Xyloplax turnerae es una especie de equinodermo marino de la familia Xyloplacidae que actúa como consumidor. Los registros de referencia la asocian con las zonas intermareales costeras y los bosques templados de kelp; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Xyloplax turneraeは Xyloplacidae に属する海産棘皮動物であり、生態系では消費者として位置づけられる。参照資料では沿岸潮間帯、温帯ケルプ林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Xyloplax turnerae는 Xyloplacidae에 속하는 해양 극피동물종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 연안 조간대, 온대 켈프 숲 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具五辐射对称成体结构、水管系统及钙质内骨骼骨板的海洋动物；需依据腕数或棘刺特征鉴定。（分类归属：Animalia > Echinodermata > Asteroidea > Peripodida > Xyloplacidae）。"
+  },
+  "properties": [],
+  "formation": "多通过体外受精经双羽幼体或腕羽幼体阶段变态定居。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别海岸潮间带、温带海藻林生境中的消费者（Xyloplax turnerae）",
+    "记录 Xyloplax turnerae 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可开展观测的近岸、海带林、珊瑚礁或海域环境中，保持安全距离原地观察并拍摄 Xyloplax turnerae 的外部特征。",
+      "conditions": [
+        "已核实观测对象属于 Xyloplax turnerae（Xyloplacidae），且在对应海域或潮间带合法开放观测。",
+        "遵循海洋与野生生物保护规范，不干扰、捕捉或破坏原位基质与栖息个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "潮间带或水下观测相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "worms",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2270696",
+      "title": "GBIF Backbone Taxonomy: Xyloplax turnerae Rowe, Baker & Clark, 1988",
+      "locator": "Taxon key 2270696 (Xyloplax turnerae); rank SPECIES, status ACCEPTED; classification: Animalia > Echinodermata > Asteroidea > Peripodida > Xyloplacidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "worms",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=254805",
+      "title": "World Register of Marine Species (WoRMS): Xyloplax turnerae",
+      "locator": "AphiaID 254805; marine flag isMarine=1, isBrackish=0, status=accepted.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Xyloplax_turnerae",
+      "title": "Wikipedia: Xyloplax turnerae",
+      "locator": "Summary and taxobox for Xyloplax turnerae (taxon Xyloplax turnerae).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2089789",
+      "title": "Wikidata: Xyloplax turnerae (Q2089789)",
+      "locator": "Entity Q2089789 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "aptenodytes_forsteri",
+  "name": {
+    "zh": "皇帝企鹅（Aptenodytes forsteri）",
+    "en": "Emperor Penguin (Aptenodytes forsteri)",
+    "fr": "Manchot empereur (Aptenodytes forsteri)",
+    "es": "Aptenodytes forsteri",
+    "ja": "コウテイペンギン（Aptenodytes forsteri）",
+    "ko": "황제펭귄 (Aptenodytes forsteri)"
+  },
+  "category": "biological",
+  "description": "皇帝企鹅（Aptenodytes forsteri）属于 Spheniscidae，为海生潜泳鸟类（企鹅），在生态系统中属于消费者。文献记录其可能出现于远洋、海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Emperor Penguin (Aptenodytes forsteri) is a marine diving bird species in family Spheniscidae and functions as a consumer. Reference records associate this taxon with the open ocean and coastal intertidal zones; local occurrence and ecological links require independent verification.",
+    "fr": "Manchot empereur (Aptenodytes forsteri) est une espèce d’oiseau marin plongeur de la famille Spheniscidae, jouant un rôle de consommateur. Les données de référence l’associent au large océanique et les zones intertidales côtières ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Aptenodytes forsteri es una especie de ave marina buceadora de la familia Spheniscidae que actúa como consumidor. Los registros de referencia la asocian con el océano abierto y las zonas intermareales costeras; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "コウテイペンギン（Aptenodytes forsteri）は Spheniscidae に属する海生の潜水鳥類（ペンギン類）であり、生態系では消費者として位置づけられる。参照資料では外洋、沿岸潮間帯などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "황제펭귄 (Aptenodytes forsteri)는 Spheniscidae에 속하는 해양 잠수 조류(펭귄류)종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 외양, 연안 조간대 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "前肢特化为鳍状桨翼的海洋鸟类；需依据体型、头部及胸部羽斑辨认。（分类归属：Animalia > Chordata > Aves > Sphenisciformes > Spheniscidae）。"
+  },
+  "properties": [],
+  "formation": "卵生繁殖，在海冰或沿岸陆地筑巢育雏，并于海域潜水捕食。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别远洋、海岸潮间带生境中的消费者（Aptenodytes forsteri）",
+    "记录 Aptenodytes forsteri 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可开展观测的近岸、海带林、珊瑚礁或海域环境中，保持安全距离原地观察并拍摄 Aptenodytes forsteri 的外部特征。",
+      "conditions": [
+        "已核实观测对象属于 Aptenodytes forsteri（Spheniscidae），且在对应海域或潮间带合法开放观测。",
+        "遵循海洋与野生生物保护规范，不干扰、捕捉或破坏原位基质与栖息个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "worms",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2481661",
+      "title": "GBIF Backbone Taxonomy: Aptenodytes forsteri G.R.Gray, 1844",
+      "locator": "Taxon key 2481661 (Aptenodytes forsteri); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Aves > Sphenisciformes > Spheniscidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "worms",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=225773",
+      "title": "World Register of Marine Species (WoRMS): Aptenodytes forsteri",
+      "locator": "AphiaID 225773; marine flag isMarine=1, isBrackish=None, status=accepted.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Emperor_penguin",
+      "title": "Wikipedia: Emperor penguin",
+      "locator": "Summary and taxobox for Emperor penguin (taxon Aptenodytes forsteri).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q161829",
+      "title": "Wikidata: Aptenodytes forsteri (Q161829)",
+      "locator": "Entity Q161829 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

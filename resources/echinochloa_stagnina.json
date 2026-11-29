@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "echinochloa_stagnina",
+  "name": {
+    "zh": "Echinochloa stagnina",
+    "en": "Hippo Grass (Echinochloa stagnina)",
+    "fr": "Echinochloa stagnina",
+    "es": "Echinochloa stagnina",
+    "ja": "Echinochloa stagnina",
+    "ko": "Echinochloa stagnina"
+  },
+  "category": "biological",
+  "description": "Echinochloa stagnina属于 Poaceae，为禾本科草本植物，在生态系统中属于初级生产者。文献与数据库记录其关联草原、稀树草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Hippo Grass (Echinochloa stagnina) is a grass species in family Poaceae and functions as a primary producer. Reference records associate this taxon with grasslands and savannas; local occurrence and ecological links require independent verification.",
+    "fr": "Echinochloa stagnina est une espèce de graminée de la famille Poaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux prairies et les savanes ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Echinochloa stagnina es una especie de gramínea de la familia Poaceae que actúa como productor primario. Los registros de referencia la asocian con los pastizales y las sabanas; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Echinochloa stagninaは Poaceae に属するイネ科の草本種であり、生態系では一次生産者として位置づけられる。参照資料では草原、サバンナなどとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Echinochloa stagnina는 Poaceae에 속하는 벼과 초본종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 초원, 사바나 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具窄长叶片与穗状或圆锥花序的禾草；辨认需结合小穗与叶舌结构。（分类归属：Plantae > Tracheophyta > Liliopsida > Poales > Poaceae）。"
+  },
+  "properties": [],
+  "formation": "通过颖果繁殖并常借分蘖或根茎扩展，是草原或湿地重要初级生产者。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别草原、稀树草原生境中的初级生产者（Echinochloa stagnina）",
+    "记录 Echinochloa stagnina 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Echinochloa stagnina 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Echinochloa stagnina（Poaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机或放大镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2702806",
+      "title": "GBIF Backbone Taxonomy: Echinochloa stagnina (Retz.) P.Beauv.",
+      "locator": "Taxon key 2702806 (Echinochloa stagnina); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Poaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Echinochloa_stagnina",
+      "title": "Wikipedia: Echinochloa stagnina",
+      "locator": "Summary and taxobox for Echinochloa stagnina (taxon Echinochloa stagnina).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1943984",
+      "title": "Wikidata: Echinochloa stagnina (Q1943984)",
+      "locator": "Entity Q1943984 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

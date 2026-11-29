@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "anax_junius",
+  "name": {
+    "zh": "Anax junius",
+    "en": "Green Darner (Anax junius)",
+    "fr": "Anax de juin (Anax junius)",
+    "es": "Anax junius",
+    "ja": "アメリカギンヤンマ（Anax junius）",
+    "ko": "Anax junius"
+  },
+  "category": "biological",
+  "description": "Anax junius属于 Aeshnidae，为有翅飞行昆虫，在生态系统中属于消费者。文献记录其可能出现于湿地、湖泊与池塘、河流与溪流等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Green Darner (Anax junius) is a winged flying insect species in family Aeshnidae and functions as a consumer. Reference records associate this taxon with wetlands, lakes and ponds and rivers and streams; local occurrence and ecological links require independent verification.",
+    "fr": "Anax de juin (Anax junius) est une espèce d’insecte ailé de la famille Aeshnidae, jouant un rôle de consommateur. Les données de référence l’associent aux zones humides, les lacs et étangs et les rivières et ruisseaux ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Anax junius es una especie de insecto alado de la familia Aeshnidae que actúa como consumidor. Los registros de referencia la asocian con los humedales, los lagos y estanques y los ríos y arroyos; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "アメリカギンヤンマ（Anax junius）は Aeshnidae に属する有翅の飛翔性昆虫であり、生態系では消費者として位置づけられる。参照資料では湿地、湖沼、河川・渓流などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Anax junius는 Aeshnidae에 속하는 날개 있는 비행 곤충종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 습지, 호수와 연못, 하천과 시내 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具六足、分节体躯及膜质或鳞翅结构的节肢动物；需依据翅脉、翅斑与触角辨认。（分类归属：Animalia > Arthropoda > Insecta > Odonata > Aeshnidae）。"
+  },
+  "properties": [],
+  "formation": "经卵、幼虫、蛹（完全变态）或若虫（不完全变态）阶段羽化为成虫。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别湿地、湖泊与池塘、河流与溪流生境中的消费者（Anax junius）",
+    "记录 Anax junius 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Anax junius 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Anax junius（Aeshnidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "微距相机或望远镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5051741",
+      "title": "GBIF Backbone Taxonomy: Anax junius (Drury, 1773)",
+      "locator": "Taxon key 5051741 (Anax junius); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Insecta > Odonata > Aeshnidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Green_darner",
+      "title": "Wikipedia: Green darner",
+      "locator": "Summary and taxobox for Green darner (taxon Anax junius).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q175808",
+      "title": "Wikidata: Anax junius (Q175808)",
+      "locator": "Entity Q175808 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "lavandula_angustifolia",
+  "name": {
+    "zh": "狭叶薰衣草（Lavandula angustifolia）",
+    "en": "Garden Lavender (Lavandula angustifolia)",
+    "fr": "Lavandula angustifolia",
+    "es": "Lavandula angustifolia",
+    "ja": "真正ラベンダー（Lavandula angustifolia）",
+    "ko": "라벤더 (Lavandula angustifolia)"
+  },
+  "category": "biological",
+  "description": "狭叶薰衣草（Lavandula angustifolia）属于 Lamiaceae，为灌木植物，在生态系统中属于初级生产者。文献记录其可能出现于灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Garden Lavender (Lavandula angustifolia) is a shrub species in family Lamiaceae and functions as a primary producer. Reference records associate this taxon with shrublands; local occurrence and ecological links require independent verification.",
+    "fr": "Lavandula angustifolia est une espèce d’arbuste de la famille Lamiaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux zones arbustives ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Lavandula angustifolia es una especie arbustiva de la familia Lamiaceae que actúa como productor primario. Los registros de referencia la asocian con los matorrales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "真正ラベンダー（Lavandula angustifolia）は Lamiaceae に属する低木種であり、生態系では一次生産者として位置づけられる。参照資料では低木林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "라벤더 (Lavandula angustifolia)는 Lamiaceae에 속하는 관목종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 관목지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "多分枝的木本或半木本灌木；须依据叶片、茎枝与繁殖器官特征核验物种。（分类归属：Plantae > Tracheophyta > Magnoliopsida > Lamiales > Lamiaceae）。"
+  },
+  "properties": [],
+  "formation": "主要通过种子或营养繁殖更新，常见于对应灌丛、林缘或极端气候生境。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别灌丛生境中的初级生产者（Lavandula angustifolia）",
+    "记录 Lavandula angustifolia 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Lavandula angustifolia 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Lavandula angustifolia（Lamiaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2927305",
+      "title": "GBIF Backbone Taxonomy: Lavandula angustifolia Mill.",
+      "locator": "Taxon key 2927305 (Lavandula angustifolia); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Magnoliopsida > Lamiales > Lamiaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Lavandula_angustifolia",
+      "title": "Wikipedia: Lavandula angustifolia",
+      "locator": "Summary and taxobox for Lavandula angustifolia (taxon Lavandula angustifolia).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q42081",
+      "title": "Wikidata: Lavandula angustifolia (Q42081)",
+      "locator": "Entity Q42081 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

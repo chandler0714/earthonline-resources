@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "andrias_japonicus",
+  "name": {
+    "zh": "日本大鲵（Andrias japonicus）",
+    "en": "Japanese giant salamander (Andrias japonicus)",
+    "fr": "Andrias japonicus",
+    "es": "Andrias japonicus",
+    "ja": "オオサンショウウオ（Andrias japonicus）",
+    "ko": "일본장수도롱뇽 (Andrias japonicus)"
+  },
+  "category": "biological",
+  "description": "日本大鲵（Andrias japonicus）属于 Cryptobranchidae，为两栖动物，在生态系统中属于消费者。文献记录其可能出现于河流与溪流等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Japanese giant salamander (Andrias japonicus) is a amphibian species in family Cryptobranchidae and functions as a consumer. Reference records associate this taxon with rivers and streams; local occurrence and ecological links require independent verification.",
+    "fr": "Andrias japonicus est une espèce d’amphibien de la famille Cryptobranchidae, jouant un rôle de consommateur. Les données de référence l’associent aux rivières et ruisseaux ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Andrias japonicus es una especie de anfibio de la familia Cryptobranchidae que actúa como consumidor. Los registros de referencia la asocian con los ríos y arroyos; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "オオサンショウウオ（Andrias japonicus）は Cryptobranchidae に属する両生類の一種であり、生態系では消費者として位置づけられる。参照資料では河川・渓流などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "일본장수도롱뇽 (Andrias japonicus)는 Cryptobranchidae에 속하는 양서류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 하천과 시내 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "皮肤裸露湿润、无鳞片的脊椎动物；须结合体型、皮肤腺体、斑纹与鸣声特征核验。（分类归属：Animalia > Chordata > Amphibia > Caudata > Cryptobranchidae）。"
+  },
+  "properties": [],
+  "formation": "多在淡水或湿润生境中产卵并经历幼体变态发育（部分物种保留幼态特征）。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别河流与溪流生境中的消费者（Andrias japonicus）",
+    "记录 Andrias japonicus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Andrias japonicus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Andrias japonicus（Cryptobranchidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2432039",
+      "title": "GBIF Backbone Taxonomy: Andrias japonicus (Temminck, 1836)",
+      "locator": "Taxon key 2432039 (Andrias japonicus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Amphibia > Caudata > Cryptobranchidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Japanese_giant_salamander",
+      "title": "Wikipedia: Japanese giant salamander",
+      "locator": "Summary and taxobox for Japanese giant salamander (taxon Andrias japonicus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q112045",
+      "title": "Wikidata: Andrias japonicus (Q112045)",
+      "locator": "Entity Q112045 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

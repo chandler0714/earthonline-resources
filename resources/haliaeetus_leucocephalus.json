@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "haliaeetus_leucocephalus",
+  "name": {
+    "zh": "白头海雕（Haliaeetus leucocephalus）",
+    "en": "Bald eagle (Haliaeetus leucocephalus)",
+    "fr": "Pygargue à tête blanche (Haliaeetus leucocephalus)",
+    "es": "Haliaeetus leucocephalus",
+    "ja": "ハクトウワシ（Haliaeetus leucocephalus）",
+    "ko": "흰머리수리 (Haliaeetus leucocephalus)"
+  },
+  "category": "biological",
+  "description": "白头海雕（Haliaeetus leucocephalus）属于 Accipitridae，为飞行鸟类，在生态系统中属于消费者。文献记录其可能出现于温带森林、河流与溪流、湖泊与池塘、海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Bald eagle (Haliaeetus leucocephalus) is a flying bird species in family Accipitridae and functions as a consumer. Reference records associate this taxon with temperate forests, rivers and streams, lakes and ponds and coastal intertidal zones; local occurrence and ecological links require independent verification.",
+    "fr": "Pygargue à tête blanche (Haliaeetus leucocephalus) est une espèce d’oiseau volant de la famille Accipitridae, jouant un rôle de consommateur. Les données de référence l’associent aux forêts tempérées, les rivières et ruisseaux, les lacs et étangs et les zones intertidales côtières ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Haliaeetus leucocephalus es una especie de ave voladora de la familia Accipitridae que actúa como consumidor. Los registros de referencia la asocian con los bosques templados, los ríos y arroyos, los lagos y estanques y las zonas intermareales costeras; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ハクトウワシ（Haliaeetus leucocephalus）は Accipitridae に属する飛翔性鳥類であり、生態系では消費者として位置づけられる。参照資料では温帯林、河川・渓流、湖沼、沿岸潮間帯などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "흰머리수리 (Haliaeetus leucocephalus)는 Accipitridae에 속하는 비행성 조류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 온대림, 하천과 시내, 호수와 연못, 연안 조간대 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具飞羽与喙部结构的恒温脊椎动物；野外观察须结合羽色、翼形、喙型与鸣声辨认。（分类归属：Animalia > Chordata > Aves > Accipitriformes > Accipitridae）。"
+  },
+  "properties": [],
+  "formation": "卵生筑巢或地面孵卵繁殖，部分物种具有季节性迁徙习性。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、河流与溪流、湖泊与池塘、海岸潮间带生境中的消费者（Haliaeetus leucocephalus）",
+    "记录 Haliaeetus leucocephalus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Haliaeetus leucocephalus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Haliaeetus leucocephalus（Accipitridae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "双筒望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2480446",
+      "title": "GBIF Backbone Taxonomy: Haliaeetus leucocephalus (Linnaeus, 1766)",
+      "locator": "Taxon key 2480446 (Haliaeetus leucocephalus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Aves > Accipitriformes > Accipitridae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Bald_eagle",
+      "title": "Wikipedia: Bald eagle",
+      "locator": "Summary and taxobox for Bald eagle (taxon Haliaeetus leucocephalus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q127216",
+      "title": "Wikidata: Haliaeetus leucocephalus (Q127216)",
+      "locator": "Entity Q127216 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

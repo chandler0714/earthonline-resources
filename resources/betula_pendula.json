@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "betula_pendula",
+  "name": {
+    "zh": "垂枝桦（Betula pendula）",
+    "en": "Silver Birch (Betula pendula)",
+    "fr": "Bouleau verruqueux (Betula pendula)",
+    "es": "Betula pendula",
+    "ja": "オウシュウシラカバ（Betula pendula）",
+    "ko": "은자작나무 (Betula pendula)"
+  },
+  "category": "biological",
+  "description": "垂枝桦（Betula pendula）属于 Betulaceae，为木本乔木植物，在生态系统中属于初级生产者。文献记录其可能出现于温带森林、寒带针叶林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Silver Birch (Betula pendula) is a woody tree species in family Betulaceae and functions as a primary producer. Reference records associate this taxon with temperate forests and boreal forests; local occurrence and ecological links require independent verification.",
+    "fr": "Bouleau verruqueux (Betula pendula) est une espèce d’arbre ligneux de la famille Betulaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux forêts tempérées et les forêts boréales ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Betula pendula es una especie arbórea leñosa de la familia Betulaceae que actúa como productor primario. Los registros de referencia la asocian con los bosques templados y los bosques boreales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "オウシュウシラカバ（Betula pendula）は Betulaceae に属する木本性の高木種であり、生態系では一次生産者として位置づけられる。参照資料では温帯林、亜寒帯針葉樹林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "은자작나무 (Betula pendula)는 Betulaceae에 속하는 목본성 교목종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 온대림, 아한대 침엽수림 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具木质树干与树冠的乔木；野外辨认须结合叶形、树皮、花或球果等植物学特征。（分类归属：Plantae > Tracheophyta > Magnoliopsida > Fagales > Betulaceae）。"
+  },
+  "properties": [],
+  "formation": "通过种子或孢子繁殖，生长与更新受当地气候、土壤与光照条件影响。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、寒带针叶林生境中的初级生产者（Betula pendula）",
+    "记录 Betula pendula 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Betula pendula 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Betula pendula（Betulaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机或望远镜"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5331916",
+      "title": "GBIF Backbone Taxonomy: Betula pendula Roth",
+      "locator": "Taxon key 5331916 (Betula pendula); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Magnoliopsida > Fagales > Betulaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Betula_pendula",
+      "title": "Wikipedia: Betula pendula",
+      "locator": "Summary and taxobox for Betula pendula (taxon Betula pendula).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q156895",
+      "title": "Wikidata: Betula pendula (Q156895)",
+      "locator": "Entity Q156895 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

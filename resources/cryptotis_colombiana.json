@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "cryptotis_colombiana",
+  "name": {
+    "zh": "Cryptotis colombiana",
+    "en": "Colombian small-eared shrew (Cryptotis colombiana)",
+    "fr": "Musaraigne de Colombie (Cryptotis colombiana)",
+    "es": "Musaraña antioqueña (Cryptotis colombiana)",
+    "ja": "Cryptotis colombiana",
+    "ko": "콜롬비아작은귀땃쥐 (Cryptotis colombiana)"
+  },
+  "category": "biological",
+  "description": "Cryptotis colombiana属于 Soricidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Colombian small-eared shrew (Cryptotis colombiana) is a terrestrial or semi-aquatic mammal species in family Soricidae and functions as a consumer. Reference records associate this taxon with temperate forests and grasslands; local occurrence and ecological links require independent verification.",
+    "fr": "Musaraigne de Colombie (Cryptotis colombiana) est une espèce de mammifère terrestre ou semi-aquatique de la famille Soricidae, jouant un rôle de consommateur. Les données de référence l’associent aux forêts tempérées et les prairies ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Musaraña antioqueña (Cryptotis colombiana) es una especie de mamífero terrestre o semiacuático de la familia Soricidae que actúa como consumidor. Los registros de referencia la asocian con los bosques templados y los pastizales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "Cryptotis colombianaは Soricidae に属する陸生・半水生の哺乳類であり、生態系では消費者として位置づけられる。参照資料では温帯林、草原などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "콜롬비아작은귀땃쥐 (Cryptotis colombiana)는 Soricidae에 속하는 육상·반수생 포유류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 온대림, 초원 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具被毛的恒温脊椎动物；野外辨认需结合体型轮廓、毛色斑纹及头角或足迹线索。（分类归属：Animalia > Chordata > Mammalia > Soricomorpha > Soricidae）。"
+  },
+  "properties": [],
+  "formation": "哺乳动物繁殖方式依类群而异（胎生或单孔类卵生），种群受生境与食物网条件影响。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、草原生境中的消费者（Cryptotis colombiana）",
+    "记录 Cryptotis colombiana 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Cryptotis colombiana 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Cryptotis colombiana（Soricidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5219478",
+      "title": "GBIF Backbone Taxonomy: Cryptotis colombiana Woodman & Timm, 1993",
+      "locator": "Taxon key 5219478 (Cryptotis colombiana); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Mammalia > Soricomorpha > Soricidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Colombian_small-eared_shrew",
+      "title": "Wikipedia: Colombian small-eared shrew",
+      "locator": "Summary and taxobox for Colombian small-eared shrew (taxon Cryptotis colombiana).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1769852",
+      "title": "Wikidata: Cryptotis colombiana (Q1769852)",
+      "locator": "Entity Q1769852 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

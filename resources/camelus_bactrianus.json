@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "camelus_bactrianus",
+  "name": {
+    "zh": "双峰驼（Camelus bactrianus）",
+    "en": "Bactrian camel (Camelus bactrianus)",
+    "fr": "Chameau de Bactriane (Camelus bactrianus)",
+    "es": "Camello bactriano (Camelus bactrianus)",
+    "ja": "フタコブラクダ（Camelus bactrianus）",
+    "ko": "쌍봉낙타 (Camelus bactrianus)"
+  },
+  "category": "biological",
+  "description": "双峰驼（Camelus bactrianus）属于 Camelidae，为陆生哺乳动物，在生态系统中属于消费者。文献记录其可能出现于沙漠、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Bactrian camel (Camelus bactrianus) is a terrestrial or semi-aquatic mammal species in family Camelidae and functions as a consumer. Reference records associate this taxon with deserts and grasslands; local occurrence and ecological links require independent verification.",
+    "fr": "Chameau de Bactriane (Camelus bactrianus) est une espèce de mammifère terrestre ou semi-aquatique de la famille Camelidae, jouant un rôle de consommateur. Les données de référence l’associent aux déserts et les prairies ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Camello bactriano (Camelus bactrianus) es una especie de mamífero terrestre o semiacuático de la familia Camelidae que actúa como consumidor. Los registros de referencia la asocian con los desiertos y los pastizales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "フタコブラクダ（Camelus bactrianus）は Camelidae に属する陸生・半水生の哺乳類であり、生態系では消費者として位置づけられる。参照資料では砂漠、草原などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "쌍봉낙타 (Camelus bactrianus)는 Camelidae에 속하는 육상·반수생 포유류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 사막, 초원 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具被毛的恒温脊椎动物；野外辨认需结合体型轮廓、毛色斑纹及头角或足迹线索。（分类归属：Animalia > Chordata > Mammalia > Artiodactyla > Camelidae）。"
+  },
+  "properties": [],
+  "formation": "哺乳动物繁殖方式依类群而异（胎生或单孔类卵生），种群受生境与食物网条件影响。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别沙漠、草原生境中的消费者（Camelus bactrianus）",
+    "记录 Camelus bactrianus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Camelus bactrianus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Camelus bactrianus（Camelidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2441238",
+      "title": "GBIF Backbone Taxonomy: Camelus bactrianus Linnaeus, 1758",
+      "locator": "Taxon key 2441238 (Camelus bactrianus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Mammalia > Artiodactyla > Camelidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Bactrian_camel",
+      "title": "Wikipedia: Bactrian camel",
+      "locator": "Summary and taxobox for Bactrian camel (taxon Camelus bactrianus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q132922",
+      "title": "Wikidata: Camelus bactrianus (Q132922)",
+      "locator": "Entity Q132922 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

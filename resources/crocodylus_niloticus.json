@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "crocodylus_niloticus",
+  "name": {
+    "zh": "尼罗鳄（Crocodylus niloticus）",
+    "en": "Nile crocodile (Crocodylus niloticus)",
+    "fr": "Crocodile du Nil (Crocodylus niloticus)",
+    "es": "Crocodylus niloticus",
+    "ja": "ナイルワニ（Crocodylus niloticus）",
+    "ko": "나일악어 (Crocodylus niloticus)"
+  },
+  "category": "biological",
+  "description": "尼罗鳄（Crocodylus niloticus）属于 Crocodylidae，为陆生爬行动物，在生态系统中属于消费者。文献记录其可能出现于河流与溪流、湖泊与池塘、湿地等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Nile crocodile (Crocodylus niloticus) is a terrestrial or freshwater reptile species in family Crocodylidae and functions as a consumer. Reference records associate this taxon with rivers and streams, lakes and ponds and wetlands; local occurrence and ecological links require independent verification.",
+    "fr": "Crocodile du Nil (Crocodylus niloticus) est une espèce de reptile terrestre ou d’eau douce de la famille Crocodylidae, jouant un rôle de consommateur. Les données de référence l’associent aux rivières et ruisseaux, les lacs et étangs et les zones humides ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Crocodylus niloticus es una especie de reptil terrestre o de agua dulce de la familia Crocodylidae que actúa como consumidor. Los registros de referencia la asocian con los ríos y arroyos, los lagos y estanques y los humedales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "ナイルワニ（Crocodylus niloticus）は Crocodylidae に属する陸生・淡水の爬虫類であり、生態系では消費者として位置づけられる。参照資料では河川・渓流、湖沼、湿地などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "나일악어 (Crocodylus niloticus)는 Crocodylidae에 속하는 육상·담수 파충류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 하천과 시내, 호수와 연못, 습지 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "体表覆角质鳞片或骨板的变温脊椎动物；物种鉴定须核对鳞序、体色斑纹及头部特征。（分类归属：Animalia > Chordata > Crocodylia > Crocodylidae）。"
+  },
+  "properties": [],
+  "formation": "多为卵生（部分种类卵胎生），活动节律受环境温度影响显著。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别河流与溪流、湖泊与池塘、湿地生境中的消费者（Crocodylus niloticus）",
+    "记录 Crocodylus niloticus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Crocodylus niloticus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Crocodylus niloticus（Crocodylidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2441341",
+      "title": "GBIF Backbone Taxonomy: Crocodylus niloticus Laurenti, 1768",
+      "locator": "Taxon key 2441341 (Crocodylus niloticus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Crocodylia > Crocodylidae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Nile_crocodile",
+      "title": "Wikipedia: Nile crocodile",
+      "locator": "Summary and taxobox for Nile crocodile (taxon Crocodylus niloticus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q168745",
+      "title": "Wikidata: Crocodylus niloticus (Q168745)",
+      "locator": "Entity Q168745 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

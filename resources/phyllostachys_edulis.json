@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "phyllostachys_edulis",
+  "name": {
+    "zh": "毛竹（Phyllostachys edulis）",
+    "en": "Tortoise Shell Bamboo (Phyllostachys edulis)",
+    "fr": "Phyllostachys edulis",
+    "es": "Phyllostachys edulis",
+    "ja": "モウソウチク（Phyllostachys edulis）",
+    "ko": "죽순대 (Phyllostachys edulis)"
+  },
+  "category": "biological",
+  "description": "毛竹（Phyllostachys edulis）属于 Poaceae，为竹类禾本科植物，在生态系统中属于初级生产者。文献记录其可能出现于温带森林、热带雨林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Tortoise Shell Bamboo (Phyllostachys edulis) is a bamboo species in family Poaceae and functions as a primary producer. Reference records associate this taxon with temperate forests and tropical rainforests; local occurrence and ecological links require independent verification.",
+    "fr": "Phyllostachys edulis est une espèce de bambou de la famille Poaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux forêts tempérées et les forêts tropicales humides ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Phyllostachys edulis es una especie de bambú de la familia Poaceae que actúa como productor primario. Los registros de referencia la asocian con los bosques templados y las selvas tropicales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "モウソウチク（Phyllostachys edulis）は Poaceae に属するタケ類の植物種であり、生態系では一次生産者として位置づけられる。参照資料では温帯林、熱帯雨林などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "죽순대 (Phyllostachys edulis)는 Poaceae에 속하는 대나무류 식물종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 온대림, 열대우림 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具中空有节木质化茎秆的禾本科植物；需依据秆箨、分枝与叶特征鉴定。（分类归属：Plantae > Tracheophyta > Liliopsida > Poales > Poaceae）。"
+  },
+  "properties": [],
+  "formation": "可通过地下茎营养繁殖与周期性开花结实更新群落。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、热带雨林生境中的初级生产者（Phyllostachys edulis）",
+    "记录 Phyllostachys edulis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Phyllostachys edulis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Phyllostachys edulis（Poaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5290168",
+      "title": "GBIF Backbone Taxonomy: Phyllostachys edulis (Carrière) J.Houz.",
+      "locator": "Taxon key 5290168 (Phyllostachys edulis); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Poaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Phyllostachys_edulis",
+      "title": "Wikipedia: Phyllostachys edulis",
+      "locator": "Summary and taxobox for Phyllostachys edulis (taxon Phyllostachys edulis).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1330347",
+      "title": "Wikidata: Phyllostachys edulis (Q1330347)",
+      "locator": "Entity Q1330347 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

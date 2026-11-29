@@ -1,0 +1,89 @@
+{
+  "schema_version": "1.0",
+  "id": "sargassum_horneri",
+  "name": {
+    "zh": "铜藻（Sargassum horneri）",
+    "en": "Devil weed (Sargassum horneri)",
+    "fr": "Sargassum horneri",
+    "es": "Sargassum horneri",
+    "ja": "アカモク（Sargassum horneri）",
+    "ko": "Sargassum horneri"
+  },
+  "category": "biological",
+  "description": "铜藻（Sargassum horneri）属于 Sargassaceae，为海洋大型褐藻，在生态系统中属于初级生产者。文献记录其可能出现于海岸潮间带、远洋等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Devil weed (Sargassum horneri) is a marine brown macroalga species in family Sargassaceae and functions as a primary producer. Reference records associate this taxon with coastal intertidal zones and the open ocean; local occurrence and ecological links require independent verification.",
+    "fr": "Sargassum horneri est une espèce de macroalgue brune marine de la famille Sargassaceae, jouant un rôle de producteur primaire. Les données de référence l’associent aux zones intertidales côtières et le large océanique ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Sargassum horneri es una especie de macroalga parda marina de la familia Sargassaceae que actúa como productor primario. Los registros de referencia la asocian con las zonas intermareales costeras y el océano abierto; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "アカモク（Sargassum horneri）は Sargassaceae に属する海産の大型褐藻類であり、生態系では一次生産者として位置づけられる。参照資料では沿岸潮間帯、外洋などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Sargassum horneri는 Sargassaceae에 속하는 해양 대형 갈조류종이며 생태계에서 일차 생산자 역할을 한다. 참고 자료에서는 연안 조간대, 외양 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具固着器、柄部与叶状体（部分具气囊）的褐藻；需核对藻体分枝与生殖托特征。（分类归属：Chromista > Ochrophyta > Phaeophyceae > Fucales > Sargassaceae）。"
+  },
+  "properties": [],
+  "formation": "通过孢子或配子体生活史繁殖，固着于岩礁或特定海域漂浮生长。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别海岸潮间带、远洋生境中的初级生产者（Sargassum horneri）",
+    "记录 Sargassum horneri 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可开展观测的近岸、海带林、珊瑚礁或海域环境中，保持安全距离原地观察并拍摄 Sargassum horneri 的外部特征。",
+      "conditions": [
+        "已核实观测对象属于 Sargassum horneri（Sargassaceae），且在对应海域或潮间带合法开放观测。",
+        "遵循海洋与野生生物保护规范，不干扰、捕捉或破坏原位基质与栖息个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "潮间带或水下观测相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "worms",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/3196570",
+      "title": "GBIF Backbone Taxonomy: Sargassum horneri (Turner) C.Agardh, 1820",
+      "locator": "Taxon key 3196570 (Sargassum horneri); rank SPECIES, status ACCEPTED; classification: Chromista > Ochrophyta > Phaeophyceae > Fucales > Sargassaceae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "worms",
+      "url": "https://www.marinespecies.org/aphia.php?p=taxdetails&id=494853",
+      "title": "World Register of Marine Species (WoRMS): Sargassum horneri",
+      "locator": "AphiaID 494853; marine flag isMarine=1, isBrackish=None, status=accepted.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Sargassum_horneri",
+      "title": "Wikipedia: Sargassum horneri",
+      "locator": "Summary and taxobox for Sargassum horneri (taxon Sargassum horneri).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5785484",
+      "title": "Wikidata: Sargassum horneri (Q5785484)",
+      "locator": "Entity Q5785484 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}

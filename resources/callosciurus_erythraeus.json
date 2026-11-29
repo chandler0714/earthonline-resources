@@ -1,0 +1,81 @@
+{
+  "schema_version": "1.0",
+  "id": "callosciurus_erythraeus",
+  "name": {
+    "zh": "赤腹松鼠（Callosciurus erythraeus）",
+    "en": "Pallas's squirrel (Callosciurus erythraeus)",
+    "fr": "Écureuil à ventre rouge (Callosciurus erythraeus)",
+    "es": "Ardilla de Pallas (Callosciurus erythraeus)",
+    "ja": "パラスリス（Callosciurus erythraeus）",
+    "ko": "팔라스다람쥐 (Callosciurus erythraeus)"
+  },
+  "category": "biological",
+  "description": "赤腹松鼠（Callosciurus erythraeus）属于 Sciuridae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Pallas's squirrel (Callosciurus erythraeus) is a terrestrial or semi-aquatic mammal species in family Sciuridae and functions as a consumer. Reference records associate this taxon with temperate forests and grasslands; local occurrence and ecological links require independent verification.",
+    "fr": "Écureuil à ventre rouge (Callosciurus erythraeus) est une espèce de mammifère terrestre ou semi-aquatique de la famille Sciuridae, jouant un rôle de consommateur. Les données de référence l’associent aux forêts tempérées et les prairies ; sa présence locale et ses interactions écologiques doivent être vérifiées indépendamment.",
+    "es": "Ardilla de Pallas (Callosciurus erythraeus) es una especie de mamífero terrestre o semiacuático de la familia Sciuridae que actúa como consumidor. Los registros de referencia la asocian con los bosques templados y los pastizales; su presencia local y relaciones ecológicas requieren verificación independiente.",
+    "ja": "パラスリス（Callosciurus erythraeus）は Sciuridae に属する陸生・半水生の哺乳類であり、生態系では消費者として位置づけられる。参照資料では温帯林、草原などとの関連が記録されているが、現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "팔라스다람쥐 (Callosciurus erythraeus)는 Sciuridae에 속하는 육상·반수생 포유류종이며 생태계에서 소비자 역할을 한다. 참고 자료에서는 온대림, 초원 등의 서식 환경과 연관되며, 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "具被毛的恒温脊椎动物；野外辨认需结合体型轮廓、毛色斑纹及头角或足迹线索。（分类归属：Animalia > Chordata > Mammalia > Rodentia > Sciuridae）。"
+  },
+  "properties": [],
+  "formation": "哺乳动物繁殖方式依类群而异（胎生或单孔类卵生），种群受生境与食物网条件影响。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认影像依据，个体保留在原处。",
+  "applications": [
+    "识别温带森林、草原生境中的消费者（Callosciurus erythraeus）",
+    "记录 Callosciurus erythraeus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Callosciurus erythraeus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Callosciurus erythraeus（Sciuridae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "望远镜或长焦相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2437394",
+      "title": "GBIF Backbone Taxonomy: Callosciurus erythraeus (Pallas, 1779)",
+      "locator": "Taxon key 2437394 (Callosciurus erythraeus); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Mammalia > Rodentia > Sciuridae.",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Pallas%27s_squirrel",
+      "title": "Wikipedia: Pallas's squirrel",
+      "locator": "Summary and taxobox for Pallas's squirrel (taxon Callosciurus erythraeus).",
+      "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q860603",
+      "title": "Wikidata: Callosciurus erythraeus (Q860603)",
+      "locator": "Entity Q860603 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-11-29"
+    }
+  ],
+  "review": {
+    "status": "unreviewed"
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline community species expansion (verified via GBIF/WoRMS/Wikidata/Wikipedia)"
+  }
+}
