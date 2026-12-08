@@ -47,10 +47,44 @@ def validate_resource(data):
     for acquisition in data['acquisition']:
         if acquisition['operation'] in {'distill', 'refine', 'filter', 'extract'} and acquisition['kind'] != 'processing':
             errors.append('Processing operation must declare processing acquisition')
+    errors.extend(validate_catalog_review(data, sources))
     return errors
 
 
-def validate_directory(path, *, mobile_v1=False):
+def validate_catalog_review(data, sources):
+    """Catalog tier: identity traceable to a listed source and every display name accounted for."""
+    catalog = data['review'].get('catalog')
+    if not catalog:
+        return []
+    errors = []
+    biological = data['category'] == 'biological'
+    identity = catalog['identity']
+    if any(ref not in sources for ref in identity['source_ids']):
+        errors.append('Unknown catalog identity source')
+    accepted = identity.get('accepted_name')
+    if biological and not accepted:
+        errors.append('Biological catalog check needs the accepted scientific name')
+    for lang, check in catalog['names'].items():
+        name = data['name'].get(lang)
+        if name is None:
+            errors.append(f'Catalog name check for missing name.{lang}')
+            continue
+        if check['basis'] == 'scientific_name':
+            if not biological or check['source_ids'] or name != accepted:
+                errors.append(f'name.{lang} marked as scientific name must equal the accepted name')
+        elif not check['source_ids'] or any(ref not in sources for ref in check['source_ids']):
+            errors.append(f'name.{lang} needs a listed name source')
+        elif check['basis'] == 'descriptive_term' and biological:
+            errors.append(f'name.{lang}: organisms need a sourced common name or the scientific name')
+        elif biological and accepted not in name:
+            errors.append(f'name.{lang} must keep the accepted scientific name')
+    return errors
+
+
+REVIEWED_STATUSES = {'catalog_checked', 'evidence_checked'}
+
+
+def validate_directory(path, *, mobile_v1=False, catalog_tier=False):
     errors, seen = [], set()
     paths = sorted(Path(path).rglob('*.json'))
     if not paths:
@@ -63,6 +97,8 @@ def validate_directory(path, *, mobile_v1=False):
             if mobile_v1 and not resource_errors:
                 errors.extend(f"{file.name}: {'.'.join(map(str, e.absolute_path))}: {e.message}"
                               for e in MOBILE_V1_TEXT.iter_errors(data))
+            if catalog_tier and not resource_errors and data['review']['status'] not in REVIEWED_STATUSES:
+                errors.append(f'{file.name}: catalog tier needs catalog_checked or evidence_checked')
             identifier = data.get('id')
             if identifier in seen:
                 errors.append(f'{file.name}: duplicate resource ID {identifier}')
@@ -163,8 +199,10 @@ if __name__ == '__main__':
     parser = argparse.ArgumentParser()
     parser.add_argument('directory', nargs='?', type=Path, default=ROOT / 'resources')
     parser.add_argument('--mobile-v1', action='store_true', help='check all six names and descriptions')
+    parser.add_argument('--catalog-tier', action='store_true',
+                        help='require every resource to have passed at least the catalog review')
     args = parser.parse_args()
-    errors = validate_directory(args.directory, mobile_v1=args.mobile_v1) + validate_catalog()
+    errors = validate_directory(args.directory, mobile_v1=args.mobile_v1, catalog_tier=args.catalog_tier) + validate_catalog()
     for error in errors:
         print(error)
     print(f'{len(errors)} validation errors; scientific review remains separate')

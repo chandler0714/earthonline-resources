@@ -148,6 +148,59 @@ class RegistryTests(unittest.TestCase):
             self.assertTrue(any('Duplicate indexed resource ID' in error for error in errors))
             self.assertTrue(any('Invalid or missing indexed resource path' in error for error in errors))
 
+    def test_catalog_tier_requires_traceable_identity_and_names(self):
+        d = catalog_sample()
+        self.assertEqual(validate_resource(d), [])
+        missing = catalog_sample(); del missing['review']['catalog']
+        self.assertTrue(validate_resource(missing))
+        unsourced = catalog_sample(); unsourced['review']['catalog']['names']['ja']['source_ids'] = []
+        self.assertTrue(validate_resource(unsourced))
+        invented = catalog_sample(); invented['review']['catalog']['names']['zh']['source_ids'] = ['invented']
+        self.assertTrue(validate_resource(invented))
+        latin = catalog_sample(); latin['name']['ko'] = '가짜 이름 (Abies alba)'
+        latin['review']['catalog']['names']['ko'] = {'basis': 'scientific_name', 'source_ids': [], 'locator': 'none'}
+        self.assertTrue(validate_resource(latin))
+        latin['name']['ko'] = 'Abies alba'
+        self.assertEqual(validate_resource(latin), [])
+        dropped = catalog_sample(); dropped['name']['en'] = 'Silver fir'
+        self.assertTrue(validate_resource(dropped))
+        term = catalog_sample(); term['review']['catalog']['names']['fr']['basis'] = 'descriptive_term'
+        self.assertTrue(validate_resource(term))
+
+    def test_catalog_tier_directory_gate(self):
+        import json, tempfile
+        from pathlib import Path
+        with tempfile.TemporaryDirectory() as folder:
+            path = Path(folder) / 'abies_alba.json'
+            unreviewed = catalog_sample(); unreviewed['review'] = {'status': 'unreviewed'}
+            path.write_text(json.dumps(unreviewed))
+            self.assertEqual(validate_directory(folder), [])
+            self.assertTrue(validate_directory(folder, catalog_tier=True))
+            path.write_text(json.dumps(catalog_sample()))
+            self.assertEqual(validate_directory(folder, catalog_tier=True), [])
+
+
+def catalog_sample():
+    d = sample()
+    del d['composition']
+    d['acquisition'][0].update(kind='observation', operation='other', inputs=[], equipment=[])
+    d.update(id='abies_alba', category='biological', name={
+        'zh': '银冷杉（Abies alba）', 'en': 'European silver fir (Abies alba)', 'fr': 'Sapin blanc (Abies alba)',
+        'es': 'Abeto blanco (Abies alba)', 'ja': 'ヨーロッパモミ（Abies alba）', 'ko': 'Abies alba'})
+    d['sources'] = [
+        {'id': 'gbif', 'url': 'https://www.gbif.org/species/2685484', 'title': 'GBIF Abies alba',
+         'locator': 'Taxon key 2685484', 'accessed': '2026-12-08'},
+        {'id': 'wikidata', 'url': 'https://www.wikidata.org/wiki/Q146992', 'title': 'Wikidata Abies alba',
+         'locator': 'Q146992 labels', 'accessed': '2026-12-08'}]
+    d['acquisition'][0]['source_ids'] = ['gbif']
+    label = {'basis': 'source_label', 'source_ids': ['wikidata'], 'locator': 'Q146992 label'}
+    d['review'] = {'status': 'catalog_checked', 'catalog': {
+        'checked': '2026-12-08', 'method': 'GBIF accepted name and Wikidata labels',
+        'identity': {'source_ids': ['gbif'], 'accepted_name': 'Abies alba', 'locator': 'GBIF 2685484 ACCEPTED'},
+        'names': {'zh': label, 'en': label, 'fr': label, 'es': label, 'ja': label,
+                  'ko': {'basis': 'scientific_name', 'source_ids': [], 'locator': 'no sourced Korean name'}}}}
+    return d
+
 
 if __name__ == '__main__':
     unittest.main()

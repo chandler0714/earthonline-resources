@@ -411,14 +411,117 @@
           "enum": [
             "unreviewed",
             "needs_evidence",
+            "catalog_checked",
             "evidence_checked"
           ]
+        },
+        "catalog": {
+          "type": "object",
+          "properties": {
+            "checked": {
+              "type": "string",
+              "format": "date"
+            },
+            "method": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 4000
+            },
+            "identity": {
+              "type": "object",
+              "properties": {
+                "source_ids": {
+                  "type": "array",
+                  "items": {
+                    "type": "string",
+                    "minLength": 1,
+                    "maxLength": 4000
+                  },
+                  "uniqueItems": true,
+                  "minItems": 1
+                },
+                "accepted_name": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 400
+                },
+                "locator": {
+                  "type": "string",
+                  "minLength": 1,
+                  "maxLength": 4000
+                }
+              },
+              "required": [
+                "source_ids",
+                "locator"
+              ],
+              "additionalProperties": false
+            },
+            "names": {
+              "type": "object",
+              "properties": {
+                "zh": {
+                  "$ref": "#/$defs/catalogNameCheck"
+                },
+                "en": {
+                  "$ref": "#/$defs/catalogNameCheck"
+                },
+                "fr": {
+                  "$ref": "#/$defs/catalogNameCheck"
+                },
+                "es": {
+                  "$ref": "#/$defs/catalogNameCheck"
+                },
+                "ja": {
+                  "$ref": "#/$defs/catalogNameCheck"
+                },
+                "ko": {
+                  "$ref": "#/$defs/catalogNameCheck"
+                }
+              },
+              "required": [
+                "zh",
+                "en",
+                "fr",
+                "es",
+                "ja",
+                "ko"
+              ],
+              "additionalProperties": false
+            }
+          },
+          "required": [
+            "checked",
+            "method",
+            "identity",
+            "names"
+          ],
+          "additionalProperties": false
         }
       },
       "required": [
         "status"
       ],
-      "additionalProperties": false
+      "additionalProperties": false,
+      "if": {
+        "properties": {
+          "status": {
+            "enum": [
+              "catalog_checked",
+              "evidence_checked"
+            ]
+          }
+        },
+        "required": [
+          "status"
+        ]
+      },
+      "then": {
+        "required": [
+          "status",
+          "catalog"
+        ]
+      }
     },
     "provenance": {
       "type": "object",
@@ -501,7 +604,7 @@
       "type": "string",
       "minLength": 1,
       "maxLength": 4000,
-      "pattern": "[^\u0000- \u007f-\u00a0\u00ad\u061c\u1680\u180e\u2000-\u200f\u2028-\u202f\u205f-\u206f\u3000\ufeff]"
+      "pattern": "[^\u0000- - ­؜ ᠎ -‏ -  -⁯　﻿]"
     },
     "mobileV1LocalizedText": {
       "type": "object",
@@ -573,6 +676,40 @@
           }
         }
       }
+    },
+    "catalogNameCheck": {
+      "type": "object",
+      "properties": {
+        "basis": {
+          "enum": [
+            "source_label",
+            "source_vernacular",
+            "source_alias",
+            "scientific_name",
+            "descriptive_term"
+          ]
+        },
+        "source_ids": {
+          "type": "array",
+          "items": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 4000
+          },
+          "uniqueItems": true
+        },
+        "locator": {
+          "type": "string",
+          "minLength": 1,
+          "maxLength": 4000
+        }
+      },
+      "required": [
+        "basis",
+        "source_ids",
+        "locator"
+      ],
+      "additionalProperties": false
     }
   }
 }
