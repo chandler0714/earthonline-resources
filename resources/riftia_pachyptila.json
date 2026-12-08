@@ -1,0 +1,143 @@
+{
+  "schema_version": "1.0",
+  "id": "riftia_pachyptila",
+  "name": {
+    "zh": "巨型管蠕虫（Riftia pachyptila）",
+    "en": "giant tube worm (Riftia pachyptila)",
+    "fr": "Ver tubicole géant (Riftia pachyptila)",
+    "es": "Gusano de tubo gigante (Riftia pachyptila)",
+    "ja": "ガラパゴスハオリムシ（Riftia pachyptila）",
+    "ko": "리프티아 (Riftia pachyptila)"
+  },
+  "category": "biological",
+  "description": "巨型管蠕虫（Riftia pachyptila）属于 Siboglinidae，为深海管栖环节动物，在生态系统中属于消费者。文献与数据库记录其关联相关生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "giant tube worm (Riftia pachyptila) is a deep-sea tube worm species in family Siboglinidae and functions as a consumer. Reference records associate this taxon with listed habitats; local occurrence and ecological links require independent verification.",
+    "fr": "Ver tubicole géant (Riftia pachyptila) est une espèce de la famille Siboglinidae, jouant un rôle de consommateur. Les données de référence doivent être vérifiées indépendamment.",
+    "es": "Gusano de tubo gigante (Riftia pachyptila) es una especie de la familia Siboglinidae que actúa como consumidor. Su presencia local requiere verificación independiente.",
+    "ja": "ガラパゴスハオリムシ（Riftia pachyptila）は Siboglinidae に属し、生態系では消費者として位置づけられる。現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "리프티아 (Riftia pachyptila)는 Siboglinidae에 속하며 생태계에서 소비자 역할을 한다. 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "生物体；野外辨认需结合形态与生境线索。（分类归属：Animalia > Annelida > Polychaeta > Sabellida > Siboglinidae）。"
+  },
+  "properties": [],
+  "formation": "生物繁殖与种群动态依类群与生境而异；条目级生态参数须经独立证据核实。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认依据，个体保留在原处。",
+  "applications": [
+    "识别相关生境中的消费者（Riftia pachyptila）",
+    "记录 Riftia pachyptila 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Riftia pachyptila 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Riftia pachyptila（Siboglinidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "深海影像记录"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2329590",
+      "title": "GBIF Backbone Taxonomy: Riftia pachyptila",
+      "locator": "Taxon key 2329590 (Riftia pachyptila); rank SPECIES, status ACCEPTED; classification: Animalia > Annelida > Polychaeta > Sabellida > Siboglinidae.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Riftia_pachyptila",
+      "title": "Wikipedia: giant tube worm",
+      "locator": "Summary and taxobox for taxon Riftia pachyptila.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q133020",
+      "title": "Wikidata: Riftia pachyptila (Q133020)",
+      "locator": "Entity Q133020 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2329590/vernacularNames",
+      "title": "GBIF vernacular names: Riftia pachyptila",
+      "locator": "Vernacular names endpoint for taxon key 2329590.",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "review": {
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-08",
+      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Riftia pachyptila",
+        "locator": "GBIF 2329590 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133020 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133020 alias fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133020 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133020 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133020 label ko"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline maintainers (catalog-tier missing-entry backfill from private program usage + public name registries)"
+  }
+}

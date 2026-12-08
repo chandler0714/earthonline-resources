@@ -1,0 +1,141 @@
+{
+  "schema_version": "1.0",
+  "id": "salvelinus_fontinalis",
+  "name": {
+    "zh": "美洲红点鲑（Salvelinus fontinalis）",
+    "en": "Brook Trout (Salvelinus fontinalis)",
+    "fr": "Omble de fontaine (L'), Saumon de Fontaine (Salvelinus fontinalis)",
+    "es": "Salvelino (Salvelinus fontinalis)",
+    "ja": "カワマス（Salvelinus fontinalis）",
+    "ko": "Salvelinus fontinalis"
+  },
+  "category": "biological",
+  "description": "美洲红点鲑（Salvelinus fontinalis）属于 Salmonidae，为淡水鱼类，在生态系统中属于消费者。文献与数据库记录其关联相关生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Brook Charr (Salvelinus fontinalis) is a freshwater fish species in family Salmonidae and functions as a consumer. Reference records associate this taxon with listed habitats; local occurrence and ecological links require independent verification.",
+    "fr": "Omble de fontaine (L'), Saumon de Fontaine (Salvelinus fontinalis) est une espèce de la famille Salmonidae, jouant un rôle de consommateur. Les données de référence doivent être vérifiées indépendamment.",
+    "es": "Salvelino (Salvelinus fontinalis) es una especie de la familia Salmonidae que actúa como consumidor. Su presencia local requiere verificación independiente.",
+    "ja": "カワマス（Salvelinus fontinalis）は Salmonidae に属し、生態系では消費者として位置づけられる。現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Salvelinus fontinalis (Salvelinus fontinalis)는 Salmonidae에 속하며 생태계에서 소비자 역할을 한다. 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "鱼类；野外辨认需结合体型轮廓、鳍形与体色斑纹。（分类归属：Animalia > Chordata > Actinopterygii > Salmoniformes > Salmonidae）。"
+  },
+  "properties": [],
+  "formation": "生物繁殖与种群动态依类群与生境而异；条目级生态参数须经独立证据核实。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认依据，个体保留在原处。",
+  "applications": [
+    "识别相关生境中的消费者（Salvelinus fontinalis）",
+    "记录 Salvelinus fontinalis 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Salvelinus fontinalis 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Salvelinus fontinalis（Salmonidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "水下相机或远程观察设备"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2351271",
+      "title": "GBIF Backbone Taxonomy: Salvelinus fontinalis",
+      "locator": "Taxon key 2351271 (Salvelinus fontinalis); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Actinopterygii > Salmoniformes > Salmonidae.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Brook_trout",
+      "title": "Wikipedia: Brook Charr",
+      "locator": "Summary and taxobox for taxon Salvelinus fontinalis.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q723654",
+      "title": "Wikidata: Salvelinus fontinalis (Q723654)",
+      "locator": "Entity Q723654 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2351271/vernacularNames",
+      "title": "GBIF vernacular names: Salvelinus fontinalis",
+      "locator": "Vernacular names endpoint for taxon key 2351271.",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "review": {
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-08",
+      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Salvelinus fontinalis",
+        "locator": "GBIF 2351271 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q723654 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng Brook Trout (Catalogue of Life / ITIS family of records)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q723654 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline maintainers (catalog-tier missing-entry backfill from private program usage + public name registries)"
+  }
+}

@@ -1,0 +1,146 @@
+{
+  "schema_version": "1.0",
+  "id": "sebastes_melanops",
+  "name": {
+    "zh": "黑睛平鲉（Sebastes melanops）",
+    "en": "black rockfish (Sebastes melanops)",
+    "fr": "sébaste noir (Sebastes melanops)",
+    "es": "Sebastes melanops",
+    "ja": "アラスカクロメヌケ（Sebastes melanops）",
+    "ko": "Sebastes melanops"
+  },
+  "category": "biological",
+  "description": "黑睛平鲉（Sebastes melanops）属于 Sebastidae，为海水鱼类，在生态系统中属于消费者。文献与数据库记录其关联相关生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "black rockfish (Sebastes melanops) is a marine fish species in family Sebastidae and functions as a consumer. Reference records associate this taxon with listed habitats; local occurrence and ecological links require independent verification.",
+    "fr": "sébaste noir (Sebastes melanops) est une espèce de la famille Sebastidae, jouant un rôle de consommateur. Les données de référence doivent être vérifiées indépendamment.",
+    "es": "Sebastes melanops (Sebastes melanops) es una especie de la familia Sebastidae que actúa como consumidor. Su presencia local requiere verificación independiente.",
+    "ja": "アラスカクロメヌケ（Sebastes melanops）は Sebastidae に属し、生態系では消費者として位置づけられる。現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Sebastes melanops (Sebastes melanops)는 Sebastidae에 속하며 생태계에서 소비자 역할을 한다. 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "鱼类；野外辨认需结合体型轮廓、鳍形与体色斑纹。（分类归属：Animalia > Chordata > Actinopterygii > Perciformes > Sebastidae）。"
+  },
+  "properties": [],
+  "formation": "生物繁殖与种群动态依类群与生境而异；条目级生态参数须经独立证据核实。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认依据，个体保留在原处。",
+  "applications": [
+    "识别相关生境中的消费者（Sebastes melanops）",
+    "记录 Sebastes melanops 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Sebastes melanops 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Sebastes melanops（Sebastidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "水下相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2335569",
+      "title": "GBIF Backbone Taxonomy: Sebastes melanops",
+      "locator": "Taxon key 2335569 (Sebastes melanops); rank SPECIES, status ACCEPTED; classification: Animalia > Chordata > Actinopterygii > Perciformes > Sebastidae.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Black_rockfish",
+      "title": "Wikipedia: black rockfish",
+      "locator": "Summary and taxobox for taxon Sebastes melanops.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3476850",
+      "title": "Wikidata: Sebastes melanops (Q3476850)",
+      "locator": "Entity Q3476850 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2335569/vernacularNames",
+      "title": "GBIF vernacular names: Sebastes melanops",
+      "locator": "Vernacular names endpoint for taxon key 2335569.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "academia_sinica",
+      "url": "https://fishdb.sinica.edu.tw/chi/chinesequer2.php?R1=&T1=&cn=&dere=&fm=&gc=&me=&orderby=science&page=1504&pz=20&vn=",
+      "title": "Academia Sinica, Taiwan Fish Database: Latin–Chinese Fish Dictionary",
+      "locator": "Sebastes melanops Girard, 1856 entry, mainland and Taiwan Chinese name 黑睛平鮋. The display name uses simplified 鲉.",
+      "accessed": "2026-11-28"
+    }
+  ],
+  "review": {
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-08",
+      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sebastes melanops",
+        "locator": "GBIF 2335569 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "academia_sinica"
+          ],
+          "locator": "Academia Sinica Latin–Chinese fish dictionary Sebastes melanops; simplified 鲉"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: List of Japan's all fish species. Current standard Japanese and scientific names of all fish species recorded from Japanese waters."
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline maintainers (catalog-tier missing-entry backfill from private program usage + public name registries)"
+  }
+}

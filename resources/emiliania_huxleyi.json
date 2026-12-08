@@ -1,0 +1,128 @@
+{
+  "schema_version": "1.0",
+  "id": "emiliania_huxleyi",
+  "name": {
+    "zh": "赫氏圆石藻（Emiliania huxleyi）",
+    "en": "Emiliania huxleyi",
+    "fr": "Emiliania huxleyi",
+    "es": "Emiliania huxleyi",
+    "ja": "Emiliania huxleyi",
+    "ko": "에밀리아니아 훅슬레이이 (Emiliania huxleyi)"
+  },
+  "category": "biological",
+  "description": "赫氏圆石藻（Emiliania huxleyi）属于 Noelaerhabdaceae，为海洋浮游微藻，在生态系统中属于初级生产者。文献与数据库记录其关联相关生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "Emiliania huxleyi (Emiliania huxleyi) is a marine phytoplankton species in family Noelaerhabdaceae and functions as a producer. Reference records associate this taxon with listed habitats; local occurrence and ecological links require independent verification.",
+    "fr": "Emiliania huxleyi (Emiliania huxleyi) est une espèce de la famille Noelaerhabdaceae, jouant un rôle de producteur. Les données de référence doivent être vérifiées indépendamment.",
+    "es": "E huxleyi (Emiliania huxleyi) es una especie de la familia Noelaerhabdaceae que actúa como productor. Su presencia local requiere verificación independiente.",
+    "ja": "Emiliania huxleyi（Emiliania huxleyi）は Noelaerhabdaceae に属し、生態系では生産者として位置づけられる。現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "에밀리아니아 훅슬레이이 (Emiliania huxleyi)는 Noelaerhabdaceae에 속하며 생태계에서 생산자 역할을 한다. 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "微藻/浮游生物；野外或实验室辨认需结合细胞与钙质鳞片等特征。（分类归属：Chromista > Haptophyta > Prymnesiophyceae > Isochrysidales > Noelaerhabdaceae）。"
+  },
+  "properties": [],
+  "formation": "生物繁殖与种群动态依类群与生境而异；条目级生态参数须经独立证据核实。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认依据，个体保留在原处。",
+  "applications": [
+    "识别相关生境中的初级生产者（Emiliania huxleyi）",
+    "记录 Emiliania huxleyi 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Emiliania huxleyi 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Emiliania huxleyi（Noelaerhabdaceae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "显微镜或水体采样记录"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5423960",
+      "title": "GBIF Backbone Taxonomy: Emiliania huxleyi",
+      "locator": "Taxon key 5423960 (Emiliania huxleyi); rank SPECIES, status ACCEPTED; classification: Chromista > Haptophyta > Prymnesiophyceae > Isochrysidales > Noelaerhabdaceae.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/Emiliania_huxleyi",
+      "title": "Wikipedia: Emiliania huxleyi",
+      "locator": "Summary and taxobox for taxon Emiliania huxleyi.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q136904",
+      "title": "Wikidata: Emiliania huxleyi (Q136904)",
+      "locator": "Entity Q136904 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "review": {
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-08",
+      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Emiliania huxleyi",
+        "locator": "GBIF 5423960 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q136904 label zh-hans"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "Wikidata alias \"E huxleyi\" rejected as abbreviated; no sourced Spanish common name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q136904 label ko"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline maintainers (catalog-tier missing-entry backfill from private program usage + public name registries)"
+  }
+}
