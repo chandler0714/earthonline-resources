@@ -4,8 +4,8 @@
   "name": {
     "zh": "Asterias rubens",
     "en": "Common starfish (Asterias rubens)",
-    "fr": "Asterias rubens",
-    "es": "Asterias rubens",
+    "fr": "astérie (Asterias rubens)",
+    "es": "estrella de mar (Asterias rubens)",
     "ja": "Asterias rubens",
     "ko": "Asterias rubens"
   },
@@ -77,10 +77,66 @@
       "title": "Wikidata: Asterias rubens (Q21120)",
       "locator": "Entity Q21120 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/7765831/vernacularNames",
+      "title": "GBIF vernacular names: Asterias rubens",
+      "locator": "Vernacular names for taxon key 7765831",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Asterias rubens",
+        "locator": "GBIF 7765831 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Martha's Vineyard species checklist"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: EOL Hotlist"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EOL Hotlist"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

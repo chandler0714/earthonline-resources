@@ -3,7 +3,7 @@
   "id": "fimbristylis_sieboldii",
   "name": {
     "zh": "鏽鱗飄拂草（Fimbristylis sieboldii）",
-    "en": "Rusty fimbristylis (Fimbristylis sieboldii)",
+    "en": "Fimbristylis sieboldii",
     "fr": "Fimbristylis sieboldii",
     "es": "Fimbristylis sieboldii",
     "ja": "イソヤマテンツキ（Fimbristylis sieboldii）",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Fimbristylis sieboldii Miq. ex Franch. & Sav.",
       "locator": "Taxon key 2708170 (Fimbristylis sieboldii); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q17349262",
+      "title": "Wikidata: Fimbristylis sieboldii (Q17349262)",
+      "locator": "Entity Q17349262 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2708170/vernacularNames",
+      "title": "GBIF vernacular names: Fimbristylis sieboldii",
+      "locator": "Vernacular names for taxon key 2708170",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis sieboldii",
+        "locator": "GBIF 2708170 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q17349262 label zh-cn"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

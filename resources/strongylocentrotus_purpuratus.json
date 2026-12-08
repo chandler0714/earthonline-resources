@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "strongylocentrotus_purpuratus",
   "name": {
-    "zh": "紫海胆",
-    "en": "Purple sea urchin",
+    "zh": "紫海胆（Strongylocentrotus purpuratus）",
+    "en": "Purple sea urchin (Strongylocentrotus purpuratus)",
     "fr": "Oursin pourpre (Strongylocentrotus purpuratus)",
-    "es": "Erizo de mar púrpura (Strongylocentrotus purpuratus)",
+    "es": "Erizo de mar morado (Strongylocentrotus purpuratus)",
     "ja": "アメリカムラサキウニ（Strongylocentrotus purpuratus）",
-    "ko": "보라색 성게 (Strongylocentrotus purpuratus)"
+    "ko": "Strongylocentrotus purpuratus"
   },
   "category": "biological",
   "description": "Strongylocentrotus purpuratus 是生活在岩质海岸潮间带及相邻海带林环境中的海胆。它能取食巨藻，是这一食物关系中的消费者。",
@@ -77,10 +77,84 @@
       "title": "National Park Service, Point Reyes National Seashore: Tidepooling at Point Reyes National Seashore",
       "locator": "Low Intertidal Zone; Exploring Safely, Check the Tide Table and Tread Lightly. Supports purple urchin habitat and observation with tide awareness, bare-ground footing and organisms left undisturbed.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1936405",
+      "title": "Wikidata: Strongylocentrotus purpuratus (Q1936405)",
+      "locator": "Entity Q1936405 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2278852/vernacularNames",
+      "title": "GBIF vernacular names: Strongylocentrotus purpuratus",
+      "locator": "Vernacular names for taxon key 2278852",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2278852",
+      "title": "GBIF Backbone Taxonomy: Strongylocentrotus purpuratus",
+      "locator": "GBIF 2278852 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Strongylocentrotus purpuratus",
+        "locator": "GBIF 2278852 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1936405 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1936405 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "桧树（Juniperus chinensis）",
     "en": "Chinese Juniper (Juniperus chinensis)",
     "fr": "Genévrier de Chine (Juniperus chinensis)",
-    "es": "Juniperus chinensis",
+    "es": "Enebro de China (Juniperus chinensis)",
     "ja": "イブキ（Juniperus chinensis）",
     "ko": "향나무 (Juniperus chinensis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Juniperus chinensis (Q157697)",
       "locator": "Entity Q157697 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2684363/vernacularNames",
+      "title": "GBIF vernacular names: Juniperus chinensis",
+      "locator": "Vernacular names for taxon key 2684363",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Juniperus chinensis",
+        "locator": "GBIF 2684363 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157697 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157697 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157697 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157697 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157697 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

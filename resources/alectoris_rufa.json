@@ -4,7 +4,7 @@
   "name": {
     "zh": "红腿石鸡（Alectoris rufa）",
     "en": "Red-legged Partridge (Alectoris rufa)",
-    "fr": "Perdrix rouge (Alectoris rufa)",
+    "fr": "Alectoris rufa",
     "es": "Perdiz roja (Alectoris rufa)",
     "ja": "アカアシイワシャコ（Alectoris rufa）",
     "ko": "Alectoris rufa"
@@ -69,10 +69,68 @@
       "title": "Wikidata: Alectoris rufa (Q754863)",
       "locator": "Entity Q754863 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2474051/vernacularNames",
+      "title": "GBIF vernacular names: Alectoris rufa",
+      "locator": "Vernacular names for taxon key 2474051",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Alectoris rufa",
+        "locator": "GBIF 2474051 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q754863 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q754863 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q754863 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "apostichopus_californicus",
   "name": {
-    "zh": "加利福尼亚海参",
-    "en": "California sea cucumber",
+    "zh": "美国棘参（Apostichopus californicus）",
+    "en": "Giant Red Sea Cucumber (Apostichopus californicus)",
     "fr": "Holothurie de Californie (Apostichopus californicus)",
-    "es": "Pepino de mar de California (Apostichopus californicus)",
-    "ja": "カリフォルニアナマコ（Apostichopus californicus）",
-    "ko": "캘리포니아 해삼 (Apostichopus californicus)"
+    "es": "Apostichopus californicus",
+    "ja": "Apostichopus californicus",
+    "ko": "Apostichopus californicus"
   },
   "category": "biological",
   "description": "Apostichopus californicus 的旧名包括 Parastichopus californicus。它是海底表栖的沉积物摄食者，摄取有机碎屑和小生物，可记录为碎屑食消费者。其栖境包括近岸岩石、砂及含海藻的底质。这里的碎屑食角色指动物摄食，未将其归为微生物分解者。",
@@ -71,10 +71,80 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Leave What You Find; Respect Wildlife. Supports checking site rules and leaving organisms and natural objects undisturbed.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q27157894",
+      "title": "Wikidata: Apostichopus californicus (Q27157894)",
+      "locator": "Entity Q27157894 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5967442/vernacularNames",
+      "title": "GBIF vernacular names: Apostichopus californicus",
+      "locator": "Vernacular names for taxon key 5967442",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5967442",
+      "title": "GBIF Backbone Taxonomy: Apostichopus californicus",
+      "locator": "GBIF 5967442 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Apostichopus californicus",
+        "locator": "GBIF 5967442 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q27157894 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

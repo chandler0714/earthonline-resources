@@ -3,7 +3,7 @@
   "id": "siderite",
   "name": {
     "zh": "菱铁矿",
-    "en": "Siderite",
+    "en": "chalybite",
     "fr": "Sidérite",
     "es": "Siderita",
     "ja": "菱鉄鉱",
@@ -97,7 +97,61 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q192669"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192669 label zh-hans"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192669 alias en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192669 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192669 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192669 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192669 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

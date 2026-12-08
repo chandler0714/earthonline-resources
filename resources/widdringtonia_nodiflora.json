@@ -69,10 +69,66 @@
       "title": "Wikidata: Widdringtonia nodiflora (Q5421697)",
       "locator": "Entity Q5421697 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2684243/vernacularNames",
+      "title": "GBIF vernacular names: Widdringtonia nodiflora",
+      "locator": "Vernacular names for taxon key 2684243",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Widdringtonia nodiflora",
+        "locator": "GBIF 2684243 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5421697 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

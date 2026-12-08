@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "spirula_spirula",
   "name": {
-    "zh": "Spirula spirula",
+    "zh": "小旋鱿属（Spirula spirula）",
     "en": "Ram's Horn Squid (Spirula spirula)",
     "fr": "Spirule (Spirula spirula)",
     "es": "Espírula (Spirula spirula)",
@@ -77,10 +77,72 @@
       "title": "Wikidata: Spirula spirula (Q1509955)",
       "locator": "Entity Q1509955 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5189558/vernacularNames",
+      "title": "GBIF vernacular names: Spirula spirula",
+      "locator": "Vernacular names for taxon key 5189558",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Spirula spirula",
+        "locator": "GBIF 5189558 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1509955 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist Dutch Caribbean Species Register"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catálogo Taxonômico da Fauna do Brasil"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catálogo Taxonômico da Fauna do Brasil"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1509955 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1509955 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

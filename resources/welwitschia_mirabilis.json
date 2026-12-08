@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "welwitschia_mirabilis",
   "name": {
-    "zh": "Welwitschia mirabilis",
+    "zh": "百岁兰（Welwitschia mirabilis）",
     "en": "Angolan Welwitschia (Welwitschia mirabilis)",
-    "fr": "Welwitschia mirabilis",
-    "es": "Welwitschia mirabilis",
-    "ja": "Welwitschia mirabilis",
-    "ko": "Welwitschia mirabilis"
+    "fr": "Welwitschiaceae (Welwitschia mirabilis)",
+    "es": "Welwitschiales (Welwitschia mirabilis)",
+    "ja": "ウェルウィッチア（Welwitschia mirabilis）",
+    "ko": "웰위치아 (Welwitschia mirabilis)"
   },
   "category": "biological",
   "description": "Welwitschia mirabilis属于 Welwitschiaceae，为裸子植物，在生态系统中属于初级生产者。文献记录其可能出现于沙漠等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Welwitschia mirabilis (Q15044266)",
       "locator": "Entity Q15044266 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5275521/vernacularNames",
+      "title": "GBIF vernacular names: Welwitschia mirabilis",
+      "locator": "Vernacular names for taxon key 5275521",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Welwitschia mirabilis",
+        "locator": "GBIF 5275521 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156926 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156926 alias fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156926 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156926 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156926 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

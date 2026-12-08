@@ -4,7 +4,7 @@
   "name": {
     "zh": "石鸡（Alectoris chukar）",
     "en": "Chukar Partridge (Alectoris chukar)",
-    "fr": "Perdrix choukar (Alectoris chukar)",
+    "fr": "Perdrix chukar, Perdrix choucar (Alectoris chukar)",
     "es": "Perdiz Chucar (Alectoris chukar)",
     "ja": "イワシャコ（Alectoris chukar）",
     "ko": "추카 (Alectoris chukar)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Alectoris chukar (Q194043)",
       "locator": "Entity Q194043 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2474029/vernacularNames",
+      "title": "GBIF vernacular names: Alectoris chukar",
+      "locator": "Vernacular names for taxon key 2474029",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Alectoris chukar",
+        "locator": "GBIF 2474029 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q194043 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q194043 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q194043 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q194043 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

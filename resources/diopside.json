@@ -4,7 +4,7 @@
   "name": {
     "zh": "透辉石",
     "en": "Diopside",
-    "fr": "Diopside",
+    "fr": "Acantoide",
     "es": "Diópsido",
     "ja": "透輝石",
     "ko": "투휘석"
@@ -97,7 +97,61 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q316671"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q316671 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q316671: retained existing en display for catalog check"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q316671 alias fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q316671 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q316671 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q316671 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

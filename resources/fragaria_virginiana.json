@@ -81,8 +81,8 @@
   "review": {
     "status": "catalog_checked",
     "catalog": {
-      "checked": "2026-12-08",
-      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
       "identity": {
         "source_ids": [
           "gbif"
@@ -92,11 +92,11 @@
       },
       "names": {
         "zh": {
-          "basis": "source_label",
+          "basis": "source_vernacular",
           "source_ids": [
-            "wikidata"
+            "gbif_vernacular"
           ],
-          "locator": "Q978247 label zh"
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
         },
         "en": {
           "basis": "source_vernacular",
@@ -106,11 +106,11 @@
           "locator": "GBIF vernacular eng source: Checklist of the Vascular Plants (Tracheophyta) of Vermont, USA"
         },
         "fr": {
-          "basis": "source_label",
+          "basis": "source_vernacular",
           "source_ids": [
-            "wikidata"
+            "gbif_vernacular"
           ],
-          "locator": "Q978247 label fr"
+          "locator": "GBIF vernacular fra source: TAXREF"
         },
         "es": {
           "basis": "source_vernacular",
@@ -120,11 +120,11 @@
           "locator": "GBIF vernacular spa source: Catalogue of Life"
         },
         "ja": {
-          "basis": "source_label",
+          "basis": "source_vernacular",
           "source_ids": [
-            "wikidata"
+            "gbif_vernacular"
           ],
-          "locator": "Q978247 label ja"
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
         },
         "ko": {
           "basis": "scientific_name",

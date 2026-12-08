@@ -5,7 +5,7 @@
     "zh": "约氏黑角𩽾𩾌（Melanocetus johnsonii）",
     "en": "Humpback anglerfish (Melanocetus johnsonii)",
     "fr": "Melanocetus johnsonii",
-    "es": "Melanocetus johnsonii",
+    "es": "Negro (Melanocetus johnsonii)",
     "ja": "ペリカンアンコウ（Melanocetus johnsonii）",
     "ko": "Melanocetus johnsonii"
   },
@@ -77,10 +77,68 @@
       "title": "Wikidata: Melanocetus johnsonii (Q535212)",
       "locator": "Entity Q535212 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2414318/vernacularNames",
+      "title": "GBIF vernacular names: Melanocetus johnsonii",
+      "locator": "Vernacular names for taxon key 2414318",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Melanocetus johnsonii",
+        "locator": "GBIF 2414318 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q535212 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q535212 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "赭色海星（Pisaster ochraceus）",
     "en": "Ochre stars (Pisaster ochraceus)",
     "fr": "Pisater ochraceus (Pisaster ochraceus)",
-    "es": "Pisaster ochraceus",
+    "es": "estrella ocre de mar (Pisaster ochraceus)",
     "ja": "ピサステル・オクラケウス（Pisaster ochraceus）",
     "ko": "자주불가사리 (Pisaster ochraceus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Pisaster ochraceus (Q2727642)",
       "locator": "Entity Q2727642 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2273754/vernacularNames",
+      "title": "GBIF vernacular names: Pisaster ochraceus",
+      "locator": "Vernacular names for taxon key 2273754",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pisaster ochraceus",
+        "locator": "GBIF 2273754 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2727642 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: EOL Hotlist"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2727642 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2727642 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2727642 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

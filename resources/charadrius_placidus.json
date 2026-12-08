@@ -5,7 +5,7 @@
     "zh": "长嘴剑鸻（Charadrius placidus）",
     "en": "Long-billed Plover (Charadrius placidus)",
     "fr": "Pluvier à long bec (Charadrius placidus)",
-    "es": "Chorlitejo piquilargo (Charadrius placidus)",
+    "es": "Charadrius placidus",
     "ja": "イカルチドリ（Charadrius placidus）",
     "ko": "흰목물떼새 (Charadrius placidus)"
   },
@@ -72,7 +72,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Charadrius placidus",
+        "locator": "GBIF 2480322 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q913777 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q913777 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q913777 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q913777 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q913777 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "micropholcus_fauroti",
   "name": {
-    "zh": "Micropholcus fauroti",
-    "en": "Cellar spider (Micropholcus fauroti)",
+    "zh": "佛若小幽灵蛛（Micropholcus fauroti）",
+    "en": "Micropholcus fauroti",
     "fr": "Micropholcus fauroti",
     "es": "Micropholcus fauroti",
     "ja": "アジアユウレイグモ（Micropholcus fauroti）",
@@ -69,10 +69,64 @@
       "title": "Wikidata: Micropholcus fauroti (Q1989739)",
       "locator": "Entity Q1989739 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2149761/vernacularNames",
+      "title": "GBIF vernacular names: Micropholcus fauroti",
+      "locator": "Vernacular names for taxon key 2149761",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Micropholcus fauroti",
+        "locator": "GBIF 2149761 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,7 +4,7 @@
   "name": {
     "zh": "Speleomantes ambrosii",
     "en": "Ambrosi's Cave Salamander (Speleomantes ambrosii)",
-    "fr": "Hydromantes ambrosii (Speleomantes ambrosii)",
+    "fr": "Hydromante d'Ambrosi. (Speleomantes ambrosii)",
     "es": "Salamandra cavernicola de Ambrosi (Speleomantes ambrosii)",
     "ja": "Speleomantes ambrosii",
     "ko": "Speleomantes ambrosii"
@@ -69,10 +69,66 @@
       "title": "Wikidata: Speleomantes ambrosii (Q1932798)",
       "locator": "Entity Q1932798 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2431455/vernacularNames",
+      "title": "GBIF vernacular names: Speleomantes ambrosii",
+      "locator": "Vernacular names for taxon key 2431455",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Speleomantes ambrosii",
+        "locator": "GBIF 2431455 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1932798 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -7,7 +7,7 @@
     "fr": "Gecko demi-deuil (Le), Lépidodactyle demi-deuil (Lepidodactylus lugubris)",
     "es": "Tuqueque (Lepidodactylus lugubris)",
     "ja": "オガサワラヤモリ（Lepidodactylus lugubris）",
-    "ko": "매끈비늘도마뱀붙이 (Lepidodactylus lugubris)"
+    "ko": "Lepidodactylus lugubris"
   },
   "category": "biological",
   "description": "哀鳞趾虎（Lepidodactylus lugubris）属于 Gekkonidae，为陆生爬行动物，在生态系统中属于消费者。文献与数据库记录其关联灌丛、温带森林、沙漠等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Lepidodactylus lugubris (Q1235711)",
       "locator": "Entity Q1235711 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9164170/vernacularNames",
+      "title": "GBIF vernacular names: Lepidodactylus lugubris",
+      "locator": "Vernacular names for taxon key 9164170",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Lepidodactylus lugubris",
+        "locator": "GBIF 9164170 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

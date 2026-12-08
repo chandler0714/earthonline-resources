@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "kaolinitic_clay",
   "name": {
-    "zh": "高岭质黏土",
-    "en": "Kaolinitic clay",
-    "fr": "Argile kaolinitique",
-    "es": "Arcilla caolinítica",
-    "ja": "カオリナイト質粘土",
-    "ko": "카올리나이트질 점토"
+    "zh": "高岭土",
+    "en": "kaolin",
+    "fr": "kaolin",
+    "es": "caolín",
+    "ja": "陶土",
+    "ko": "고령토"
   },
   "category": "mixture",
   "description": "高岭质黏土含有较多高岭石族矿物，也可含石英、云母或其他矿物。可塑性和烧成性质受具体矿物组合及杂质影响，耐热用途需要检验具体样品。",
@@ -40,7 +40,10 @@
       ],
       "inputs": [],
       "equipment": [],
-      "source_ids": ["bcgs_e07", "usgs_clay"]
+      "source_ids": [
+        "bcgs_e07",
+        "usgs_clay"
+      ]
     }
   ],
   "sources": [
@@ -64,8 +67,74 @@
       "title": "U.S. Geological Survey, Clay and Shale, 2019 Minerals Yearbook",
       "locator": "Overview, kaolin composition and associated minerals",
       "accessed": "2026-11-24"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q908663",
+      "title": "Wikidata entity Q908663",
+      "locator": "Entity Q908663 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
-  "review": {"status": "unreviewed"},
-  "provenance": {"license": "CC0-1.0", "contributor": "EarthOnline maintainers"}
+  "review": {
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q908663"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q908663 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q908663 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q908663 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q908663 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q908663 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q908663 label ko"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline maintainers"
+  }
 }

@@ -7,7 +7,7 @@
     "fr": "Eleutherodactylus coqui",
     "es": "Coquí Común (Eleutherodactylus coqui)",
     "ja": "コキーコヤスガエル（Eleutherodactylus coqui）",
-    "ko": "Eleutherodactylus coqui"
+    "ko": "코키개구리 (Eleutherodactylus coqui)"
   },
   "category": "biological",
   "description": "波多黎各树蛙（Eleutherodactylus coqui）属于 Eleutherodactylidae，为两栖动物，在生态系统中属于消费者。文献与数据库记录其关联湿地、温带森林、湖泊与池塘等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Eleutherodactylus coqui (Q616638)",
       "locator": "Entity Q616638 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2424091/vernacularNames",
+      "title": "GBIF vernacular names: Eleutherodactylus coqui",
+      "locator": "Vernacular names for taxon key 2424091",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eleutherodactylus coqui",
+        "locator": "GBIF 2424091 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q616638 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q616638 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q616638 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

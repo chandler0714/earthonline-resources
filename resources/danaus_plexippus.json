@@ -5,7 +5,7 @@
     "zh": "黑脉金斑蝶（Danaus plexippus）",
     "en": "Monarch butterfly (Danaus plexippus)",
     "fr": "Monarque (papillon) (Danaus plexippus)",
-    "es": "Danaus plexippus",
+    "es": "mariposa monarca (Danaus plexippus)",
     "ja": "オオカバマダラ（Danaus plexippus）",
     "ko": "제왕나비 (Danaus plexippus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Danaus plexippus (Q212398)",
       "locator": "Entity Q212398 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5133088/vernacularNames",
+      "title": "GBIF vernacular names: Danaus plexippus",
+      "locator": "Vernacular names for taxon key 5133088",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Danaus plexippus",
+        "locator": "GBIF 5133088 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q212398 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist Dutch Caribbean Species Register"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q212398 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Propuesta actualizada de nombres comunes en castellano para las mariposas de la península ibérica, Baleares, Ceuta, Melilla y Canarias (Lepidoptera: Papilionoidea)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q212398 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q212398 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

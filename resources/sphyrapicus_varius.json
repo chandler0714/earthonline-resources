@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "sphyrapicus_varius",
   "name": {
-    "zh": "黃腹吸汁啄木鳥（Sphyrapicus varius）",
+    "zh": "黄腹吸汁啄木鸟（Sphyrapicus varius）",
     "en": "Yellow-bellied Sapsucker (Sphyrapicus varius)",
     "fr": "Pic maculé (Sphyrapicus varius)",
-    "es": "Chupasavia maculado (Sphyrapicus varius)",
+    "es": "Carpintero Bebedor (Sphyrapicus varius)",
     "ja": "シルスイキツツキ（Sphyrapicus varius）",
     "ko": "Sphyrapicus varius"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Sphyrapicus varius (Q934735)",
       "locator": "Entity Q934735 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2478605/vernacularNames",
+      "title": "GBIF vernacular names: Sphyrapicus varius",
+      "locator": "Vernacular names for taxon key 2478605",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sphyrapicus varius",
+        "locator": "GBIF 2478605 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q934735 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q934735 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q934735 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q934735 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

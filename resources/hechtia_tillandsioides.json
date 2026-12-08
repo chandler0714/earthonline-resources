@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "hechtia_tillandsioides",
   "name": {
-    "zh": "凤梨科（Hechtia tillandsioides）",
-    "en": "Bromeliaceae (Hechtia tillandsioides)",
-    "fr": "Bromeliaceae (Hechtia tillandsioides)",
-    "es": "Bromeliaceae (Hechtia tillandsioides)",
-    "ja": "パイナップル科（Hechtia tillandsioides）",
-    "ko": "파인애플과 (Hechtia tillandsioides)"
+    "zh": "Hechtia tillandsioides",
+    "en": "Hechtia tillandsioides",
+    "fr": "Hechtia tillandsioides",
+    "es": "Hechtia tillandsioides",
+    "ja": "Hechtia tillandsioides",
+    "ko": "Hechtia tillandsioides"
   },
   "category": "biological",
   "description": "凤梨科（Hechtia tillandsioides）属于 Bromeliaceae，为草本植物，在生态系统中属于初级生产者。文献与数据库记录其关联热带雨林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -72,7 +72,50 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hechtia tillandsioides",
+        "locator": "GBIF 2698747 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

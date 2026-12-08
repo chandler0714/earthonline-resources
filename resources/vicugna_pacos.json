@@ -4,10 +4,10 @@
   "name": {
     "zh": "羊驼（Vicugna pacos）",
     "en": "Alpaca (Vicugna pacos)",
-    "fr": "Lama pacos (Vicugna pacos)",
-    "es": "Lama pacos (Vicugna pacos)",
-    "ja": "Vicugna pacos",
-    "ko": "Vicugna pacos"
+    "fr": "alpaga (Vicugna pacos)",
+    "es": "alpaca (Vicugna pacos)",
+    "ja": "アルパカ（Vicugna pacos）",
+    "ko": "알파카 (Vicugna pacos)"
   },
   "category": "biological",
   "description": "羊驼（Vicugna pacos）属于 Camelidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Vicugna pacos",
+        "locator": "GBIF 7515593 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81564 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81564 label en-gb"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81564 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81564 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81564 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81564 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

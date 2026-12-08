@@ -4,7 +4,7 @@
   "name": {
     "zh": "短尾蔗鼠（Zygodontomys brevicauda）",
     "en": "Cane Mouse (Zygodontomys brevicauda)",
-    "fr": "Rat des cannes (Zygodontomys brevicauda)",
+    "fr": "Petite Souris-des-cannes (Zygodontomys brevicauda)",
     "es": "Ratón Rastrojero Colicorto (Zygodontomys brevicauda)",
     "ja": "トウマウス（Zygodontomys brevicauda）",
     "ko": "짧은꼬리사탕수수쥐 (Zygodontomys brevicauda)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Zygodontomys brevicauda (Q1187468)",
       "locator": "Entity Q1187468 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2439344/vernacularNames",
+      "title": "GBIF vernacular names: Zygodontomys brevicauda",
+      "locator": "Vernacular names for taxon key 2439344",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Zygodontomys brevicauda",
+        "locator": "GBIF 2439344 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1187468 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catálogo Taxonômico da Fauna do Brasil"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Cricetidae"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Mamíferos de Colombia"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1187468 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

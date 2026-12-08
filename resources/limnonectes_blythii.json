@@ -4,8 +4,8 @@
   "name": {
     "zh": "Limnonectes blythii",
     "en": "Blyth's River Frog (Limnonectes blythii)",
-    "fr": "Limnonectes blythii",
-    "es": "Limnonectes blythii",
+    "fr": "Rana macrodon var. blythii (Limnonectes blythii)",
+    "es": "Rana Ribereña Gigante Asiática (Limnonectes blythii)",
     "ja": "Limnonectes blythii",
     "ko": "Limnonectes blythii"
   },
@@ -69,10 +69,66 @@
       "title": "Wikidata: Limnonectes blythii (Q2702010)",
       "locator": "Entity Q2702010 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2430497/vernacularNames",
+      "title": "GBIF vernacular names: Limnonectes blythii",
+      "locator": "Vernacular names for taxon key 2430497",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Limnonectes blythii",
+        "locator": "GBIF 2430497 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2702010 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2702010 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

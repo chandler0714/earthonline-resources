@@ -7,7 +7,7 @@
     "fr": "Leptychaster arcticus",
     "es": "Leptychaster arcticus",
     "ja": "キタウスモミジ（Leptychaster arcticus）",
-    "ko": "Leptychaster arcticus"
+    "ko": "작은불가사리 (Leptychaster arcticus)"
   },
   "category": "biological",
   "description": "Leptychaster arcticus属于 Astropectinidae，为海洋棘皮动物，在生态系统中属于消费者。文献与数据库记录其关联海岸潮间带、温带海藻林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -62,10 +62,73 @@
       "title": "World Register of Marine Species (WoRMS): Leptychaster arcticus",
       "locator": "AphiaID 123896; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2270008/vernacularNames",
+      "title": "GBIF vernacular names: Leptychaster arcticus",
+      "locator": "Vernacular names for taxon key 2270008",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3274326",
+      "title": "Wikidata: Leptychaster arcticus (Q3274326)",
+      "locator": "Entity Q3274326 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Leptychaster arcticus",
+        "locator": "GBIF 2270008 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3274326 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

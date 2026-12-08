@@ -5,7 +5,7 @@
     "zh": "日本松鼠（Sciurus lis）",
     "en": "Japanese squirrel (Sciurus lis)",
     "fr": "Écureuil lis (Sciurus lis)",
-    "es": "Ardilla japonesa (Sciurus lis)",
+    "es": "Ardilla de Japon (Sciurus lis)",
     "ja": "ニホンリス（Sciurus lis）",
     "ko": "일본청서 (Sciurus lis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Sciurus lis (Q838575)",
       "locator": "Entity Q838575 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219673/vernacularNames",
+      "title": "GBIF vernacular names: Sciurus lis",
+      "locator": "Vernacular names for taxon key 5219673",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sciurus lis",
+        "locator": "GBIF 5219673 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838575 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838575 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838575 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838575 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

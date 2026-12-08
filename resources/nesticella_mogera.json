@@ -3,10 +3,10 @@
   "id": "nesticella_mogera",
   "name": {
     "zh": "底栖奈斯蛛（Nesticella mogera）",
-    "en": "Cave cobweb spider (Nesticella mogera)",
-    "fr": "Howaia mogera (Nesticella mogera)",
+    "en": "Nesticella mogera",
+    "fr": "Nesticella mogera",
     "es": "Nesticella mogera",
-    "ja": "チビホラヒメグモ（Nesticella mogera）",
+    "ja": "Nesticella mogera",
     "ko": "쇠굴아기거미 (Nesticella mogera)"
   },
   "category": "biological",
@@ -72,7 +72,54 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Nesticella mogera",
+        "locator": "GBIF 2152990 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1057928 label zh-hans"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1057928 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

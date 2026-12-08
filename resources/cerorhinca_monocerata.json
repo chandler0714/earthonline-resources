@@ -5,7 +5,7 @@
     "zh": "角嘴海雀（Cerorhinca monocerata）",
     "en": "Rhinoceros Auklet (Cerorhinca monocerata)",
     "fr": "Macareux rhinocéros (Cerorhinca monocerata)",
-    "es": "Alca rinoceronte (Cerorhinca monocerata)",
+    "es": "Alca unicórnea (Cerorhinca monocerata)",
     "ja": "ウトウ（Cerorhinca monocerata）",
     "ko": "흰수염바다오리 (Cerorhinca monocerata)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Cerorhinca monocerata (Q903229)",
       "locator": "Entity Q903229 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481324/vernacularNames",
+      "title": "GBIF vernacular names: Cerorhinca monocerata",
+      "locator": "Vernacular names for taxon key 2481324",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cerorhinca monocerata",
+        "locator": "GBIF 2481324 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q903229 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q903229 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q903229 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q903229 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q903229 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

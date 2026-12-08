@@ -5,7 +5,7 @@
     "zh": "紫羚（Tragelaphus eurycerus）",
     "en": "Bongo (Tragelaphus eurycerus)",
     "fr": "Bongo (Tragelaphus eurycerus)",
-    "es": "Tragelaphus eurycerus",
+    "es": "Bongo (Tragelaphus eurycerus)",
     "ja": "ボンゴ（Tragelaphus eurycerus）",
     "ko": "봉고 (Tragelaphus eurycerus)"
   },
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tragelaphus eurycerus",
+        "locator": "GBIF 5220180 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q193400 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q193400 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q193400 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q193400 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q193400 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q193400 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

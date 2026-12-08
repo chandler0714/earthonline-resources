@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "ranoidea_aurea",
   "name": {
-    "zh": "绿纹树蛙（Ranoidea aurea）",
+    "zh": "Ranoidea aurea",
     "en": "Green and golden bell frog (Ranoidea aurea)",
-    "fr": "Litoria aurea (Ranoidea aurea)",
-    "es": "Litoria aurea (Ranoidea aurea)",
+    "fr": "Grenouille verte et dorée (Ranoidea aurea)",
+    "es": "Ranoidea aurea",
     "ja": "キンイロアメガエル（Ranoidea aurea）",
     "ko": "Ranoidea aurea"
   },
@@ -69,10 +69,66 @@
       "title": "Wikidata: Ranoidea aurea (Q967892)",
       "locator": "Entity Q967892 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10595763/vernacularNames",
+      "title": "GBIF vernacular names: Ranoidea aurea",
+      "locator": "Vernacular names for taxon key 10595763",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ranoidea aurea",
+        "locator": "GBIF 10595763 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

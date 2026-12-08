@@ -5,7 +5,7 @@
     "zh": "马铃薯（Solanum tuberosum）",
     "en": "Potato (Solanum tuberosum)",
     "fr": "Pomme de terre (Solanum tuberosum)",
-    "es": "Solanum tuberosum",
+    "es": "Chinpalu (Solanum tuberosum)",
     "ja": "ジャガイモ（Solanum tuberosum）",
     "ko": "감자 (Solanum tuberosum)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Solanum tuberosum (Q10998)",
       "locator": "Entity Q10998 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2930262/vernacularNames",
+      "title": "GBIF vernacular names: Solanum tuberosum",
+      "locator": "Vernacular names for taxon key 2930262",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Solanum tuberosum",
+        "locator": "GBIF 2930262 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10998 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10998 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10998 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Listado de plantas de uso y aprovechamiento sostenible en Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10998 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10998 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

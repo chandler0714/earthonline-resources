@@ -4,7 +4,7 @@
   "name": {
     "zh": "印度眼镜蛇（Naja naja）",
     "en": "Indian cobra (Naja naja)",
-    "fr": "Cobra indien (Naja naja)",
+    "fr": "Cobra à lunettes (Naja naja)",
     "es": "Cobra de Anteojos (Naja naja)",
     "ja": "インドコブラ（Naja naja）",
     "ko": "인도코브라 (Naja naja)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Naja naja (Q192754)",
       "locator": "Entity Q192754 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2470351/vernacularNames",
+      "title": "GBIF vernacular names: Naja naja",
+      "locator": "Vernacular names for taxon key 2470351",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Naja naja",
+        "locator": "GBIF 2470351 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192754 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192754 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192754 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

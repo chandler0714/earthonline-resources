@@ -4,8 +4,8 @@
   "name": {
     "zh": "东北雨蛙（Dryophytes japonicus）",
     "en": "Japanese Tree Frog (Dryophytes japonicus)",
-    "fr": "Rainette arboricole japonaise (Dryophytes japonicus)",
-    "es": "Hyla japonica (Dryophytes japonicus)",
+    "fr": "Rainette Japonaise (Dryophytes japonicus)",
+    "es": "Rana Arborícola Japonesa (Dryophytes japonicus)",
     "ja": "ニホンアマガエル（Dryophytes japonicus）",
     "ko": "청개구리 (Dryophytes japonicus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Dryophytes japonicus (Q733704)",
       "locator": "Entity Q733704 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10857535/vernacularNames",
+      "title": "GBIF vernacular names: Dryophytes japonicus",
+      "locator": "Vernacular names for taxon key 10857535",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dryophytes japonicus",
+        "locator": "GBIF 10857535 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q32374060 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

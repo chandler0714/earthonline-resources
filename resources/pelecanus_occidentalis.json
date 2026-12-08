@@ -5,7 +5,7 @@
     "zh": "褐鹈鹕（Pelecanus occidentalis）",
     "en": "Brown pelican (Pelecanus occidentalis)",
     "fr": "Pélican brun (Pelecanus occidentalis)",
-    "es": "Pelecanus occidentalis",
+    "es": "Alcatraz (Pelecanus occidentalis)",
     "ja": "カッショクペリカン（Pelecanus occidentalis）",
     "ko": "갈색사다새 (Pelecanus occidentalis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Pelecanus occidentalis (Q208714)",
       "locator": "Entity Q208714 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5229158/vernacularNames",
+      "title": "GBIF vernacular names: Pelecanus occidentalis",
+      "locator": "Vernacular names for taxon key 5229158",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pelecanus occidentalis",
+        "locator": "GBIF 5229158 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208714 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208714 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208714 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208714 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208714 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

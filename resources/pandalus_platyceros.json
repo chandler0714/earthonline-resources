@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "pandalus_platyceros",
   "name": {
-    "zh": "寬角長額蝦（Pandalus platyceros）",
+    "zh": "宽角长额虾（Pandalus platyceros）",
     "en": "Spot shrimp (Pandalus platyceros)",
     "fr": "Crevette tachetée (Pandalus platyceros)",
     "es": "Camarón manchado (Pandalus platyceros)",
@@ -77,10 +77,70 @@
       "title": "Wikidata: Pandalus platyceros (Q3932555)",
       "locator": "Entity Q3932555 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2222359/vernacularNames",
+      "title": "GBIF vernacular names: Pandalus platyceros",
+      "locator": "Vernacular names for taxon key 2222359",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pandalus platyceros",
+        "locator": "GBIF 2222359 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3932555 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: World Register of Marine Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3932555 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

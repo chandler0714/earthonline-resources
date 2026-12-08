@@ -4,8 +4,8 @@
   "name": {
     "zh": "狭颅田鼠（Microtus gregalis）",
     "en": "Narrow-Headed Vole (Microtus gregalis)",
-    "fr": "Campagnol des hauteurs (Microtus gregalis)",
-    "es": "Microtus gregalis",
+    "fr": "Microtus gregalis",
+    "es": "Topillo De Montaña (Microtus gregalis)",
     "ja": "Microtus gregalis",
     "ko": "좁은머리밭쥐 (Microtus gregalis)"
   },
@@ -72,7 +72,58 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Microtus gregalis",
+        "locator": "GBIF 2438648 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q548541 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q548541 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q548541 alias es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q548541 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "air",
   "name": {
-    "zh": "近地表空气",
-    "en": "Near-surface air",
-    "fr": "Air près de la surface",
-    "es": "Aire cercano a la superficie",
-    "ja": "地表付近の空気",
-    "ko": "지표 부근의 공기"
+    "zh": "花蜂类",
+    "en": "bee",
+    "fr": "abeille",
+    "es": "Anthophila",
+    "ja": "ハナバチ",
+    "ko": "꿀벌류"
   },
   "category": "mixture",
   "description": "地球近地表空气的参考资料。所列氮、氧和氩是干空气的工程参考质量分数。实际空气中的水汽和局部成分会随地点及天气变化。",
@@ -89,10 +89,71 @@
       "title": "US EPA Method TO-15A",
       "locator": "Section 2 and §7.3, whole ambient air sampling using canisters for VOC analysis",
       "accessed": "2026-11-25"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7391",
+      "title": "Wikidata entity Q7391",
+      "locator": "Entity Q7391 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q7391"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q7391 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q7391 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q7391 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q7391 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q7391 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q7391 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

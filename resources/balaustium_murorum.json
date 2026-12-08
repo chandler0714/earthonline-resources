@@ -6,8 +6,8 @@
     "en": "Wall mite (Balaustium murorum)",
     "fr": "Balaustium murorum",
     "es": "Balaustium murorum",
-    "ja": "Balaustium murorum",
-    "ko": "Balaustium murorum"
+    "ja": "カベアナタカラダニ（Balaustium murorum）",
+    "ko": "빨간암벽응애 (Balaustium murorum)"
   },
   "category": "biological",
   "description": "Balaustium murorum属于 Erythraeidae，为陆生或淡水无脊椎动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Balaustium murorum (Hermann, 1804)",
       "locator": "Taxon key 4336780 (Balaustium murorum); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Trombidiformes > Erythraeidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/4336780/vernacularNames",
+      "title": "GBIF vernacular names: Balaustium murorum",
+      "locator": "Vernacular names for taxon key 4336780",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10425042",
+      "title": "Wikidata: Balaustium murorum (Q10425042)",
+      "locator": "Entity Q10425042 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Balaustium murorum",
+        "locator": "GBIF 4336780 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10425042 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10425042 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

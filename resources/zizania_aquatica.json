@@ -4,10 +4,10 @@
   "name": {
     "zh": "水生菰（Zizania aquatica）",
     "en": "Wild rice (Zizania aquatica)",
-    "fr": "Zizanie (Zizania aquatica)",
+    "fr": "zizanie à fleurs blanches (Zizania aquatica)",
     "es": "Zizania aquatica",
     "ja": "アメリカマコモ（Zizania aquatica）",
-    "ko": "줄속 (Zizania aquatica)"
+    "ko": "서던줄 (Zizania aquatica)"
   },
   "category": "biological",
   "description": "水生菰（Zizania aquatica）属于 Poaceae，为禾本科草本植物，在生态系统中属于初级生产者。文献与数据库记录其关联草原、稀树草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Zizania aquatica (Q831681)",
       "locator": "Entity Q831681 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2703228/vernacularNames",
+      "title": "GBIF vernacular names: Zizania aquatica",
+      "locator": "Vernacular names for taxon key 2703228",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Zizania aquatica",
+        "locator": "GBIF 2703228 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15251393 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15251393 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

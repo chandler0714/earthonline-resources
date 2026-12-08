@@ -5,7 +5,7 @@
     "zh": "甜根子草（Saccharum spontaneum）",
     "en": "Wild Sugarcane (Saccharum spontaneum)",
     "fr": "Canne à sucre sauvage, Canne à sucre fourragère, Canne à sucre fourragère (Saccharum spontaneum)",
-    "es": "Paja blanca (Saccharum spontaneum)",
+    "es": "Caña silvestre (Saccharum spontaneum)",
     "ja": "Saccharum spontaneum",
     "ko": "Saccharum spontaneum"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Saccharum spontaneum (Q2249048)",
       "locator": "Entity Q2249048 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2703935/vernacularNames",
+      "title": "GBIF vernacular names: Saccharum spontaneum",
+      "locator": "Vernacular names for taxon key 2703935",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Saccharum spontaneum",
+        "locator": "GBIF 2703935 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2249048 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

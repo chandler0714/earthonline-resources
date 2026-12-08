@@ -5,7 +5,7 @@
     "zh": "葵花凤头鹦鹉（Cacatua galerita）",
     "en": "Sulphur-crested Cockatoo (Cacatua galerita)",
     "fr": "Cacatoès à huppe jaune (Cacatua galerita)",
-    "es": "Cacatua galeria (Cacatua galerita)",
+    "es": "Cacatúa australiana (Cacatua galerita)",
     "ja": "キバタン（Cacatua galerita）",
     "ko": "큰유황앵무 (Cacatua galerita)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Cacatua galerita (Q207107)",
       "locator": "Entity Q207107 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2479888/vernacularNames",
+      "title": "GBIF vernacular names: Cacatua galerita",
+      "locator": "Vernacular names for taxon key 2479888",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cacatua galerita",
+        "locator": "GBIF 2479888 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q207107 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q207107 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q207107 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q207107 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q207107 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

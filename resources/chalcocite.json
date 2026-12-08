@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "chalcocite",
   "name": {
-    "zh": "輝銅礦",
-    "en": "Chalcocite",
+    "zh": "辉铜矿",
+    "en": "chalcocine",
     "fr": "Chalcocite",
     "es": "Calcosina",
     "ja": "輝銅鉱",
@@ -97,7 +97,61 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q278106"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q278106 label zh"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q278106 alias en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q278106: retained existing fr display for catalog check"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q278106 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q278106 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q278106: retained existing ko display for catalog check"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "小叶椴（Tilia cordata）",
     "en": "Small-leaved Lime (Tilia cordata)",
     "fr": "Tilleul à petites feuilles (Tilia cordata)",
-    "es": "Tilia cordata",
+    "es": "Tilo norteño (Tilia cordata)",
     "ja": "コバノシナノキ（Tilia cordata）",
     "ko": "Tilia cordata"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Tilia cordata (Q158746)",
       "locator": "Entity Q158746 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/3152047/vernacularNames",
+      "title": "GBIF vernacular names: Tilia cordata",
+      "locator": "Vernacular names for taxon key 3152047",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tilia cordata",
+        "locator": "GBIF 3152047 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158746 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158746 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158746 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158746 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

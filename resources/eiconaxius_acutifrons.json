@@ -7,7 +7,7 @@
     "fr": "Eiconaxius acutifrons",
     "es": "Eiconaxius acutifrons",
     "ja": "Eiconaxius acutifrons",
-    "ko": "에이코낙시우스속 (Eiconaxius acutifrons)"
+    "ko": "Eiconaxius acutifrons"
   },
   "category": "biological",
   "description": "Eiconaxius acutifrons属于 Axiidae，为海洋甲壳动物，在生态系统中属于消费者。文献与数据库记录其关联海岸潮间带、珊瑚礁等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -80,7 +80,50 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eiconaxius acutifrons",
+        "locator": "GBIF 2222030 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

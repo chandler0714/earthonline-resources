@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "amphiroa_rigida",
   "name": {
-    "zh": "Amphiroa rigida",
+    "zh": "硬叉节藻（Amphiroa rigida）",
     "en": "Y-twig Algae (Amphiroa rigida)",
-    "fr": "Amphiroa rigide (Amphiroa rigida)",
+    "fr": "Amphiroa rigida",
     "es": "Amphiroa rigida",
     "ja": "Amphiroa rigida",
     "ko": "Amphiroa rigida"
@@ -62,10 +62,71 @@
       "title": "World Register of Marine Species (WoRMS): Amphiroa rigida",
       "locator": "AphiaID 145100; marine flag isMarine=1, isBrackish=None, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q18479475",
+      "title": "Wikidata: Amphiroa rigida (Q18479475)",
+      "locator": "Entity Q18479475 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5276551/vernacularNames",
+      "title": "GBIF vernacular names: Amphiroa rigida",
+      "locator": "Vernacular names for taxon key 5276551",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Amphiroa rigida",
+        "locator": "GBIF 5276551 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18479475 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist Dutch Caribbean Species Register"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

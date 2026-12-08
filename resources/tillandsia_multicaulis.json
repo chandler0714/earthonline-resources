@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "tillandsia_multicaulis",
   "name": {
-    "zh": "Tillandsia multicaulis",
+    "zh": "多茎铁兰（Tillandsia multicaulis）",
     "en": "Swamp fire (Tillandsia multicaulis)",
     "fr": "Tillandsia multicaulis",
     "es": "Pie de gallo de montaña (Tillandsia multicaulis)",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Tillandsia multicaulis (Q7802647)",
       "locator": "Entity Q7802647 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2694501/vernacularNames",
+      "title": "GBIF vernacular names: Tillandsia multicaulis",
+      "locator": "Vernacular names for taxon key 2694501",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tillandsia multicaulis",
+        "locator": "GBIF 2694501 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q7802647 alias zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

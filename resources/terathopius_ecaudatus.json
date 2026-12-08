@@ -4,7 +4,7 @@
   "name": {
     "zh": "短尾雕（Terathopius ecaudatus）",
     "en": "Bateleur (Terathopius ecaudatus)",
-    "fr": "Bateleur des savanes (Terathopius ecaudatus)",
+    "fr": "Bateleur (Terathopius ecaudatus)",
     "es": "Águila volatinera (Terathopius ecaudatus)",
     "ja": "ダルマワシ（Terathopius ecaudatus）",
     "ko": "달마수리 (Terathopius ecaudatus)"
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Terathopius ecaudatus",
+        "locator": "GBIF 2480377 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726387 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726387 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726387 alias fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726387 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726387 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726387 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "cornu_aspersum",
   "name": {
-    "zh": "小灰蝸牛（Cornu aspersum）",
+    "zh": "小灰蜗牛（Cornu aspersum）",
     "en": "Garden Snail (Cornu aspersum)",
-    "fr": "Cornu aspersum",
+    "fr": "Petit-gris (Cornu aspersum)",
     "es": "Tornadus locus (Cornu aspersum)",
     "ja": "ヒメリンゴマイマイ（Cornu aspersum）",
     "ko": "정원달팽이 (Cornu aspersum)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Cornu aspersum (Q22019793)",
       "locator": "Entity Q22019793 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5858758/vernacularNames",
+      "title": "GBIF vernacular names: Cornu aspersum",
+      "locator": "Vernacular names for taxon key 5858758",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cornu aspersum",
+        "locator": "GBIF 5858758 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22019793 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22019793 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22019793 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22019793 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

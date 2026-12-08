@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "regina_grahamii",
   "name": {
-    "zh": "格氏食蝦蛇（Regina grahamii）",
+    "zh": "格氏食虾蛇（Regina grahamii）",
     "en": "Graham's Crayfish Snake (Regina grahamii)",
     "fr": "Regina grahamii",
     "es": "Regina grahamii",
@@ -69,10 +69,64 @@
       "title": "Wikidata: Regina grahamii (Q25678920)",
       "locator": "Entity Q25678920 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5222697/vernacularNames",
+      "title": "GBIF vernacular names: Regina grahamii",
+      "locator": "Vernacular names for taxon key 5222697",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Regina grahamii",
+        "locator": "GBIF 5222697 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

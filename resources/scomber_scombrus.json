@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "scomber_scombrus",
   "name": {
-    "zh": "鯖魚（Scomber scombrus）",
+    "zh": "鲭鱼（Scomber scombrus）",
     "en": "Atlantic mackerel (Scomber scombrus)",
     "fr": "Maquereau commun (Scomber scombrus)",
-    "es": "Scomber scombrus",
+    "es": "Caballa (Scomber scombrus)",
     "ja": "タイセイヨウサバ（Scomber scombrus）",
     "ko": "대서양고등어 (Scomber scombrus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Scomber scombrus (Q30153)",
       "locator": "Entity Q30153 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2374149/vernacularNames",
+      "title": "GBIF vernacular names: Scomber scombrus",
+      "locator": "Vernacular names for taxon key 2374149",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Scomber scombrus",
+        "locator": "GBIF 2374149 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q30153 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q30153 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q30153 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q30153 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

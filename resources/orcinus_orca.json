@@ -5,7 +5,7 @@
     "zh": "虎鲸（Orcinus orca）",
     "en": "Orca (Orcinus orca)",
     "fr": "Orque (Orcinus orca)",
-    "es": "Orcinus orca",
+    "es": "Espadarte (Orcinus orca)",
     "ja": "シャチ（Orcinus orca）",
     "ko": "범고래 (Orcinus orca)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Orcinus orca (Q26843)",
       "locator": "Entity Q26843 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440483/vernacularNames",
+      "title": "GBIF vernacular names: Orcinus orca",
+      "locator": "Vernacular names for taxon key 2440483",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Orcinus orca",
+        "locator": "GBIF 2440483 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26843 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26843 label en-us"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26843 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26843 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26843 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

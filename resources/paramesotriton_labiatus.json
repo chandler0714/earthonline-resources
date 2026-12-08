@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "paramesotriton_labiatus",
   "name": {
-    "zh": "无斑肥螈（Paramesotriton labiatus）",
+    "zh": "无斑瘰螈（Paramesotriton labiatus）",
     "en": "Paddletail newt (Paramesotriton labiatus)",
-    "fr": "Pachytriton labiatus (Paramesotriton labiatus)",
-    "es": "Pachytriton labiatus (Paramesotriton labiatus)",
+    "fr": "Paramesotriton de Zhao Ermi (Paramesotriton labiatus)",
+    "es": "Paramesotriton labiatus",
     "ja": "Paramesotriton labiatus",
     "ko": "운터슈타인무사마귀영원 (Paramesotriton labiatus)"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Paramesotriton labiatus (Q1037614)",
       "locator": "Entity Q1037614 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10701161/vernacularNames",
+      "title": "GBIF vernacular names: Paramesotriton labiatus",
+      "locator": "Vernacular names for taxon key 10701161",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Paramesotriton labiatus",
+        "locator": "GBIF 10701161 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

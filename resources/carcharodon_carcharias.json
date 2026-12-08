@@ -5,7 +5,7 @@
     "zh": "大白鲨（Carcharodon carcharias）",
     "en": "Great white shark (Carcharodon carcharias)",
     "fr": "Grand requin blanc (Carcharodon carcharias)",
-    "es": "Carcharodon carcharias",
+    "es": "Africano (Carcharodon carcharias)",
     "ja": "ホホジロザメ（Carcharodon carcharias）",
     "ko": "백상아리 (Carcharodon carcharias)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Carcharodon carcharias (Q129026)",
       "locator": "Entity Q129026 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2420694/vernacularNames",
+      "title": "GBIF vernacular names: Carcharodon carcharias",
+      "locator": "Vernacular names for taxon key 2420694",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Carcharodon carcharias",
+        "locator": "GBIF 2420694 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129026 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129026 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129026 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129026 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,7 +4,7 @@
   "name": {
     "zh": "稻大鼠（Oryzomys palustris）",
     "en": "Marsh rice rat (Oryzomys palustris)",
-    "fr": "Rat du riz (Oryzomys palustris)",
+    "fr": "Rat de marée (Oryzomys palustris)",
     "es": "Un Ratón Arrozalero (Oryzomys palustris)",
     "ja": "サワコメネズミ（Oryzomys palustris）",
     "ko": "습지쌀쥐 (Oryzomys palustris)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Oryzomys palustris (Q1092084)",
       "locator": "Entity Q1092084 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2438095/vernacularNames",
+      "title": "GBIF vernacular names: Oryzomys palustris",
+      "locator": "Vernacular names for taxon key 2438095",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Oryzomys palustris",
+        "locator": "GBIF 2438095 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1092084 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1092084 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1092084 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

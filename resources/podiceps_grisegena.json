@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "podiceps_grisegena",
   "name": {
-    "zh": "赤颈鸊鷉（Podiceps grisegena）",
+    "zh": "赤颈䴙䴘（Podiceps grisegena）",
     "en": "Red-necked Grebe (Podiceps grisegena)",
     "fr": "Grèbe jougris (Podiceps grisegena)",
     "es": "Somormujo cuellirrojo (Podiceps grisegena)",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Podiceps grisegena (Q179919)",
       "locator": "Entity Q179919 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482051/vernacularNames",
+      "title": "GBIF vernacular names: Podiceps grisegena",
+      "locator": "Vernacular names for taxon key 2482051",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Podiceps grisegena",
+        "locator": "GBIF 2482051 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179919 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179919 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179919 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179919 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179919 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

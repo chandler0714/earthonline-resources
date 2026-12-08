@@ -5,7 +5,7 @@
     "zh": "亚马逊鹦鹉（Amazona aestiva）",
     "en": "Blue-fronted Parrot (Amazona aestiva)",
     "fr": "Amazone à front bleu (Amazona aestiva)",
-    "es": "Loro hablador (Amazona aestiva)",
+    "es": "Loro de frente azul (Amazona aestiva)",
     "ja": "アオボウシインコ（Amazona aestiva）",
     "ko": "Amazona aestiva"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Amazona aestiva (Q525897)",
       "locator": "Entity Q525897 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2479662/vernacularNames",
+      "title": "GBIF vernacular names: Amazona aestiva",
+      "locator": "Vernacular names for taxon key 2479662",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Amazona aestiva",
+        "locator": "GBIF 2479662 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q525897 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q525897 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q525897 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q525897 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -3,7 +3,7 @@
   "id": "steatoda_erigoniformis",
   "name": {
     "zh": "七斑肥腹蛛（Steatoda erigoniformis）",
-    "en": "Cobweb weaver (Steatoda erigoniformis)",
+    "en": "cobweb spiders (Steatoda erigoniformis)",
     "fr": "Steatoda erigoniformis",
     "es": "Steatoda erigoniformis",
     "ja": "ナナホシヒメグモ（Steatoda erigoniformis）",
@@ -69,10 +69,68 @@
       "title": "Wikidata: Steatoda erigoniformis (Q2041764)",
       "locator": "Entity Q2041764 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2157249/vernacularNames",
+      "title": "GBIF vernacular names: Steatoda erigoniformis",
+      "locator": "Vernacular names for taxon key 2157249",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Steatoda erigoniformis",
+        "locator": "GBIF 2157249 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2041764 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Arácnidos de Centroamérica"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2041764 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

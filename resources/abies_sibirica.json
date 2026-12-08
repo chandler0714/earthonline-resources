@@ -5,7 +5,7 @@
     "zh": "西伯利亚冷杉（Abies sibirica）",
     "en": "Siberian Fir (Abies sibirica)",
     "fr": "Sapin de Sibérie (Abies sibirica)",
-    "es": "Abies sibirica",
+    "es": "Abeto de Siberia (Abies sibirica)",
     "ja": "シベリアモミ（Abies sibirica）",
     "ko": "Abies sibirica"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Abies sibirica (Q852262)",
       "locator": "Entity Q852262 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2685654/vernacularNames",
+      "title": "GBIF vernacular names: Abies sibirica",
+      "locator": "Vernacular names for taxon key 2685654",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Abies sibirica",
+        "locator": "GBIF 2685654 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q852262 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q852262 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q852262 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q852262 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

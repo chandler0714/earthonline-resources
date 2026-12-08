@@ -4,7 +4,7 @@
   "name": {
     "zh": "阿拉伯狒狒（Papio hamadryas）",
     "en": "Hamadryas baboon (Papio hamadryas)",
-    "fr": "Babouin hamadryas (Papio hamadryas)",
+    "fr": "Droguera (Papio hamadryas)",
     "es": "Papión Sagrado (Papio hamadryas)",
     "ja": "マントヒヒ（Papio hamadryas）",
     "ko": "망토개코원숭이 (Papio hamadryas)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Papio hamadryas (Q189484)",
       "locator": "Entity Q189484 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219586/vernacularNames",
+      "title": "GBIF vernacular names: Papio hamadryas",
+      "locator": "Vernacular names for taxon key 5219586",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Papio hamadryas",
+        "locator": "GBIF 5219586 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q189484 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q189484 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q189484 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q189484 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

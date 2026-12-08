@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "protonotaria_citrea",
   "name": {
-    "zh": "藍翅黃森鶯（Protonotaria citrea）",
+    "zh": "蓝翅黄森莺（Protonotaria citrea）",
     "en": "Prothonotary Warbler (Protonotaria citrea)",
     "fr": "Paruline orangée (Protonotaria citrea)",
     "es": "Reinita Protonotaria (Protonotaria citrea)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Protonotaria citrea (Q206535)",
       "locator": "Entity Q206535 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2489871/vernacularNames",
+      "title": "GBIF vernacular names: Protonotaria citrea",
+      "locator": "Vernacular names for taxon key 2489871",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Protonotaria citrea",
+        "locator": "GBIF 2489871 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q206535 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q206535 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q206535 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q206535 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

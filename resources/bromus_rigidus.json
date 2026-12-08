@@ -4,8 +4,8 @@
   "name": {
     "zh": "硬雀麦（Bromus rigidus）",
     "en": "Ripgut brome (Bromus rigidus)",
-    "fr": "Brome raide (Bromus rigidus)",
-    "es": "Bromus rigidus",
+    "fr": "Bromus rigidus",
+    "es": "zaragüelles (Bromus rigidus)",
     "ja": "Bromus rigidus",
     "ko": "Bromus rigidus"
   },
@@ -69,10 +69,66 @@
       "title": "Wikidata: Bromus rigidus (Q12219290)",
       "locator": "Entity Q12219290 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2703663/vernacularNames",
+      "title": "GBIF vernacular names: Bromus rigidus",
+      "locator": "Vernacular names for taxon key 2703663",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bromus rigidus",
+        "locator": "GBIF 2703663 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q12219290 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q12219290 alias es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

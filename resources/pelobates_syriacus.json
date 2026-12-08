@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "pelobates_syriacus",
   "name": {
-    "zh": "敘利亚锄足蟾（Pelobates syriacus）",
+    "zh": "叙利亚锄足蟾（Pelobates syriacus）",
     "en": "Syrian Spadefoot (Pelobates syriacus)",
     "fr": "Pélobate syrien (Pelobates syriacus)",
-    "es": "Pelobates syriacus",
+    "es": "Sapo de espuelas sirio (Pelobates syriacus)",
     "ja": "シリアニンニクガエル（Pelobates syriacus）",
     "ko": "Pelobates syriacus"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Pelobates syriacus (Q1187199)",
       "locator": "Entity Q1187199 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2430566/vernacularNames",
+      "title": "GBIF vernacular names: Pelobates syriacus",
+      "locator": "Vernacular names for taxon key 2430566",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pelobates syriacus",
+        "locator": "GBIF 2430566 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1187199 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: EUNIS Biodiversity Database"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "podiceps_cristatus",
   "name": {
-    "zh": "凤头鸊鷉（Podiceps cristatus）",
+    "zh": "凤头䴙䴘（Podiceps cristatus）",
     "en": "Great Crested Grebe (Podiceps cristatus)",
     "fr": "Grèbe huppé (Podiceps cristatus)",
     "es": "Somormujo lavanco (Podiceps cristatus)",
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Podiceps cristatus",
+        "locator": "GBIF 2482054 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25422 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25422 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25422 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25422 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25422 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25422 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

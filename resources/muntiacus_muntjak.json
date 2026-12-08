@@ -4,7 +4,7 @@
   "name": {
     "zh": "印度麂（Muntiacus muntjak）",
     "en": "Southern red muntjac (Muntiacus muntjak)",
-    "fr": "Cerf aboyeur (Muntiacus muntjak)",
+    "fr": "Muntiacus muntjak",
     "es": "Muntíaco Común (Muntiacus muntjak)",
     "ja": "ホエジカ（Muntiacus muntjak）",
     "ko": "붉은문착 (Muntiacus muntjak)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Muntiacus muntjak (Q533451)",
       "locator": "Entity Q533451 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440943/vernacularNames",
+      "title": "GBIF vernacular names: Muntiacus muntjak",
+      "locator": "Vernacular names for taxon key 2440943",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Muntiacus muntjak",
+        "locator": "GBIF 2440943 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q533451 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q533451 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q533451 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

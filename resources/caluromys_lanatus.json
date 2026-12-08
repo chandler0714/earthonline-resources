@@ -4,7 +4,7 @@
   "name": {
     "zh": "丰毛负鼠（Caluromys lanatus）",
     "en": "Brown-eared woolly opossum (Caluromys lanatus)",
-    "fr": "Opossum laineux roux (Caluromys lanatus)",
+    "fr": "Opossum laineux à oreilles marrons (Caluromys lanatus)",
     "es": "Cuica Lanosa (Caluromys lanatus)",
     "ja": "エクアドルウーリーオポッサム（Caluromys lanatus）",
     "ko": "갈색귀양털주머니쥐 (Caluromys lanatus)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Caluromys lanatus (Q194666)",
       "locator": "Entity Q194666 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440004/vernacularNames",
+      "title": "GBIF vernacular names: Caluromys lanatus",
+      "locator": "Vernacular names for taxon key 2440004",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Caluromys lanatus",
+        "locator": "GBIF 2440004 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q194666 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q194666 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q194666 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q194666 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

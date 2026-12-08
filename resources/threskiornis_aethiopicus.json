@@ -5,7 +5,7 @@
     "zh": "埃及圣鹮（Threskiornis aethiopicus）",
     "en": "African Sacred Ibis (Threskiornis aethiopicus)",
     "fr": "Ibis sacré (Threskiornis aethiopicus)",
-    "es": "Ibis sagrado (Threskiornis aethiopicus)",
+    "es": "Threskiornis aethiopicus",
     "ja": "アフリカクロトキ（Threskiornis aethiopicus）",
     "ko": "아프리카따오기 (Threskiornis aethiopicus)"
   },
@@ -72,7 +72,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Threskiornis aethiopicus",
+        "locator": "GBIF 2480764 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208763 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208763 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208763 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208763 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208763 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

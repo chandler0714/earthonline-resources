@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "ixobrychus_sinensis",
   "name": {
-    "zh": "黄苇鳽（Ixobrychus sinensis）",
+    "zh": "黄苇𫛚（Ixobrychus sinensis）",
     "en": "Yellow Bittern (Ixobrychus sinensis)",
     "fr": "Blongios de Chine (Ixobrychus sinensis)",
-    "es": "Botaurus sinensis (Ixobrychus sinensis)",
+    "es": "Ixobrychus sinensis",
     "ja": "ヨシゴイ（Ixobrychus sinensis）",
     "ko": "덤불해오라기 (Ixobrychus sinensis)"
   },
@@ -72,7 +72,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ixobrychus sinensis",
+        "locator": "GBIF 2480848 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q888536 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q888536 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q888536 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q888536 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q888536 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

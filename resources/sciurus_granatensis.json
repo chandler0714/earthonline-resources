@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "sciurus_granatensis",
   "name": {
-    "zh": "格拉納達松鼠（Sciurus granatensis）",
+    "zh": "格拉纳达松鼠（Sciurus granatensis）",
     "en": "Red-tailed squirrel (Sciurus granatensis)",
     "fr": "Écureuil à queue rouge (Sciurus granatensis)",
-    "es": "Ardilla roja (Sciurus granatensis)",
+    "es": "Ardilla común (Sciurus granatensis)",
     "ja": "コクモツリス（Sciurus granatensis）",
     "ko": "붉은꼬리청서 (Sciurus granatensis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Sciurus granatensis (Q585570)",
       "locator": "Entity Q585570 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219666/vernacularNames",
+      "title": "GBIF vernacular names: Sciurus granatensis",
+      "locator": "Vernacular names for taxon key 5219666",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sciurus granatensis",
+        "locator": "GBIF 5219666 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q585570 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q585570 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q585570 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,8 +4,8 @@
   "name": {
     "zh": "西印度洋矛尾鱼（Latimeria chalumnae）",
     "en": "West Indian Ocean coelacanth (Latimeria chalumnae)",
-    "fr": "Latimeria chalumnae",
-    "es": "Latimeria chalumnae",
+    "fr": "Coelacanthe (Latimeria chalumnae)",
+    "es": "Celacanto de Comores (Latimeria chalumnae)",
     "ja": "シーラカンス（Latimeria chalumnae）",
     "ko": "서인도양실러캔스 (Latimeria chalumnae)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Latimeria chalumnae (Q668921)",
       "locator": "Entity Q668921 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441273/vernacularNames",
+      "title": "GBIF vernacular names: Latimeria chalumnae",
+      "locator": "Vernacular names for taxon key 2441273",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Latimeria chalumnae",
+        "locator": "GBIF 2441273 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q668921 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q668921 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q668921 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q668921 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

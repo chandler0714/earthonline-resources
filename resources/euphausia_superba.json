@@ -5,7 +5,7 @@
     "zh": "南极磷虾（Euphausia superba）",
     "en": "Antarctic krill (Euphausia superba)",
     "fr": "Krill antarctique (Euphausia superba)",
-    "es": "Euphausia superba",
+    "es": "Krill antártico (Euphausia superba)",
     "ja": "ナンキョクオキアミ（Euphausia superba）",
     "ko": "남극크릴새우 (Euphausia superba)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Euphausia superba (Q571443)",
       "locator": "Entity Q571443 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2228010/vernacularNames",
+      "title": "GBIF vernacular names: Euphausia superba",
+      "locator": "Vernacular names for taxon key 2228010",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Euphausia superba",
+        "locator": "GBIF 2228010 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q571443 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q571443 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q571443 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

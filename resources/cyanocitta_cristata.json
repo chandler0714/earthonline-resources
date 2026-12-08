@@ -4,7 +4,7 @@
   "name": {
     "zh": "冠蓝鸦（Cyanocitta cristata）",
     "en": "Blue Jay (Cyanocitta cristata)",
-    "fr": "Geai bleu (Cyanocitta cristata)",
+    "fr": "Geai-bleu criard (Cyanocitta cristata)",
     "es": "Cyanocitta cristata",
     "ja": "アオカケス（Cyanocitta cristata）",
     "ko": "파랑어치 (Cyanocitta cristata)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Cyanocitta cristata (Q199758)",
       "locator": "Entity Q199758 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482593/vernacularNames",
+      "title": "GBIF vernacular names: Cyanocitta cristata",
+      "locator": "Vernacular names for taxon key 2482593",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cyanocitta cristata",
+        "locator": "GBIF 2482593 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q199758 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q199758 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q199758 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q199758 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

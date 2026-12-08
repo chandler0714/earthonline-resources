@@ -4,7 +4,7 @@
   "name": {
     "zh": "根田鼠（Microtus oeconomus）",
     "en": "Tundra vole (Microtus oeconomus)",
-    "fr": "Alexandromys oeconomus (Microtus oeconomus)",
+    "fr": "Microtus oeconomus",
     "es": "Topillo nórdico (Microtus oeconomus)",
     "ja": "ツンドラハタネズミ（Microtus oeconomus）",
     "ko": "툰드라밭쥐 (Microtus oeconomus)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Microtus oeconomus (Q703702)",
       "locator": "Entity Q703702 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2438635/vernacularNames",
+      "title": "GBIF vernacular names: Microtus oeconomus",
+      "locator": "Vernacular names for taxon key 2438635",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Microtus oeconomus",
+        "locator": "GBIF 2438635 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q703702 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q703702 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q703702 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q703702 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "灰松鼠（Sciurus carolinensis）",
     "en": "Eastern gray squirrel (Sciurus carolinensis)",
     "fr": "Écureuil gris (Sciurus carolinensis)",
-    "es": "Sciurus carolinensis",
+    "es": "Ardilla de las Carolinas (Sciurus carolinensis)",
     "ja": "トウブハイイロリス（Sciurus carolinensis）",
     "ko": "동부회색다람쥐 (Sciurus carolinensis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Sciurus carolinensis (Q468500)",
       "locator": "Entity Q468500 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219681/vernacularNames",
+      "title": "GBIF vernacular names: Sciurus carolinensis",
+      "locator": "Vernacular names for taxon key 5219681",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sciurus carolinensis",
+        "locator": "GBIF 5219681 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q468500 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Invasive Alien Species in Sweden (Regulation (EU) 1143/2014)"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q468500 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q468500 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q468500 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

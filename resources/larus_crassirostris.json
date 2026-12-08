@@ -5,7 +5,7 @@
     "zh": "黑尾鸥（Larus crassirostris）",
     "en": "Black-tailed Gull (Larus crassirostris)",
     "fr": "Goéland à queue noire (Larus crassirostris)",
-    "es": "Gaviota japonesa (Larus crassirostris)",
+    "es": "Gaviota Cola Negra (Larus crassirostris)",
     "ja": "ウミネコ（Larus crassirostris）",
     "ko": "괭이갈매기 (Larus crassirostris)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Larus crassirostris (Q623194)",
       "locator": "Entity Q623194 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481197/vernacularNames",
+      "title": "GBIF vernacular names: Larus crassirostris",
+      "locator": "Vernacular names for taxon key 2481197",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Larus crassirostris",
+        "locator": "GBIF 2481197 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q623194 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q623194 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q623194 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q623194 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q623194 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

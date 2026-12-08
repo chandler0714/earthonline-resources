@@ -5,7 +5,7 @@
     "zh": "蓝鹱（Halobaena caerulea）",
     "en": "Blue Petrel (Halobaena caerulea)",
     "fr": "Prion bleu (Halobaena caerulea)",
-    "es": "Petrel azulado (Halobaena caerulea)",
+    "es": "Halobaena (género) (Halobaena caerulea)",
     "ja": "アオミズナギドリ（Halobaena caerulea）",
     "ko": "Halobaena caerulea"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Halobaena caerulea (Q883092)",
       "locator": "Entity Q883092 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481597/vernacularNames",
+      "title": "GBIF vernacular names: Halobaena caerulea",
+      "locator": "Vernacular names for taxon key 2481597",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Halobaena caerulea",
+        "locator": "GBIF 2481597 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q883092 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q883092 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: World Register of Marine Species"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q883092 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q883092 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

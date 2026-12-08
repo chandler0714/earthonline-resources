@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "gymnura_altavela",
   "name": {
-    "zh": "大燕魟（Gymnura altavela）",
+    "zh": "大燕𫚉（Gymnura altavela）",
     "en": "Spiny butterfly ray (Gymnura altavela)",
     "fr": "Raie-papillon épineuse (Gymnura altavela)",
-    "es": "Vela latina (Gymnura altavela)",
+    "es": "Manta (Gymnura altavela)",
     "ja": "Gymnura altavela",
     "ko": "가시나비가오리 (Gymnura altavela)"
   },
@@ -77,10 +77,70 @@
       "title": "Wikidata: Gymnura altavela (Q3824131)",
       "locator": "Entity Q3824131 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5216232/vernacularNames",
+      "title": "GBIF vernacular names: Gymnura altavela",
+      "locator": "Vernacular names for taxon key 5216232",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Gymnura altavela",
+        "locator": "GBIF 5216232 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3824131 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3824131 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

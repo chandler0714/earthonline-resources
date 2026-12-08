@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "ixobrychus_minutus",
   "name": {
-    "zh": "小葦鳽（Ixobrychus minutus）",
+    "zh": "小苇𫛚（Ixobrychus minutus）",
     "en": "Little Bittern (Ixobrychus minutus)",
     "fr": "Blongios nain (Ixobrychus minutus)",
-    "es": "Botaurus minutus (Ixobrychus minutus)",
+    "es": "Avetorillo Común (Ixobrychus minutus)",
     "ja": "ヒメヨシゴイ（Ixobrychus minutus）",
-    "ko": "작은해오라기 (Ixobrychus minutus)"
+    "ko": "Ixobrychus minutus"
   },
   "category": "biological",
   "description": "小葦鳽（Ixobrychus minutus）属于 Ardeidae，为飞行鸟类，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Ixobrychus minutus (Q25587867)",
       "locator": "Entity Q25587867 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480850/vernacularNames",
+      "title": "GBIF vernacular names: Ixobrychus minutus",
+      "locator": "Vernacular names for taxon key 2480850",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ixobrychus minutus",
+        "locator": "GBIF 2480850 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25587867 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25587867 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25587867 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

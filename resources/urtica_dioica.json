@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "urtica_dioica",
   "name": {
-    "zh": "异株荨麻（Urtica dioica）",
+    "zh": "Urtica dioica",
     "en": "Common Nettle (Urtica dioica)",
     "fr": "Grande ortie (Urtica dioica)",
-    "es": "Urtica dioica",
-    "ja": "イラクサ（Urtica dioica）",
-    "ko": "쐐기풀 (Urtica dioica)"
+    "es": "chichicaste (Urtica dioica)",
+    "ja": "Urtica dioica",
+    "ko": "Urtica dioica"
   },
   "category": "biological",
   "description": "异株荨麻（Urtica dioica）属于 Urticaceae，为草本植物，在生态系统中属于初级生产者。文献记录其可能出现于温带森林、湿地等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Urtica dioica (Q155909)",
       "locator": "Entity Q155909 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/7960979/vernacularNames",
+      "title": "GBIF vernacular names: Urtica dioica",
+      "locator": "Vernacular names for taxon key 7960979",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Urtica dioica",
+        "locator": "GBIF 7960979 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Germplasm Resources Information Network (GRIN) Taxonomy"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "ebalia_tuberculosa",
   "name": {
-    "zh": "Ebalia tuberculosa",
+    "zh": "六疣坚壳蟹（Ebalia tuberculosa）",
     "en": "Ebalia tuberculosa",
     "fr": "Ebalia tuberculosa",
     "es": "Ebalia tuberculosa",
@@ -62,10 +62,71 @@
       "title": "World Register of Marine Species (WoRMS): Ebalia tuberculosa",
       "locator": "AphiaID 241266; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4482526",
+      "title": "Wikidata: Ebalia tuberculosa (Q4482526)",
+      "locator": "Entity Q4482526 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2221799/vernacularNames",
+      "title": "GBIF vernacular names: Ebalia tuberculosa",
+      "locator": "Vernacular names for taxon key 2221799",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ebalia tuberculosa",
+        "locator": "GBIF 2221799 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4482526 label zh-hans"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

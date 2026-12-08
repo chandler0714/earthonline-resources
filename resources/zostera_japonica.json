@@ -4,10 +4,10 @@
   "name": {
     "zh": "矮大叶藻（Zostera japonica）",
     "en": "Dwarf eelgrass (Zostera japonica)",
-    "fr": "Zostera japonica",
+    "fr": "zostère du Japon (Zostera japonica)",
     "es": "Zostera japonica",
     "ja": "コアマモ（Zostera japonica）",
-    "ko": "Zostera japonica"
+    "ko": "애기거머리말 (Zostera japonica)"
   },
   "category": "biological",
   "description": "矮大叶藻（Zostera japonica）属于 Zosteraceae，为海洋被子植物（海草），在生态系统中属于初级生产者。文献记录其可能出现于海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -77,10 +77,70 @@
       "title": "Wikidata: Zostera japonica (Q5784515)",
       "locator": "Entity Q5784515 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2863943/vernacularNames",
+      "title": "GBIF vernacular names: Zostera japonica",
+      "locator": "Vernacular names for taxon key 2863943",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Zostera japonica",
+        "locator": "GBIF 2863943 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5784515 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5784515 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "黄腹纹霸鹟（Empidonax flaviventris）",
     "en": "Yellow-bellied Flycatcher (Empidonax flaviventris)",
     "fr": "Moucherolle à ventre jaune (Empidonax flaviventris)",
-    "es": "Mosquero vientre amarillo (Empidonax flaviventris)",
+    "es": "Mosquerito Vientriamarillo (Empidonax flaviventris)",
     "ja": "キバラメジロハエトリ（Empidonax flaviventris）",
     "ko": "Empidonax flaviventris"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Empidonax flaviventris (Q1062634)",
       "locator": "Entity Q1062634 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482785/vernacularNames",
+      "title": "GBIF vernacular names: Empidonax flaviventris",
+      "locator": "Vernacular names for taxon key 2482785",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Empidonax flaviventris",
+        "locator": "GBIF 2482785 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1062634 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1062634 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1062634 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1062634 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

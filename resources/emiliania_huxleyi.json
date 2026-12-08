@@ -5,7 +5,7 @@
     "zh": "赫氏圆石藻（Emiliania huxleyi）",
     "en": "Emiliania huxleyi",
     "fr": "Emiliania huxleyi",
-    "es": "Emiliania huxleyi",
+    "es": "E huxleyi (Emiliania huxleyi)",
     "ja": "Emiliania huxleyi",
     "ko": "에밀리아니아 훅슬레이이 (Emiliania huxleyi)"
   },
@@ -74,8 +74,8 @@
   "review": {
     "status": "catalog_checked",
     "catalog": {
-      "checked": "2026-12-08",
-      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
       "identity": {
         "source_ids": [
           "gbif"
@@ -102,9 +102,11 @@
           "locator": "no sourced fr common name; display accepted scientific name"
         },
         "es": {
-          "basis": "scientific_name",
-          "source_ids": [],
-          "locator": "Wikidata alias \"E huxleyi\" rejected as abbreviated; no sourced Spanish common name"
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q136904 alias es"
         },
         "ja": {
           "basis": "scientific_name",

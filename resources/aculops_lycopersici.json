@@ -3,7 +3,7 @@
   "id": "aculops_lycopersici",
   "name": {
     "zh": "番茄刺皮瘿螨（Aculops lycopersici）",
-    "en": "Tomato russet mite (Aculops lycopersici)",
+    "en": "Aculops lycopersici",
     "fr": "Acariose bronzée (Aculops lycopersici)",
     "es": "Aculops lycopersici",
     "ja": "Aculops lycopersici",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Aculops lycopersici (Q10400631)",
       "locator": "Entity Q10400631 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2128536/vernacularNames",
+      "title": "GBIF vernacular names: Aculops lycopersici",
+      "locator": "Vernacular names for taxon key 2128536",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Aculops lycopersici",
+        "locator": "GBIF 2128536 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10400631 label zh-cn"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10400631 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

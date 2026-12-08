@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "typha_latifolia",
   "name": {
-    "zh": "宽叶香蒲",
-    "en": "Broadleaf cattail",
+    "zh": "宽叶香蒲（Typha latifolia）",
+    "en": "Broadleaf cattail (Typha latifolia)",
     "fr": "Massette à larges feuilles (Typha latifolia)",
-    "es": "Espadaña de hoja ancha (Typha latifolia)",
+    "es": "Anea (Typha latifolia)",
     "ja": "ガマ（Typha latifolia）",
     "ko": "큰부들 (Typha latifolia)"
   },
@@ -62,10 +62,86 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Travel and Camp on Durable Surfaces; Leave What You Find. Supports checking site rules, using established paths and leaving plants in place.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q147520",
+      "title": "Wikidata: Typha latifolia (Q147520)",
+      "locator": "Entity Q147520 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5289423/vernacularNames",
+      "title": "GBIF vernacular names: Typha latifolia",
+      "locator": "Vernacular names for taxon key 5289423",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5289423",
+      "title": "GBIF Backbone Taxonomy: Typha latifolia",
+      "locator": "GBIF 5289423 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Typha latifolia",
+        "locator": "GBIF 5289423 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q147520 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Martha's Vineyard species checklist"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q147520 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q147520 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q147520 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

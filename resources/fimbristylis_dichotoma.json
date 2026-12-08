@@ -5,7 +5,7 @@
     "zh": "两歧飘拂草（Fimbristylis dichotoma）",
     "en": "Forked Fimbry (Fimbristylis dichotoma)",
     "fr": "Fimbristylis annuel, Fimbrystilis dichotome (Fimbristylis dichotoma)",
-    "es": "Kaa wanbechi (Fimbristylis dichotoma)",
+    "es": "Fimbristylis dichotoma",
     "ja": "テンツキ（Fimbristylis dichotoma）",
     "ko": "하늘지기 (Fimbristylis dichotoma)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Fimbristylis dichotoma (Q10871438)",
       "locator": "Entity Q10871438 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2708808/vernacularNames",
+      "title": "GBIF vernacular names: Fimbristylis dichotoma",
+      "locator": "Vernacular names for taxon key 2708808",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis dichotoma",
+        "locator": "GBIF 2708808 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10871438 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10871438 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10871438 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

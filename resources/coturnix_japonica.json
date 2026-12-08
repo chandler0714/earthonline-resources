@@ -5,7 +5,7 @@
     "zh": "日本鹌鹑（Coturnix japonica）",
     "en": "Japanese Quail (Coturnix japonica)",
     "fr": "Caille du Japon (Coturnix japonica)",
-    "es": "Codorniz japonesa (Coturnix japonica)",
+    "es": "Coturnix japónica (Coturnix japonica)",
     "ja": "ウズラ（Coturnix japonica）",
     "ko": "메추라기 (Coturnix japonica)"
   },
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Coturnix japonica",
+        "locator": "GBIF 2474162 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q716869 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q716869 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q716869 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q716869 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q716869 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q716869 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

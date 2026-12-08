@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "buteogallus_urubitinga",
   "name": {
-    "zh": "大黑鸡鵟（Buteogallus urubitinga）",
+    "zh": "大黑鸡𫛭（Buteogallus urubitinga）",
     "en": "Great Black Hawk (Buteogallus urubitinga)",
     "fr": "Buse urubu (Buteogallus urubitinga)",
     "es": "Busardo-negro urubitinga (Buteogallus urubitinga)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Buteogallus urubitinga (Q1261514)",
       "locator": "Entity Q1261514 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480657/vernacularNames",
+      "title": "GBIF vernacular names: Buteogallus urubitinga",
+      "locator": "Vernacular names for taxon key 2480657",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Buteogallus urubitinga",
+        "locator": "GBIF 2480657 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1261514 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1261514 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: World Register of Marine Species"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1261514 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1261514 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

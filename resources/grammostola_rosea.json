@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "grammostola_rosea",
   "name": {
-    "zh": "智利紅玫瑰蜘蛛（Grammostola rosea）",
-    "en": "Chilean rose tarantula (Grammostola rosea)",
-    "fr": "Grammostola rosea",
-    "es": "Grammostola rosea",
+    "zh": "智利红玫瑰蜘蛛（Grammostola rosea）",
+    "en": "Grammostola rosea",
+    "fr": "La mygale rose du chili (Grammostola rosea)",
+    "es": "Araña pollito (Grammostola rosea)",
     "ja": "Grammostola rosea",
     "ko": "Grammostola rosea"
   },
@@ -72,7 +72,56 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Grammostola rosea",
+        "locator": "GBIF 2153712 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q137107 label zh"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q137107 alias fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q137107 alias es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

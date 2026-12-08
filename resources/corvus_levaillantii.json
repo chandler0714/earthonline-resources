@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "corvus_levaillantii",
   "name": {
-    "zh": "大嘴乌鸦（Corvus levaillantii）",
-    "en": "Large-billed Crow (Corvus levaillantii)",
-    "fr": "Corbeau à gros bec (Corvus levaillantii)",
-    "es": "Corvus macrorhynchos (Corvus levaillantii)",
-    "ja": "ハシブトガラス（Corvus levaillantii）",
-    "ko": "큰부리까마귀 (Corvus levaillantii)"
+    "zh": "丛林鸦（Corvus levaillantii）",
+    "en": "Eastern Jungle Crow (Corvus levaillantii)",
+    "fr": "corbeau de Levaillant (Corvus levaillantii)",
+    "es": "Corvus levaillantii",
+    "ja": "Corvus levaillantii",
+    "ko": "Corvus levaillantii"
   },
   "category": "biological",
   "description": "大嘴乌鸦（Corvus levaillantii）属于 Corvidae，为飞行鸟类，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Corvus levaillantii (Q111674)",
       "locator": "Entity Q111674 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482512/vernacularNames",
+      "title": "GBIF vernacular names: Corvus levaillantii",
+      "locator": "Vernacular names for taxon key 2482512",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Corvus levaillantii",
+        "locator": "GBIF 2482512 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25652814 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25652814 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

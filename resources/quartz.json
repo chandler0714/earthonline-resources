@@ -3,8 +3,8 @@
   "id": "quartz",
   "name": {
     "zh": "石英",
-    "en": "Quartz",
-    "fr": "Quartz",
+    "en": "α-Quarz",
+    "fr": "Dragonite",
     "es": "Cuarzo",
     "ja": "石英",
     "ko": "석영"
@@ -84,10 +84,71 @@
       "title": "Wikipedia: Quartz",
       "locator": "Mineral infobox for Quartz.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q43010",
+      "title": "Wikidata entity Q43010",
+      "locator": "Entity Q43010 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q43010"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q43010 label zh"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q43010 alias en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q43010 alias fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q43010 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q43010 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q43010 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

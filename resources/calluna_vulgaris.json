@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "calluna_vulgaris",
   "name": {
-    "zh": "Calluna vulgaris",
+    "zh": "彩萼石楠（Calluna vulgaris）",
     "en": "Heather (Calluna vulgaris)",
     "fr": "Callune (Calluna vulgaris)",
-    "es": "Calluna vulgaris",
-    "ja": "Calluna vulgaris",
-    "ko": "칼루나속 (Calluna vulgaris)"
+    "es": "Brecina (Calluna vulgaris)",
+    "ja": "ギョリュウモドキ属（Calluna vulgaris）",
+    "ko": "칼루나 (Calluna vulgaris)"
   },
   "category": "biological",
   "description": "Calluna vulgaris属于 Ericaceae，为灌木植物，在生态系统中属于初级生产者。文献记录其可能出现于灌丛、寒带针叶林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Calluna vulgaris (Q6983007)",
       "locator": "Entity Q6983007 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2882482/vernacularNames",
+      "title": "GBIF vernacular names: Calluna vulgaris",
+      "locator": "Vernacular names for taxon key 2882482",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Calluna vulgaris",
+        "locator": "GBIF 2882482 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26615 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: DAISIE - Inventory of alien invasive species in Europe"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26615 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26615 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

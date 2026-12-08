@@ -4,9 +4,9 @@
   "name": {
     "zh": "灰头狐蝠（Pteropus poliocephalus）",
     "en": "Grey-headed flying fox (Pteropus poliocephalus)",
-    "fr": "Pteropus poliocephalus",
-    "es": "Pteropus poliocephalus",
-    "ja": "Pteropus poliocephalus",
+    "fr": "Renard volant à tête grise (Pteropus poliocephalus)",
+    "es": "Zorro Volador de Cabeza Gris (Pteropus poliocephalus)",
+    "ja": "ハイガシラオオコウモリ（Pteropus poliocephalus）",
     "ko": "회색머리날여우박쥐 (Pteropus poliocephalus)"
   },
   "category": "biological",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Pteropus poliocephalus (Q551930)",
       "locator": "Entity Q551930 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5218655/vernacularNames",
+      "title": "GBIF vernacular names: Pteropus poliocephalus",
+      "locator": "Vernacular names for taxon key 5218655",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pteropus poliocephalus",
+        "locator": "GBIF 5218655 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q551930 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q551930 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "modisimus_culicinus",
   "name": {
-    "zh": "Modisimus culicinus",
-    "en": "Cellar spider (Modisimus culicinus)",
+    "zh": "角突莫蒂蛛（Modisimus culicinus）",
+    "en": "cellar spiders (Modisimus culicinus)",
     "fr": "Modisimus culicinus",
     "es": "Modisimus culicinus",
     "ja": "Modisimus culicinus",
@@ -69,10 +69,64 @@
       "title": "Wikidata: Modisimus culicinus (Q2265838)",
       "locator": "Entity Q2265838 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2150156/vernacularNames",
+      "title": "GBIF vernacular names: Modisimus culicinus",
+      "locator": "Vernacular names for taxon key 2150156",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Modisimus culicinus",
+        "locator": "GBIF 2150156 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Arácnidos de Centroamérica"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

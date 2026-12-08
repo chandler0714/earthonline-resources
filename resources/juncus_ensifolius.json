@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "juncus_ensifolius",
   "name": {
-    "zh": "劍葉燈心草（Juncus ensifolius）",
+    "zh": "剑叶灯心草（Juncus ensifolius）",
     "en": "Three-stamened Rush (Juncus ensifolius)",
     "fr": "Jonc à feuilles en forme de glaive (Juncus ensifolius)",
     "es": "Juncus ensifolius",
@@ -69,10 +69,68 @@
       "title": "Wikidata: Juncus ensifolius (Q161298)",
       "locator": "Entity Q161298 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2701612/vernacularNames",
+      "title": "GBIF vernacular names: Juncus ensifolius",
+      "locator": "Vernacular names for taxon key 2701612",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Juncus ensifolius",
+        "locator": "GBIF 2701612 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of the Vascular Plants (Tracheophyta) of Vermont, USA"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161298 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

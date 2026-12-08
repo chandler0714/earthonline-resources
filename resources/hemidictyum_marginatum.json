@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "hemidictyum_marginatum",
   "name": {
-    "zh": "半网蕨科（Hemidictyum marginatum）",
+    "zh": "Hemidictyum marginatum",
     "en": "Halfnetfern (Hemidictyum marginatum)",
     "fr": "Hemidictyum marginatum",
-    "es": "To wa ara (Hemidictyum marginatum)",
+    "es": "Hemidictyum marginatum",
     "ja": "Hemidictyum marginatum",
-    "ko": "헤미딕티움속 (Hemidictyum marginatum)"
+    "ko": "Hemidictyum marginatum"
   },
   "category": "biological",
   "description": "半网蕨科（Hemidictyum marginatum）属于 Hemidictyaceae，为蕨类植物，在生态系统中属于初级生产者。文献与数据库记录其关联温带森林、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,62 @@
       "title": "Wikidata: Hemidictyum marginatum (Q13406294)",
       "locator": "Entity Q13406294 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2650883/vernacularNames",
+      "title": "GBIF vernacular names: Hemidictyum marginatum",
+      "locator": "Vernacular names for taxon key 2650883",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hemidictyum marginatum",
+        "locator": "GBIF 2650883 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

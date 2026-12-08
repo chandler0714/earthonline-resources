@@ -3,11 +3,11 @@
   "id": "mustela_frenata",
   "name": {
     "zh": "长尾鼬（Mustela frenata）",
-    "en": "Neogale frenata (Mustela frenata)",
-    "fr": "Neogale frenata (Mustela frenata)",
-    "es": "Neogale frenata (Mustela frenata)",
-    "ja": "Mustela frenata",
-    "ko": "Mustela frenata"
+    "en": "long-tailed weasel (Mustela frenata)",
+    "fr": "Belette a longue queue (Mustela frenata)",
+    "es": "comadreja cola larga (Mustela frenata)",
+    "ja": "オナガオコジョ（Mustela frenata）",
+    "ko": "긴꼬리족제비 (Mustela frenata)"
   },
   "category": "biological",
   "description": "长尾鼬（Mustela frenata）属于 Mustelidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Mustela frenata (Q125749307)",
       "locator": "Entity Q125749307 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5218919/vernacularNames",
+      "title": "GBIF vernacular names: Mustela frenata",
+      "locator": "Vernacular names for taxon key 5218919",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Mustela frenata",
+        "locator": "GBIF 5218919 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q720696 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q720696 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Mustelidae"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q720696 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q720696 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q720696 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

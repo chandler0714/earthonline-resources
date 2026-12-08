@@ -5,7 +5,7 @@
     "zh": "灰鲸（Eschrichtius robustus）",
     "en": "Gray whale (Eschrichtius robustus)",
     "fr": "Baleine grise (Eschrichtius robustus)",
-    "es": "Eschrichtius robustus",
+    "es": "Ballena Gris (Eschrichtius robustus)",
     "ja": "コククジラ（Eschrichtius robustus）",
     "ko": "귀신고래 (Eschrichtius robustus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Eschrichtius robustus (Q179154)",
       "locator": "Entity Q179154 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440704/vernacularNames",
+      "title": "GBIF vernacular names: Eschrichtius robustus",
+      "locator": "Vernacular names for taxon key 2440704",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eschrichtius robustus",
+        "locator": "GBIF 2440704 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179154 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179154 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179154 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179154 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179154 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

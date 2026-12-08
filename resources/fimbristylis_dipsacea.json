@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "id": "fimbristylis_dipsacea",
   "name": {
-    "zh": "Fimbristylis dipsacea",
+    "zh": "起绒飘拂草（Fimbristylis dipsacea）",
     "en": "Harper's Fimbristylis (Fimbristylis dipsacea)",
     "fr": "Fimbristylis dipsacea",
     "es": "Fimbristylis dipsacea",
-    "ja": "Fimbristylis dipsacea",
+    "ja": "アオテンツキ（Fimbristylis dipsacea）",
     "ko": "Fimbristylis dipsacea"
   },
   "category": "biological",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Fimbristylis dipsacea (Rottb.) C.B.Clarke",
       "locator": "Taxon key 2709071 (Fimbristylis dipsacea); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5881633",
+      "title": "Wikidata: Fimbristylis dipsacea (Q5881633)",
+      "locator": "Entity Q5881633 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2709071/vernacularNames",
+      "title": "GBIF vernacular names: Fimbristylis dipsacea",
+      "locator": "Vernacular names for taxon key 2709071",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis dipsacea",
+        "locator": "GBIF 2709071 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5881633 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5881633 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

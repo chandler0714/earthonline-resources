@@ -3,9 +3,9 @@
   "id": "tetranychus_urticae",
   "name": {
     "zh": "二斑叶螨（Tetranychus urticae）",
-    "en": "Common spider mite (Tetranychus urticae)",
+    "en": "Two-spotted spider mite (Tetranychus urticae)",
     "fr": "Araignée rouge (Tetranychus urticae)",
-    "es": "Tetranychus urticae",
+    "es": "Acaro de dos puntos (Tetranychus urticae)",
     "ja": "ハダニ（Tetranychus urticae）",
     "ko": "점박이응애 (Tetranychus urticae)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Tetranychus urticae (Q1335549)",
       "locator": "Entity Q1335549 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2130185/vernacularNames",
+      "title": "GBIF vernacular names: Tetranychus urticae",
+      "locator": "Vernacular names for taxon key 2130185",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tetranychus urticae",
+        "locator": "GBIF 2130185 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1335549 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1335549 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1335549 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1335549 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1335549 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

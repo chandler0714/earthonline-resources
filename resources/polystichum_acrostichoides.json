@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "polystichum_acrostichoides",
   "name": {
-    "zh": "裂葉澤瀉蕨(綠雲蕨)（Polystichum acrostichoides）",
+    "zh": "裂叶泽泻蕨(绿云蕨)（Polystichum acrostichoides）",
     "en": "Holly Fern (Polystichum acrostichoides)",
     "fr": "Polystic faux-acrostiche (Polystichum acrostichoides)",
     "es": "Polystichum acrostichoides",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Polystichum acrostichoides (Q7226975)",
       "locator": "Entity Q7226975 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2651098/vernacularNames",
+      "title": "GBIF vernacular names: Polystichum acrostichoides",
+      "locator": "Vernacular names for taxon key 2651098",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Polystichum acrostichoides",
+        "locator": "GBIF 2651098 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of Vermont Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Germplasm Resources Information Network (GRIN) Taxonomy"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

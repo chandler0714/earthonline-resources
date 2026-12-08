@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "hemidactylus_parvimaculatus",
   "name": {
-    "zh": "斑點壁虎（Hemidactylus parvimaculatus）",
-    "en": "Spotted house gecko (Hemidactylus parvimaculatus)",
+    "zh": "斑点壁虎（Hemidactylus parvimaculatus）",
+    "en": "Sri Lankan House Gecko (Hemidactylus parvimaculatus)",
     "fr": "Hémidactyle à petites taches (Hemidactylus parvimaculatus)",
     "es": "Geco afroasiático manchado (Hemidactylus parvimaculatus)",
     "ja": "Hemidactylus parvimaculatus",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Hemidactylus parvimaculatus (Q3130111)",
       "locator": "Entity Q3130111 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5843310/vernacularNames",
+      "title": "GBIF vernacular names: Hemidactylus parvimaculatus",
+      "locator": "Vernacular names for taxon key 5843310",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hemidactylus parvimaculatus",
+        "locator": "GBIF 5843310 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3130111 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

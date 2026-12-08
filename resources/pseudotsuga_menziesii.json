@@ -4,8 +4,8 @@
   "name": {
     "zh": "花旗松（Pseudotsuga menziesii）",
     "en": "Douglas fir (Pseudotsuga menziesii)",
-    "fr": "Pseudotsuga menziesii",
-    "es": "Pseudotsuga menziesii",
+    "fr": "douglas de Menzies (Pseudotsuga menziesii)",
+    "es": "Hayarín (Pseudotsuga menziesii)",
     "ja": "ベイマツ（Pseudotsuga menziesii）",
     "ko": "미송 (Pseudotsuga menziesii)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Pseudotsuga menziesii (Q156687)",
       "locator": "Entity Q156687 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2685796/vernacularNames",
+      "title": "GBIF vernacular names: Pseudotsuga menziesii",
+      "locator": "Vernacular names for taxon key 2685796",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pseudotsuga menziesii",
+        "locator": "GBIF 2685796 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156687 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156687 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156687 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "buteo_jamaicensis",
   "name": {
-    "zh": "红尾鵟（Buteo jamaicensis）",
+    "zh": "红尾𫛭（Buteo jamaicensis）",
     "en": "Red-tailed Hawk (Buteo jamaicensis)",
     "fr": "Buse à queue rousse (Buteo jamaicensis)",
     "es": "Busardo colirrojo (Buteo jamaicensis)",
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Buteo jamaicensis",
+        "locator": "GBIF 2480542 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q457471 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q457471 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q457471 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q457471 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q457471 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q457471 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

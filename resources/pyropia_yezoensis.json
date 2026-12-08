@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "pyropia_yezoensis",
   "name": {
-    "zh": "Pyropia yezoensis",
-    "en": "Neopyropia (Pyropia yezoensis)",
-    "fr": "Neopyropia (Pyropia yezoensis)",
-    "es": "Neopyropia (Pyropia yezoensis)",
-    "ja": "Pyropia yezoensis",
-    "ko": "Pyropia yezoensis"
+    "zh": "条斑紫菜（Pyropia yezoensis）",
+    "en": "Pyropia yezoensis",
+    "fr": "Pyropia yezoensis",
+    "es": "Nori (Pyropia yezoensis)",
+    "ja": "スサビノリ（Pyropia yezoensis）",
+    "ko": "방사무늬돌김 (Pyropia yezoensis)"
   },
   "category": "biological",
   "description": "Pyropia yezoensis属于 Bangiaceae，为海洋大型红藻，在生态系统中属于初级生产者。文献记录其可能出现于海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -77,10 +77,68 @@
       "title": "Wikidata: Pyropia yezoensis (Q99944347)",
       "locator": "Entity Q99944347 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/7713874/vernacularNames",
+      "title": "GBIF vernacular names: Pyropia yezoensis",
+      "locator": "Vernacular names for taxon key 7713874",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pyropia yezoensis",
+        "locator": "GBIF 7713874 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5785013 label zh-hans"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5785013 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5785013 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "andropogon_gerardii",
   "name": {
-    "zh": "大须芒草",
-    "en": "Big bluestem",
-    "fr": "Barbon de Gérard",
-    "es": "Popotillo gigante",
-    "ja": "ビッグブルーステム (Andropogon gerardii)",
-    "ko": "빅블루스템 (Andropogon gerardii)"
+    "zh": "大须芒草（Andropogon gerardi）",
+    "en": "Big bluestem (Andropogon gerardi)",
+    "fr": "Barbon de Gérard (Andropogon gerardi)",
+    "es": "Popotillo gigante (Andropogon gerardi)",
+    "ja": "Andropogon gerardi",
+    "ko": "Andropogon gerardi"
   },
   "category": "biological",
   "description": "Andropogon gerardii 是北美温带高草草原中的多年生禾草，在一些高草草原中占优势。它与其他草本植物为草原食草动物提供食物，其须根有助于稳定土壤。",
@@ -69,10 +69,75 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Travel and Camp on Durable Surfaces; Leave What You Find.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/4932035/vernacularNames",
+      "title": "GBIF vernacular names: Andropogon gerardi",
+      "locator": "Vernacular names for taxon key 4932035",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/4932035",
+      "title": "GBIF Backbone Taxonomy: Andropogon gerardi",
+      "locator": "GBIF 4932035 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Andropogon gerardi",
+        "locator": "GBIF 4932035 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of the Vascular Plants (Tracheophyta) of Vermont, USA"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Germplasm Resources Information Network (GRIN) Taxonomy"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

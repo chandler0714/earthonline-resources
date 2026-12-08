@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "taricha_torosa",
   "name": {
-    "zh": "加利福尼亞漬螈（Taricha torosa）",
+    "zh": "加利福尼亚渍螈（Taricha torosa）",
     "en": "California newt (Taricha torosa)",
     "fr": "Tariche de Californie (Taricha torosa)",
     "es": "Tritón de California (Taricha torosa)",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Taricha torosa (Q1358580)",
       "locator": "Entity Q1358580 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2431913/vernacularNames",
+      "title": "GBIF vernacular names: Taricha torosa",
+      "locator": "Vernacular names for taxon key 2431913",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Taricha torosa",
+        "locator": "GBIF 2431913 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1358580 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1358580 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

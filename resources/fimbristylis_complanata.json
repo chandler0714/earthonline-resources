@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "fimbristylis_complanata",
   "name": {
-    "zh": "野飄拂草（Fimbristylis complanata）",
+    "zh": "野飘拂草（Fimbristylis complanata）",
     "en": "Puerto Rico Fimbry (Fimbristylis complanata)",
     "fr": "Fimbristylis complanata",
     "es": "Fimbristylis complanata",
@@ -54,10 +54,75 @@
       "title": "GBIF Backbone Taxonomy: Fimbristylis complanata (Retz.) Link",
       "locator": "Taxon key 2708680 (Fimbristylis complanata); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q11075670",
+      "title": "Wikidata: Fimbristylis complanata (Q11075670)",
+      "locator": "Entity Q11075670 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2708680/vernacularNames",
+      "title": "GBIF vernacular names: Fimbristylis complanata",
+      "locator": "Vernacular names for taxon key 2708680",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis complanata",
+        "locator": "GBIF 2708680 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q11075670 label zh-tw"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

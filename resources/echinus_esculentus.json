@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "echinus_esculentus",
   "name": {
-    "zh": "食用正海膽（Echinus esculentus）",
+    "zh": "食用正海胆（Echinus esculentus）",
     "en": "Common Urchin (Echinus esculentus)",
-    "fr": "Echinus esculentus",
-    "es": "Echinus esculentus",
+    "fr": "oursin comestible (Echinus esculentus)",
+    "es": "erizo comestible de mar (Echinus esculentus)",
     "ja": "Echinus esculentus",
     "ko": "Echinus esculentus"
   },
@@ -77,10 +77,68 @@
       "title": "Wikidata: Echinus esculentus (Q664443)",
       "locator": "Entity Q664443 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5188139/vernacularNames",
+      "title": "GBIF vernacular names: Echinus esculentus",
+      "locator": "Vernacular names for taxon key 5188139",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Echinus esculentus",
+        "locator": "GBIF 5188139 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q664443 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Echinoderms"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

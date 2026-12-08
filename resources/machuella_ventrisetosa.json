@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "machuella_ventrisetosa",
   "name": {
-    "zh": "Machuella ventrisetosa",
+    "zh": "腹毛马甲螨（Machuella ventrisetosa）",
     "en": "Machuella ventrisetosa",
     "fr": "Machuella ventrisetosa",
     "es": "Machuella ventrisetosa",
@@ -54,10 +54,64 @@
       "title": "GBIF Backbone Taxonomy: Machuella ventrisetosa Hammer, 1961",
       "locator": "Taxon key 2196468 (Machuella ventrisetosa); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Sarcoptiformes > Machuellidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4548786",
+      "title": "Wikidata: Machuella ventrisetosa (Q4548786)",
+      "locator": "Entity Q4548786 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Machuella ventrisetosa",
+        "locator": "GBIF 2196468 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4548786 label zh-hans"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4548786 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "港海豹（Phoca vitulina）",
     "en": "Harbor seal (Phoca vitulina)",
     "fr": "Phoque commun (Phoca vitulina)",
-    "es": "Phoca vitulina",
+    "es": "Foca Moteada (Phoca vitulina)",
     "ja": "ゼニガタアザラシ（Phoca vitulina）",
     "ko": "참물범 (Phoca vitulina)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Phoca vitulina (Q26913)",
       "locator": "Entity Q26913 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2434793/vernacularNames",
+      "title": "GBIF vernacular names: Phoca vitulina",
+      "locator": "Vernacular names for taxon key 2434793",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phoca vitulina",
+        "locator": "GBIF 2434793 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26913 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of the Mammals of Vermont, USA"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26913 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26913 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26913 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

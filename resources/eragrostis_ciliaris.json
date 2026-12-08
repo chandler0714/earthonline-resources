@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "eragrostis_ciliaris",
   "name": {
-    "zh": "毛畫眉草（Eragrostis ciliaris）",
+    "zh": "毛画眉草（Eragrostis ciliaris）",
     "en": "Gophertail Lovegrass (Eragrostis ciliaris)",
     "fr": "Éragrostide cilée, Éragrostis cilié (Eragrostis ciliaris)",
     "es": "Eragrostis ciliaris",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Eragrostis ciliaris (Q11127816)",
       "locator": "Entity Q11127816 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2705373/vernacularNames",
+      "title": "GBIF vernacular names: Eragrostis ciliaris",
+      "locator": "Vernacular names for taxon key 2705373",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eragrostis ciliaris",
+        "locator": "GBIF 2705373 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q11127816 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "北极熊（Ursus maritimus）",
     "en": "Polar bear (Ursus maritimus)",
     "fr": "Ours blanc (Ursus maritimus)",
-    "es": "Ursus maritimus",
+    "es": "Oso Polar (Ursus maritimus)",
     "ja": "ホッキョクグマ（Ursus maritimus）",
     "ko": "북극곰 (Ursus maritimus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Ursus maritimus (Q33609)",
       "locator": "Entity Q33609 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2433451/vernacularNames",
+      "title": "GBIF vernacular names: Ursus maritimus",
+      "locator": "Vernacular names for taxon key 2433451",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ursus maritimus",
+        "locator": "GBIF 2433451 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q33609 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q33609 label en-gb"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q33609 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q33609 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q33609 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

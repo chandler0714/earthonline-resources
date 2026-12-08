@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "turdus_rufitorques",
   "name": {
-    "zh": "中美鶇（Turdus rufitorques）",
+    "zh": "中美鸫（Turdus rufitorques）",
     "en": "Rufous-collared Thrush (Turdus rufitorques)",
     "fr": "Merle à col roux (Turdus rufitorques)",
-    "es": "Mirlo cuello rufo (Turdus rufitorques)",
+    "es": "Mirlo Cuello Canela (Turdus rufitorques)",
     "ja": "アカエリツグミ（Turdus rufitorques）",
     "ko": "Turdus rufitorques"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Turdus rufitorques (Q614050)",
       "locator": "Entity Q614050 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2490731/vernacularNames",
+      "title": "GBIF vernacular names: Turdus rufitorques",
+      "locator": "Vernacular names for taxon key 2490731",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Turdus rufitorques",
+        "locator": "GBIF 2490731 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q614050 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q614050 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q614050 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "欧洲白蜡树（Fraxinus excelsior）",
     "en": "Ash (Fraxinus excelsior)",
     "fr": "Frêne élevé (Fraxinus excelsior)",
-    "es": "Fraxinus excelsior",
+    "es": "Fresno (Fraxinus excelsior)",
     "ja": "セイヨウトネリコ（Fraxinus excelsior）",
     "ko": "구주물푸레나무 (Fraxinus excelsior)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Fraxinus excelsior (Q156907)",
       "locator": "Entity Q156907 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/3172358/vernacularNames",
+      "title": "GBIF vernacular names: Fraxinus excelsior",
+      "locator": "Vernacular names for taxon key 3172358",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fraxinus excelsior",
+        "locator": "GBIF 3172358 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156907 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156907 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156907 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156907 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

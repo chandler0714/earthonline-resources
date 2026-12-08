@@ -4,8 +4,8 @@
   "name": {
     "zh": "小旋角羚（Tragelaphus imberbis）",
     "en": "Lesser kudu (Tragelaphus imberbis)",
-    "fr": "Petit koudou (Tragelaphus imberbis)",
-    "es": "Tragelaphus imberbis",
+    "fr": "Tragelaphus imberbis",
+    "es": "Kudú menor (Tragelaphus imberbis)",
     "ja": "レッサークーズー（Tragelaphus imberbis）",
     "ko": "작은쿠두 (Tragelaphus imberbis)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Tragelaphus imberbis (Q622882)",
       "locator": "Entity Q622882 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5220177/vernacularNames",
+      "title": "GBIF vernacular names: Tragelaphus imberbis",
+      "locator": "Vernacular names for taxon key 5220177",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tragelaphus imberbis",
+        "locator": "GBIF 5220177 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q622882 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q622882 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q622882 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q622882 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

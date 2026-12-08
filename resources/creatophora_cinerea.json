@@ -5,7 +5,7 @@
     "zh": "肉垂椋鸟（Creatophora cinerea）",
     "en": "Wattled Starling (Creatophora cinerea)",
     "fr": "Étourneau caronculé (Creatophora cinerea)",
-    "es": "Estornino carunculado (Creatophora cinerea)",
+    "es": "Creatophora cinerea",
     "ja": "トサカムクドリ（Creatophora cinerea）",
     "ko": "Creatophora cinerea"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Creatophora cinerea (Q301731)",
       "locator": "Entity Q301731 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2489016/vernacularNames",
+      "title": "GBIF vernacular names: Creatophora cinerea",
+      "locator": "Vernacular names for taxon key 2489016",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Creatophora cinerea",
+        "locator": "GBIF 2489016 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q301731 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q301731 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q301731 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

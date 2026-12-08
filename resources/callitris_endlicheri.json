@@ -4,7 +4,7 @@
   "name": {
     "zh": "安柏（Callitris endlicheri）",
     "en": "Black Cypress-pine (Callitris endlicheri)",
-    "fr": "Callitris endlicheri",
+    "fr": "Cyprès noir d'Australie (Callitris endlicheri)",
     "es": "Callitris endlicheri",
     "ja": "Callitris endlicheri",
     "ko": "Callitris endlicheri"
@@ -69,10 +69,66 @@
       "title": "Wikidata: Callitris endlicheri (Q2934277)",
       "locator": "Entity Q2934277 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2684303/vernacularNames",
+      "title": "GBIF vernacular names: Callitris endlicheri",
+      "locator": "Vernacular names for taxon key 2684303",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Callitris endlicheri",
+        "locator": "GBIF 2684303 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2934277 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2934277 alias fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "白喉蓝头鹊（Cyanolyca mirabilis）",
     "en": "White-throated Jay (Cyanolyca mirabilis)",
     "fr": "Geai masqué (Cyanolyca mirabilis)",
-    "es": "Chara garganta blanca (Cyanolyca mirabilis)",
+    "es": "Arrendajo de Omiltemi (Cyanolyca mirabilis)",
     "ja": "ノドジロアオカケス（Cyanolyca mirabilis）",
     "ko": "Cyanolyca mirabilis"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Cyanolyca mirabilis (Q1587927)",
       "locator": "Entity Q1587927 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482547/vernacularNames",
+      "title": "GBIF vernacular names: Cyanolyca mirabilis",
+      "locator": "Vernacular names for taxon key 2482547",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cyanolyca mirabilis",
+        "locator": "GBIF 2482547 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1587927 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1587927 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1587927 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1587927 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

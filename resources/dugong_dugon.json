@@ -3,9 +3,9 @@
   "id": "dugong_dugon",
   "name": {
     "zh": "儒艮（Dugong dugon）",
-    "en": "Dugong dugon",
-    "fr": "Dugong dugon",
-    "es": "dugong dugon",
+    "en": "dugong (Dugong dugon)",
+    "fr": "Dugong (Dugong dugon)",
+    "es": "Dugon (Dugong dugon)",
     "ja": "ジュゴン（Dugong dugon）",
     "ko": "듀공 (Dugong dugon)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Dugong dugon (Q129544)",
       "locator": "Entity Q129544 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9729967/vernacularNames",
+      "title": "GBIF vernacular names: Dugong dugon",
+      "locator": "Vernacular names for taxon key 9729967",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dugong dugon",
+        "locator": "GBIF 9729967 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129544 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129544 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129544 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129544 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q129544 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

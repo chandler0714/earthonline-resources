@@ -5,7 +5,7 @@
     "zh": "茶色夜鸫（Catharus occidentalis）",
     "en": "Russet Nightingale-Thrush (Catharus occidentalis)",
     "fr": "Grive roussâtre (Catharus occidentalis)",
-    "es": "Zorzal mexicano (Catharus occidentalis)",
+    "es": "Catharus occidentalis",
     "ja": "メキシコチャツグミ（Catharus occidentalis）",
     "ko": "Catharus occidentalis"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Catharus occidentalis (Q338246)",
       "locator": "Entity Q338246 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2490803/vernacularNames",
+      "title": "GBIF vernacular names: Catharus occidentalis",
+      "locator": "Vernacular names for taxon key 2490803",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Catharus occidentalis",
+        "locator": "GBIF 2490803 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q338246 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q338246 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q338246 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

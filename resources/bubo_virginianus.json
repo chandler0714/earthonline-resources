@@ -5,7 +5,7 @@
     "zh": "大雕鸮（Bubo virginianus）",
     "en": "Great Horned Owl (Bubo virginianus)",
     "fr": "Grand-duc d'Amérique (Bubo virginianus)",
-    "es": "Bubo virginianus",
+    "es": "Búho (Cuscungo) Coronado (Bubo virginianus)",
     "ja": "アメリカワシミミズク（Bubo virginianus）",
     "ko": "미국수리부엉이 (Bubo virginianus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Bubo virginianus (Q81515)",
       "locator": "Entity Q81515 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5959118/vernacularNames",
+      "title": "GBIF vernacular names: Bubo virginianus",
+      "locator": "Vernacular names for taxon key 5959118",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bubo virginianus",
+        "locator": "GBIF 5959118 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81515 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81515 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81515 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81515 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81515 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

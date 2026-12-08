@@ -4,8 +4,8 @@
   "name": {
     "zh": "羊茅（Festuca ovina）",
     "en": "Sheep's-fescue (Festuca ovina)",
-    "fr": "Festuca ovina",
-    "es": "Festuca ovina",
+    "fr": "fétuque ovine (Festuca ovina)",
+    "es": "cañuela de oveja (Festuca ovina)",
     "ja": "ウシノケグサ（Festuca ovina）",
     "ko": "김의털 (Festuca ovina)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Festuca ovina (Q157885)",
       "locator": "Entity Q157885 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2704951/vernacularNames",
+      "title": "GBIF vernacular names: Festuca ovina",
+      "locator": "Vernacular names for taxon key 2704951",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Festuca ovina",
+        "locator": "GBIF 2704951 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157885 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Germplasm Resources Information Network (GRIN) Taxonomy"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157885 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157885 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

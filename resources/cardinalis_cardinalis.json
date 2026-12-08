@@ -5,9 +5,9 @@
     "zh": "北美红雀（Cardinalis cardinalis）",
     "en": "Northern Cardinal (Cardinalis cardinalis)",
     "fr": "Cardinal rouge (Cardinalis cardinalis)",
-    "es": "Cardinalis cardinalis",
+    "es": "Cardenal norteño (Cardinalis cardinalis)",
     "ja": "ショウジョウコウカンチョウ（Cardinalis cardinalis）",
-    "ko": "Cardinalis cardinalis"
+    "ko": "홍관조 (Cardinalis cardinalis)"
   },
   "category": "biological",
   "description": "北美红雀（Cardinalis cardinalis）属于 Cardinalidae，为飞行鸟类，在生态系统中属于消费者。文献记录其可能出现于温带森林、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Cardinalis cardinalis (Q726389)",
       "locator": "Entity Q726389 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2490384/vernacularNames",
+      "title": "GBIF vernacular names: Cardinalis cardinalis",
+      "locator": "Vernacular names for taxon key 2490384",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cardinalis cardinalis",
+        "locator": "GBIF 2490384 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726389 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726389 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q726389 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

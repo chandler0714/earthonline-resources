@@ -4,10 +4,10 @@
   "name": {
     "zh": "海滨沙鹀（Ammospiza maritima）",
     "en": "Seaside Sparrow (Ammospiza maritima)",
-    "fr": "Bruant maritime (Ammospiza maritima)",
+    "fr": "Ammospiza maritima",
     "es": "Gorrión costero (Ammospiza maritima)",
     "ja": "ハマヒメドリ（Ammospiza maritima）",
-    "ko": "해안직박구리 (Ammospiza maritima)"
+    "ko": "Ammospiza maritima"
   },
   "category": "biological",
   "description": "海滨沙鹀（Ammospiza maritima）属于 Passerellidae，为飞行鸟类，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,68 @@
       "title": "Wikidata: Ammospiza maritima (Q1588145)",
       "locator": "Entity Q1588145 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2491116/vernacularNames",
+      "title": "GBIF vernacular names: Ammospiza maritima",
+      "locator": "Vernacular names for taxon key 2491116",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ammospiza maritima",
+        "locator": "GBIF 2491116 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

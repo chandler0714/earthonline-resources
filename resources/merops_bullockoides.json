@@ -5,7 +5,7 @@
     "zh": "白额蜂虎（Merops bullockoides）",
     "en": "White-fronted Bee-eater (Merops bullockoides)",
     "fr": "Guêpier à front blanc (Merops bullockoides)",
-    "es": "Abejaruco frentiblanco (Merops bullockoides)",
+    "es": "Merops bullockoides",
     "ja": "シロビタイハチクイ（Merops bullockoides）",
     "ko": "흰목벌잡이새 (Merops bullockoides)"
   },
@@ -72,7 +72,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Merops bullockoides",
+        "locator": "GBIF 2475445 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q649024 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q649024 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q649024 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q649024 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q649024 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

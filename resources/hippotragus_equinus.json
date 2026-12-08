@@ -4,8 +4,8 @@
   "name": {
     "zh": "马羚（Hippotragus equinus）",
     "en": "Roan antelope (Hippotragus equinus)",
-    "fr": "Antilope chevaline (Hippotragus equinus)",
-    "es": "Hippotragus equinus",
+    "fr": "Hippotrague (Hippotragus equinus)",
+    "es": "Antílope ruano (Hippotragus equinus)",
     "ja": "ローンアンテロープ（Hippotragus equinus）",
     "ko": "론영양 (Hippotragus equinus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Hippotragus equinus (Q471785)",
       "locator": "Entity Q471785 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441030/vernacularNames",
+      "title": "GBIF vernacular names: Hippotragus equinus",
+      "locator": "Vernacular names for taxon key 2441030",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hippotragus equinus",
+        "locator": "GBIF 2441030 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q471785 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q471785 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q471785 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q471785 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q471785 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

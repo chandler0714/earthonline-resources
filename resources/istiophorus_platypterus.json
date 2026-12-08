@@ -5,7 +5,7 @@
     "zh": "平鳍旗鱼（Istiophorus platypterus）",
     "en": "Indo-Pacific sailfish (Istiophorus platypterus)",
     "fr": "Voilier de l'Indo-Pacifique (Istiophorus platypterus)",
-    "es": "Istiophorus platypterus",
+    "es": "Aguja de Abanico (Istiophorus platypterus)",
     "ja": "バショウカジキ（Istiophorus platypterus）",
     "ko": "돛새치 (Istiophorus platypterus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Istiophorus platypterus (Q694527)",
       "locator": "Entity Q694527 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5211984/vernacularNames",
+      "title": "GBIF vernacular names: Istiophorus platypterus",
+      "locator": "Vernacular names for taxon key 5211984",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Istiophorus platypterus",
+        "locator": "GBIF 5211984 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q694527 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q694527 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q694527 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q694527 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q694527 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

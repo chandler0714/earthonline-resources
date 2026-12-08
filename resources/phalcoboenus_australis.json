@@ -4,8 +4,8 @@
   "name": {
     "zh": "红腿巨隼（Phalcoboenus australis）",
     "en": "Striated Caracara (Phalcoboenus australis)",
-    "fr": "Caracara austral (Phalcoboenus australis)",
-    "es": "Daptrius australis (Phalcoboenus australis)",
+    "fr": "Johnny Rook (Phalcoboenus australis)",
+    "es": "Caracara Austral (Phalcoboenus australis)",
     "ja": "フォークランドカラカラ（Phalcoboenus australis）",
     "ko": "Phalcoboenus australis"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Phalcoboenus australis (Q916843)",
       "locator": "Entity Q916843 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481091/vernacularNames",
+      "title": "GBIF vernacular names: Phalcoboenus australis",
+      "locator": "Vernacular names for taxon key 2481091",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phalcoboenus australis",
+        "locator": "GBIF 2481091 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q916843 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q916843 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q916843 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

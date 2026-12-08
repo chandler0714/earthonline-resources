@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "sialia_sialis",
   "name": {
-    "zh": "東藍鴝（Sialia sialis）",
+    "zh": "东蓝鸲（Sialia sialis）",
     "en": "Eastern bluebird (Sialia sialis)",
     "fr": "Merlebleu de l'Est (Sialia sialis)",
-    "es": "Azulejo garganta canela (Sialia sialis)",
+    "es": "Sialia sialis",
     "ja": "ルリツグミ（Sialia sialis）",
     "ko": "Sialia sialis"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Sialia sialis (Q600880)",
       "locator": "Entity Q600880 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2490941/vernacularNames",
+      "title": "GBIF vernacular names: Sialia sialis",
+      "locator": "Vernacular names for taxon key 2490941",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sialia sialis",
+        "locator": "GBIF 2490941 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q600880 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of the Birds (Aves) of Vermont, USA"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q600880 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q600880 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

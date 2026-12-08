@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "lepus_americanus",
   "name": {
-    "zh": "雪鞋兔",
-    "en": "Snowshoe hare",
-    "fr": "Lièvre d’Amérique",
-    "es": "Liebre americana (Lepus americanus)",
-    "ja": "カンジキウサギ",
-    "ko": "눈덧신토끼"
+    "zh": "雪鞋兔（Lepus americanus）",
+    "en": "Snowshoe hare (Lepus americanus)",
+    "fr": "Lièvre d’Amérique (Lepus americanus)",
+    "es": "Lepus americanus",
+    "ja": "カンジキウサギ（Lepus americanus）",
+    "ko": "눈덧신토끼 (Lepus americanus)"
   },
   "category": "biological",
   "description": "Lepus americanus 是北美北方森林的植食消费者，利用云杉林和灌木茂密的生境。冬季食物可包括小枝、芽和树皮。白云杉枝梢在部分地区可被取食，偏好随生境及可食枝梢而变。",
@@ -83,10 +83,84 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Respect Wildlife, including observing wildlife from a distance.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2436794/vernacularNames",
+      "title": "GBIF vernacular names: Lepus americanus",
+      "locator": "Vernacular names for taxon key 2436794",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q81063",
+      "title": "Wikidata: Lepus americanus (Q81063)",
+      "locator": "Entity Q81063 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2436794",
+      "title": "GBIF Backbone Taxonomy: Lepus americanus",
+      "locator": "GBIF 2436794 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Lepus americanus",
+        "locator": "GBIF 2436794 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81063 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81063 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81063 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q81063 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

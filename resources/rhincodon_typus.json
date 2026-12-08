@@ -5,7 +5,7 @@
     "zh": "鲸鲨（Rhincodon typus）",
     "en": "Whale shark (Rhincodon typus)",
     "fr": "Requin-baleine (Rhincodon typus)",
-    "es": "Rhincodon typus",
+    "es": "Tiburón Ballena (Rhincodon typus)",
     "ja": "ジンベエザメ（Rhincodon typus）",
     "ko": "고래상어 (Rhincodon typus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Rhincodon typus (Q80378)",
       "locator": "Entity Q80378 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2417522/vernacularNames",
+      "title": "GBIF vernacular names: Rhincodon typus",
+      "locator": "Vernacular names for taxon key 2417522",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Rhincodon typus",
+        "locator": "GBIF 2417522 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q80378 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q80378 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q80378 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q80378 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q80378 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

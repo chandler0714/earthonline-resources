@@ -5,7 +5,7 @@
     "zh": "西藏柏木（Cupressus torulosa）",
     "en": "Himalayan Cypress (Cupressus torulosa)",
     "fr": "Cyprès de l'Himalaya (Cupressus torulosa)",
-    "es": "Cupressus torulosa",
+    "es": "Cipres del Himalaya (Cupressus torulosa)",
     "ja": "オオイトスギ（Cupressus torulosa）",
     "ko": "Cupressus torulosa"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Cupressus torulosa (Q1619002)",
       "locator": "Entity Q1619002 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2683955/vernacularNames",
+      "title": "GBIF vernacular names: Cupressus torulosa",
+      "locator": "Vernacular names for taxon key 2683955",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cupressus torulosa",
+        "locator": "GBIF 2683955 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1619002 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1619002 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1619002 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1619002 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

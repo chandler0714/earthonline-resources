@@ -5,7 +5,7 @@
     "zh": "簇羽海鹦（Fratercula cirrhata）",
     "en": "Tufted Puffin (Fratercula cirrhata)",
     "fr": "Macareux huppé (Fratercula cirrhata)",
-    "es": "Frailecillo coletudo (Fratercula cirrhata)",
+    "es": "Fratercula cirrhata",
     "ja": "エトピリカ（Fratercula cirrhata）",
     "ko": "붉은부리바다오리 (Fratercula cirrhata)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Fratercula cirrhata (Q838607)",
       "locator": "Entity Q838607 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481357/vernacularNames",
+      "title": "GBIF vernacular names: Fratercula cirrhata",
+      "locator": "Vernacular names for taxon key 2481357",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fratercula cirrhata",
+        "locator": "GBIF 2481357 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838607 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838607 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838607 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838607 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

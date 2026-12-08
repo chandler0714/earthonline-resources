@@ -4,10 +4,10 @@
   "name": {
     "zh": "黄腹山雀（Periparus venustulus）",
     "en": "Yellow-bellied Tit (Periparus venustulus)",
-    "fr": "Mésange gracieuse (Periparus venustulus)",
-    "es": "Carbonero Ventrigualdo (Periparus venustulus)",
-    "ja": "キバラガラ（Periparus venustulus）",
-    "ko": "노랑배진박새 (Periparus venustulus)"
+    "fr": "Periparus venustulus",
+    "es": "Periparus venustulus",
+    "ja": "Periparus venustulus",
+    "ko": "Periparus venustulus"
   },
   "category": "biological",
   "description": "黄腹山雀（Periparus venustulus）属于 Paridae，为飞行鸟类，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,64 @@
       "title": "Wikidata: Periparus venustulus (Q27075351)",
       "locator": "Entity Q27075351 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2487872/vernacularNames",
+      "title": "GBIF vernacular names: Periparus venustulus",
+      "locator": "Vernacular names for taxon key 2487872",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Periparus venustulus",
+        "locator": "GBIF 2487872 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2668504 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Colaboraciones Americanas Sobre Aves"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

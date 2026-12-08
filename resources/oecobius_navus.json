@@ -3,7 +3,7 @@
   "id": "oecobius_navus",
   "name": {
     "zh": "船形拟壁钱（Oecobius navus）",
-    "en": "Flatmesh weaver (Oecobius navus)",
+    "en": "Baseboard Spider (Oecobius navus)",
     "fr": "Oecobius navus",
     "es": "Araña cosmopolita enana (Oecobius navus)",
     "ja": "チリグモ（Oecobius navus）",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Oecobius navus (Q3103892)",
       "locator": "Entity Q3103892 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2162537/vernacularNames",
+      "title": "GBIF vernacular names: Oecobius navus",
+      "locator": "Vernacular names for taxon key 2162537",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Oecobius navus",
+        "locator": "GBIF 2162537 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3103892 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3103892 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3103892 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

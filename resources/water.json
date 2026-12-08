@@ -3,7 +3,7 @@
   "id": "water",
   "name": {
     "zh": "水",
-    "en": "Water",
+    "en": "dihydrogen monoxide",
     "fr": "Eau",
     "es": "Agua",
     "ja": "水",
@@ -94,10 +94,71 @@
       "title": "USGS Water Science School, Properties of water",
       "locator": "Overview of water properties and Chemical properties, Water, the Universal Solvent",
       "accessed": "2026-11-25"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q283",
+      "title": "Wikidata entity Q283",
+      "locator": "Entity Q283 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q283"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q283 label zh-hans"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q283 alias en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q283 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q283 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q283 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q283 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

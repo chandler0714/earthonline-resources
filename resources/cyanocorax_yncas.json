@@ -4,7 +4,7 @@
   "name": {
     "zh": "绿蓝鸦（Cyanocorax yncas）",
     "en": "Inca jay (Cyanocorax yncas)",
-    "fr": "Geai vert (Cyanocorax yncas)",
+    "fr": "Geai-bleu incas (Cyanocorax yncas)",
     "es": "Urraca Inca (Verde) (Cyanocorax yncas)",
     "ja": "インカサンジャク（Cyanocorax yncas）",
     "ko": "Cyanocorax yncas"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Cyanocorax yncas (Q918078)",
       "locator": "Entity Q918078 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482565/vernacularNames",
+      "title": "GBIF vernacular names: Cyanocorax yncas",
+      "locator": "Vernacular names for taxon key 2482565",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cyanocorax yncas",
+        "locator": "GBIF 2482565 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q918078 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Taxonomy in Flux Checklist"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q918078 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

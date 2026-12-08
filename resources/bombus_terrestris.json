@@ -4,7 +4,7 @@
   "name": {
     "zh": "欧洲熊蜂（Bombus terrestris）",
     "en": "Buff-tailed Bumble Bee (Bombus terrestris)",
-    "fr": "Bourdon terrestre (Bombus terrestris)",
+    "fr": "Bourdon terrestre (Le) (Bombus terrestris)",
     "es": "Abejorro común (Bombus terrestris)",
     "ja": "セイヨウオオマルハナバチ（Bombus terrestris）",
     "ko": "서양뒤영벌 (Bombus terrestris)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Bombus terrestris (Q752274)",
       "locator": "Entity Q752274 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/1340503/vernacularNames",
+      "title": "GBIF vernacular names: Bombus terrestris",
+      "locator": "Vernacular names for taxon key 1340503",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bombus terrestris",
+        "locator": "GBIF 1340503 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q752274 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q752274 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q752274 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q752274 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

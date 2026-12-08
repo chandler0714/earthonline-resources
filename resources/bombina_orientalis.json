@@ -4,7 +4,7 @@
   "name": {
     "zh": "东方铃蟾（Bombina orientalis）",
     "en": "Oriental fire-bellied toad (Bombina orientalis)",
-    "fr": "Sonneur oriental (Bombina orientalis)",
+    "fr": "Bombina orientalis var. praticola (Bombina orientalis)",
     "es": "Sapo de barriga de fuego oriental (Bombina orientalis)",
     "ja": "チョウセンスズガエル（Bombina orientalis）",
     "ko": "무당개구리 (Bombina orientalis)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Bombina orientalis (Q1061702)",
       "locator": "Entity Q1061702 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2423441/vernacularNames",
+      "title": "GBIF vernacular names: Bombina orientalis",
+      "locator": "Vernacular names for taxon key 2423441",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bombina orientalis",
+        "locator": "GBIF 2423441 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1061702 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1061702 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1061702 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1061702 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1061702 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

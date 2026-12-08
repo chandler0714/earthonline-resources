@@ -54,10 +54,71 @@
       "title": "GBIF Backbone Taxonomy: Dermatophagoides evansi Fain, Hughes & Johnston, 1967",
       "locator": "Taxon key 8818917 (Dermatophagoides evansi); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Sarcoptiformes > Pyroglyphidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/8818917/vernacularNames",
+      "title": "GBIF vernacular names: Dermatophagoides evansi",
+      "locator": "Vernacular names for taxon key 8818917",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q49528112",
+      "title": "Wikidata: Dermatophagoides evansi (Q49528112)",
+      "locator": "Entity Q49528112 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dermatophagoides evansi",
+        "locator": "GBIF 8818917 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q49528112 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

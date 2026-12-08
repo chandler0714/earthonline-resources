@@ -4,8 +4,8 @@
   "name": {
     "zh": "德氏大羚羊（Tragelaphus derbianus）",
     "en": "Giant eland (Tragelaphus derbianus)",
-    "fr": "Taurotragus derbianus (Tragelaphus derbianus)",
-    "es": "Taurotragus derbianus (Tragelaphus derbianus)",
+    "fr": "Éland de Derby (Tragelaphus derbianus)",
+    "es": "Tragelaphus derbianus",
     "ja": "ジャイアントイランド（Tragelaphus derbianus）",
     "ko": "자이언트일런드 (Tragelaphus derbianus)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Tragelaphus derbianus (Q695736)",
       "locator": "Entity Q695736 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5787057/vernacularNames",
+      "title": "GBIF vernacular names: Tragelaphus derbianus",
+      "locator": "Vernacular names for taxon key 5787057",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tragelaphus derbianus",
+        "locator": "GBIF 5787057 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

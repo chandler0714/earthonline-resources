@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "dictyosphaeria_cavernosa",
   "name": {
-    "zh": "網球藻（Dictyosphaeria cavernosa）",
+    "zh": "网球藻（Dictyosphaeria cavernosa）",
     "en": "Green Bubble Weed (Dictyosphaeria cavernosa)",
     "fr": "Dictyosphaeria cavernosa",
-    "es": "Dictyosphaeria cavernosa",
-    "ja": "Dictyosphaeria cavernosa",
-    "ko": "Dictyosphaeria cavernosa"
+    "es": "Alga marina de burbujas verdes (Dictyosphaeria cavernosa)",
+    "ja": "キッコウグサ（Dictyosphaeria cavernosa）",
+    "ko": "그물공말 (Dictyosphaeria cavernosa)"
   },
   "category": "biological",
   "description": "網球藻（Dictyosphaeria cavernosa）属于 Siphonocladaceae，为海洋大型绿藻，在生态系统中属于初级生产者。文献记录其可能出现于珊瑚礁等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -77,10 +77,70 @@
       "title": "Wikidata: Dictyosphaeria cavernosa (Q49420291)",
       "locator": "Entity Q49420291 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2644845/vernacularNames",
+      "title": "GBIF vernacular names: Dictyosphaeria cavernosa",
+      "locator": "Vernacular names for taxon key 2644845",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dictyosphaeria cavernosa",
+        "locator": "GBIF 2644845 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q49420291 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist Dutch Caribbean Species Register"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

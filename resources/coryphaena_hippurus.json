@@ -4,10 +4,10 @@
   "name": {
     "zh": "鲯鳅（Coryphaena hippurus）",
     "en": "Mahi-mahi (Coryphaena hippurus)",
-    "fr": "Coryphaena hippurus",
-    "es": "Coryphaena hippurus",
+    "fr": "Clic (Coryphaena hippurus)",
+    "es": "Dorado (Coryphaena hippurus)",
     "ja": "シイラ（Coryphaena hippurus）",
-    "ko": "Mahi-mahi (Coryphaena hippurus)"
+    "ko": "Coryphaena hippurus"
   },
   "category": "biological",
   "description": "鲯鳅（Coryphaena hippurus）属于 Coryphaenidae，为海洋鱼类，在生态系统中属于消费者。文献记录其可能出现于远洋等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -77,10 +77,70 @@
       "title": "Wikidata: Coryphaena hippurus (Q14443)",
       "locator": "Entity Q14443 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2381939/vernacularNames",
+      "title": "GBIF vernacular names: Coryphaena hippurus",
+      "locator": "Vernacular names for taxon key 2381939",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Coryphaena hippurus",
+        "locator": "GBIF 2381939 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q14443 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q14443 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q14443 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

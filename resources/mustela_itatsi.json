@@ -5,7 +5,7 @@
     "zh": "日本鼬（Mustela itatsi）",
     "en": "Japanese weasel (Mustela itatsi)",
     "fr": "Belette du Japon (Mustela itatsi)",
-    "es": "Comadreja japonesa (Mustela itatsi)",
+    "es": "Mustela itatsi",
     "ja": "ニホンイタチ（Mustela itatsi）",
     "ko": "일본족제비 (Mustela itatsi)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Mustela itatsi (Q628006)",
       "locator": "Entity Q628006 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5218962/vernacularNames",
+      "title": "GBIF vernacular names: Mustela itatsi",
+      "locator": "Vernacular names for taxon key 5218962",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Mustela itatsi",
+        "locator": "GBIF 5218962 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q628006 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q628006 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q628006 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

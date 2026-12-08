@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "rostrhamus_sociabilis",
   "name": {
-    "zh": "螺鳶（Rostrhamus sociabilis）",
+    "zh": "螺鸢（Rostrhamus sociabilis）",
     "en": "Snail Kite (Rostrhamus sociabilis)",
-    "fr": "Milan des marais (Rostrhamus sociabilis)",
+    "fr": "Rostrhamus sociabilis",
     "es": "Caracolero común (Rostrhamus sociabilis)",
     "ja": "タニシトビ（Rostrhamus sociabilis）",
     "ko": "달팽이솔개 (Rostrhamus sociabilis)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Rostrhamus sociabilis (Q839657)",
       "locator": "Entity Q839657 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480415/vernacularNames",
+      "title": "GBIF vernacular names: Rostrhamus sociabilis",
+      "locator": "Vernacular names for taxon key 2480415",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Rostrhamus sociabilis",
+        "locator": "GBIF 2480415 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q839657 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q839657 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q839657 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q839657 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

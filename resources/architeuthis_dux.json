@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "architeuthis_dux",
   "name": {
-    "zh": "巨烏賊（Architeuthis dux）",
+    "zh": "巨乌贼（Architeuthis dux）",
     "en": "Giant squid (Architeuthis dux)",
     "fr": "Calmar géant (Architeuthis dux)",
-    "es": "Architeuthis dux",
+    "es": "Megaluria (Architeuthis dux)",
     "ja": "ダイオウイカ（Architeuthis dux）",
     "ko": "대왕오징어 (Architeuthis dux)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Architeuthis dux (Q13537131)",
       "locator": "Entity Q13537131 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2290184/vernacularNames",
+      "title": "GBIF vernacular names: Architeuthis dux",
+      "locator": "Vernacular names for taxon key 2290184",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Architeuthis dux",
+        "locator": "GBIF 2290184 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q13537131 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q13537131 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catálogo Taxonômico da Fauna do Brasil"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q13537131 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q13537131 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

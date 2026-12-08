@@ -4,7 +4,7 @@
   "name": {
     "zh": "温室拟肥腹蛛（Parasteatoda tepidariorum）",
     "en": "Common House Spider (Parasteatoda tepidariorum)",
-    "fr": "Theridion des serres (Parasteatoda tepidariorum)",
+    "fr": "Parasteatoda tepidariorum",
     "es": "Parasteatoda tepidariorum",
     "ja": "オオヒメグモ（Parasteatoda tepidariorum）",
     "ko": "말꼬마거미 (Parasteatoda tepidariorum)"
@@ -69,10 +69,68 @@
       "title": "Wikidata: Parasteatoda tepidariorum (Q388278)",
       "locator": "Entity Q388278 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2157402/vernacularNames",
+      "title": "GBIF vernacular names: Parasteatoda tepidariorum",
+      "locator": "Vernacular names for taxon key 2157402",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Parasteatoda tepidariorum",
+        "locator": "GBIF 2157402 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q388278 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q388278 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q388278 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

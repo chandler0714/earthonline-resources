@@ -3,10 +3,10 @@
   "id": "fokienia_hodginsii",
   "name": {
     "zh": "福建柏（Fokienia hodginsii）",
-    "en": "Fujian cypress (Fokienia hodginsii)",
+    "en": "Fokienia (Fokienia hodginsii)",
     "fr": "Fokienia hodginsii",
     "es": "Fokienia hodginsii",
-    "ja": "フッケンヒバ（Fokienia hodginsii）",
+    "ja": "ラオスヒノキ（Fokienia hodginsii）",
     "ko": "Fokienia hodginsii"
   },
   "category": "biological",
@@ -72,7 +72,56 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fokienia hodginsii",
+        "locator": "GBIF 2684887 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1473146 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1473146 label en-gb"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1473146 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,7 +4,7 @@
   "name": {
     "zh": "翘嘴鹬（Xenus cinereus）",
     "en": "Terek Sandpiper (Xenus cinereus)",
-    "fr": "Chevalier bargette (Xenus cinereus)",
+    "fr": "Bargette de Térek (Xenus cinereus)",
     "es": "Andarríos del Terek (Xenus cinereus)",
     "ja": "ソリハシシギ（Xenus cinereus）",
     "ko": "뒷부리도요 (Xenus cinereus)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Xenus cinereus (Q18856)",
       "locator": "Entity Q18856 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481703/vernacularNames",
+      "title": "GBIF vernacular names: Xenus cinereus",
+      "locator": "Vernacular names for taxon key 2481703",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Xenus cinereus",
+        "locator": "GBIF 2481703 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18856 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18856 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18856 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18856 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

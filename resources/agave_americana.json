@@ -4,8 +4,8 @@
   "name": {
     "zh": "龙舌兰（Agave americana）",
     "en": "Centuryplant (Agave americana)",
-    "fr": "Agave americana",
-    "es": "Agave americana",
+    "fr": "Agave d'Amerique (Agave americana)",
+    "es": "Maguey Americano (Agave americana)",
     "ja": "アオノリュウゼツラン（Agave americana）",
     "ko": "용설란 (Agave americana)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Agave americana (Q161115)",
       "locator": "Entity Q161115 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2767031/vernacularNames",
+      "title": "GBIF vernacular names: Agave americana",
+      "locator": "Vernacular names for taxon key 2767031",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Agave americana",
+        "locator": "GBIF 2767031 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161115 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Flora Helvetica - Asparagaceae"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161115 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161115 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

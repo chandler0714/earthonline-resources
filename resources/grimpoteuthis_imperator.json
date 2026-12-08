@@ -3,7 +3,7 @@
   "id": "grimpoteuthis_imperator",
   "name": {
     "zh": "Grimpoteuthis imperator",
-    "en": "Emperor dumbo (Grimpoteuthis imperator)",
+    "en": "Emperor Dumbo Octopus (Grimpoteuthis imperator)",
     "fr": "Dumbo impérial (Grimpoteuthis imperator)",
     "es": "Pulpo Dumbo emperador (Grimpoteuthis imperator)",
     "ja": "天皇ダンボ（Grimpoteuthis imperator）",
@@ -77,10 +77,68 @@
       "title": "Wikidata: Grimpoteuthis imperator (Q106676382)",
       "locator": "Entity Q106676382 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/11195960/vernacularNames",
+      "title": "GBIF vernacular names: Grimpoteuthis imperator",
+      "locator": "Vernacular names for taxon key 11195960",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Grimpoteuthis imperator",
+        "locator": "GBIF 11195960 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

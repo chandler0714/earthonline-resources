@@ -5,7 +5,7 @@
     "zh": "Sepia officinalis",
     "en": "Common cuttlefish (Sepia officinalis)",
     "fr": "Seiche commune (Sepia officinalis)",
-    "es": "Sepia officinalis",
+    "es": "Sepia común (Sepia officinalis)",
     "ja": "ヨーロッパコウイカ（Sepia officinalis）",
     "ko": "갑오징어 (Sepia officinalis)"
   },
@@ -77,10 +77,70 @@
       "title": "Wikidata: Sepia officinalis (Q756724)",
       "locator": "Entity Q756724 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2290849/vernacularNames",
+      "title": "GBIF vernacular names: Sepia officinalis",
+      "locator": "Vernacular names for taxon key 2290849",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sepia officinalis",
+        "locator": "GBIF 2290849 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q756724 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: World Register of Marine Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q756724 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q756724 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

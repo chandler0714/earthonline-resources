@@ -3,10 +3,10 @@
   "id": "acanthophora_spicifera",
   "name": {
     "zh": "刺枝鱼栖苔（Acanthophora spicifera）",
-    "en": "Red algae (Acanthophora spicifera)",
+    "en": "prickly seaweed (Acanthophora spicifera)",
     "fr": "Algue rouge (Acanthophora spicifera)",
     "es": "Alga roja del Caribe (Acanthophora spicifera)",
-    "ja": "Acanthophora spicifera",
+    "ja": "トゲノリ（Acanthophora spicifera）",
     "ko": "Acanthophora spicifera"
   },
   "category": "biological",
@@ -77,10 +77,70 @@
       "title": "Wikidata: Acanthophora spicifera (Q4672006)",
       "locator": "Entity Q4672006 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5277297/vernacularNames",
+      "title": "GBIF vernacular names: Acanthophora spicifera",
+      "locator": "Vernacular names for taxon key 5277297",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Acanthophora spicifera",
+        "locator": "GBIF 5277297 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4672006 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

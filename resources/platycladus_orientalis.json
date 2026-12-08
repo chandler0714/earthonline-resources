@@ -7,7 +7,7 @@
     "fr": "Platycladus d'Orient, Thuya d'Orient, Thuya de Chine (Platycladus orientalis)",
     "es": "Tulia (Platycladus orientalis)",
     "ja": "児の手柏（Platycladus orientalis）",
-    "ko": "측백나무속 (Platycladus orientalis)"
+    "ko": "측백나무 (Platycladus orientalis)"
   },
   "category": "biological",
   "description": "側柏（Platycladus orientalis）属于 Cupressaceae，为木本乔木植物，在生态系统中属于初级生产者。文献与数据库记录其关联寒带针叶林、温带森林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Platycladus orientalis (Q6078218)",
       "locator": "Entity Q6078218 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2684855/vernacularNames",
+      "title": "GBIF vernacular names: Platycladus orientalis",
+      "locator": "Vernacular names for taxon key 2684855",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Platycladus orientalis",
+        "locator": "GBIF 2684855 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q33482 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q33482 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

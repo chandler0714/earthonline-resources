@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "scyllarides_latus",
   "name": {
-    "zh": "地中海擬蟬蝦（Scyllarides latus）",
+    "zh": "地中海拟蝉虾（Scyllarides latus）",
     "en": "Mediterranean slipper lobster (Scyllarides latus)",
-    "fr": "Grande cigale de mer (La), Grande cigale (La), Cigale courte (La), Grosse cigale (La), Scyllare large (Le), Homard plat (Le) (Scyllarides latus)",
+    "fr": "Grande cigale de mer (Scyllarides latus)",
     "es": "Cigarra (Scyllarides latus)",
     "ja": "Scyllarides latus",
     "ko": "Scyllarides latus"
@@ -77,10 +77,68 @@
       "title": "Wikidata: Scyllarides latus (Q1493127)",
       "locator": "Entity Q1493127 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2221735/vernacularNames",
+      "title": "GBIF vernacular names: Scyllarides latus",
+      "locator": "Vernacular names for taxon key 2221735",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Scyllarides latus",
+        "locator": "GBIF 2221735 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1493127 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

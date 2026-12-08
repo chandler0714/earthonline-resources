@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "podiceps_auritus",
   "name": {
-    "zh": "角鸊鷉（Podiceps auritus）",
+    "zh": "角䴙䴘（Podiceps auritus）",
     "en": "Horned Grebe (Podiceps auritus)",
     "fr": "Grèbe esclavon (Podiceps auritus)",
     "es": "Zampullín cuellirrojo (Podiceps auritus)",
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Podiceps auritus",
+        "locator": "GBIF 2482059 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192058 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192058 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192058 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192058 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192058 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q192058 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

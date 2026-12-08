@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "lithobates_catesbeianus",
   "name": {
-    "zh": "牛蛙（Lithobates catesbeianus）",
-    "en": "Rana catesbeiana (Lithobates catesbeianus)",
-    "fr": "Ouaouaron (Lithobates catesbeianus)",
-    "es": "Rana catesbeiana (Lithobates catesbeianus)",
-    "ja": "ウシガエル（Lithobates catesbeianus）",
-    "ko": "황소개구리 (Lithobates catesbeianus)"
+    "zh": "美洲牛蛙（Lithobates catesbeianus）",
+    "en": "American Bullfrog (Lithobates catesbeianus)",
+    "fr": "Grenouille taureau (La) (Lithobates catesbeianus)",
+    "es": "Rana Toro (Lithobates catesbeianus)",
+    "ja": "Lithobates catesbeianus",
+    "ko": "Lithobates catesbeianus"
   },
   "category": "biological",
   "description": "牛蛙（Lithobates catesbeianus）属于 Ranidae，为两栖动物，在生态系统中属于消费者。文献记录其可能出现于湖泊与池塘、湿地、河流与溪流等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,68 @@
       "title": "Wikidata: Lithobates catesbeianus (Q159404)",
       "locator": "Entity Q159404 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2427091/vernacularNames",
+      "title": "GBIF vernacular names: Lithobates catesbeianus",
+      "locator": "Vernacular names for taxon key 2427091",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Lithobates catesbeianus",
+        "locator": "GBIF 2427091 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4667413 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Dyntaxa. Svensk taxonomisk databas"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4667413 alias es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,7 +4,7 @@
   "name": {
     "zh": "金斑獴（Herpestes javanicus）",
     "en": "Javan mongoose (Herpestes javanicus)",
-    "fr": "Petite mangouste indienne (Herpestes javanicus)",
+    "fr": "Mangouste de Java (Herpestes javanicus)",
     "es": "Herpestes javanicus",
     "ja": "ジャワマングース（Herpestes javanicus）",
     "ko": "작은아시아몽구스 (Herpestes javanicus)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Herpestes javanicus (Q600530)",
       "locator": "Entity Q600530 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2434271/vernacularNames",
+      "title": "GBIF vernacular names: Herpestes javanicus",
+      "locator": "Vernacular names for taxon key 2434271",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Herpestes javanicus",
+        "locator": "GBIF 2434271 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q600530 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Herpestidae"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q600530 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q600530 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

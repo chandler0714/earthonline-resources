@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "retrophyllum_vitiense",
   "name": {
-    "zh": "扭葉杉（Retrophyllum vitiense）",
+    "zh": "扭叶杉（Retrophyllum vitiense）",
     "en": "Red-podocarp (Retrophyllum vitiense)",
     "fr": "Retrophyllum vitiense",
     "es": "Retrophyllum vitiense",
@@ -69,10 +69,64 @@
       "title": "Wikidata: Retrophyllum vitiense (Q5413473)",
       "locator": "Entity Q5413473 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2687721/vernacularNames",
+      "title": "GBIF vernacular names: Retrophyllum vitiense",
+      "locator": "Vernacular names for taxon key 2687721",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Retrophyllum vitiense",
+        "locator": "GBIF 2687721 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

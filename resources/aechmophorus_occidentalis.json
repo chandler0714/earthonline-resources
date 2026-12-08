@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "aechmophorus_occidentalis",
   "name": {
-    "zh": "西鸊鷉（Aechmophorus occidentalis）",
+    "zh": "西䴙䴘（Aechmophorus occidentalis）",
     "en": "Western Grebe (Aechmophorus occidentalis)",
     "fr": "Grèbe élégant (Aechmophorus occidentalis)",
-    "es": "Achichilique pico amarillo (Aechmophorus occidentalis)",
+    "es": "Achichilique común (Aechmophorus occidentalis)",
     "ja": "クビナガカイツブリ（Aechmophorus occidentalis）",
     "ko": "Aechmophorus occidentalis"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Aechmophorus occidentalis (Q679154)",
       "locator": "Entity Q679154 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482033/vernacularNames",
+      "title": "GBIF vernacular names: Aechmophorus occidentalis",
+      "locator": "Vernacular names for taxon key 2482033",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Aechmophorus occidentalis",
+        "locator": "GBIF 2482033 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q679154 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q679154 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q679154 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q679154 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

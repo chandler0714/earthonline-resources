@@ -5,7 +5,7 @@
     "zh": "黑背钟鹊（Gymnorhina tibicen）",
     "en": "Australian Magpie (Gymnorhina tibicen)",
     "fr": "Cassican flûteur (Gymnorhina tibicen)",
-    "es": "Verdugo flautista (Gymnorhina tibicen)",
+    "es": "Urraca Canora (Gymnorhina tibicen)",
     "ja": "カササギフエガラス（Gymnorhina tibicen）",
     "ko": "호주까치 (Gymnorhina tibicen)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Gymnorhina tibicen (Q1140949)",
       "locator": "Entity Q1140949 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2489450/vernacularNames",
+      "title": "GBIF vernacular names: Gymnorhina tibicen",
+      "locator": "Vernacular names for taxon key 2489450",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Gymnorhina tibicen",
+        "locator": "GBIF 2489450 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1140949 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1140949 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1140949 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1140949 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1140949 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

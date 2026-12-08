@@ -5,7 +5,7 @@
     "zh": "白犀（Ceratotherium simum）",
     "en": "White rhinoceros (Ceratotherium simum)",
     "fr": "Rhinocéros blanc (Ceratotherium simum)",
-    "es": "Ceratotherium simum",
+    "es": "Rinoceronte Blanco (Ceratotherium simum)",
     "ja": "シロサイ（Ceratotherium simum）",
     "ko": "흰코뿔소 (Ceratotherium simum)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Ceratotherium simum (Q159918)",
       "locator": "Entity Q159918 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440880/vernacularNames",
+      "title": "GBIF vernacular names: Ceratotherium simum",
+      "locator": "Vernacular names for taxon key 2440880",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ceratotherium simum",
+        "locator": "GBIF 2440880 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159918 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159918 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159918 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159918 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159918 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

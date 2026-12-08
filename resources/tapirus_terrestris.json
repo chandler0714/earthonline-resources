@@ -5,7 +5,7 @@
     "zh": "南美貘（Tapirus terrestris）",
     "en": "South American tapir (Tapirus terrestris)",
     "fr": "Tapir du Brésil (Tapirus terrestris)",
-    "es": "Tapirus terrestris",
+    "es": "Anta Brasileña (Tapirus terrestris)",
     "ja": "アメリカバク（Tapirus terrestris）",
     "ko": "브라질맥 (Tapirus terrestris)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Tapirus terrestris (Q220271)",
       "locator": "Entity Q220271 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440898/vernacularNames",
+      "title": "GBIF vernacular names: Tapirus terrestris",
+      "locator": "Vernacular names for taxon key 2440898",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tapirus terrestris",
+        "locator": "GBIF 2440898 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q220271 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q220271 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q220271 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q220271 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q220271 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

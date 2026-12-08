@@ -4,8 +4,8 @@
   "name": {
     "zh": "美国红树（Rhizophora mangle）",
     "en": "American Mangrove (Rhizophora mangle)",
-    "fr": "Rhizophora mangle",
-    "es": "Rhizophora mangle",
+    "fr": "Palétuvier rouge, Manglier noir, Mangle rouge, Mangle noir, Mangle-chandelle (Rhizophora mangle)",
+    "es": "Mangle (Rhizophora mangle)",
     "ja": "アメリカヒルギ（Rhizophora mangle）",
     "ko": "Rhizophora mangle"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Rhizophora mangle (Q853914)",
       "locator": "Entity Q853914 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/3086528/vernacularNames",
+      "title": "GBIF vernacular names: Rhizophora mangle",
+      "locator": "Vernacular names for taxon key 3086528",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Rhizophora mangle",
+        "locator": "GBIF 3086528 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q853914 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Listado de plantas de uso y aprovechamiento sostenible en Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q853914 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -6,8 +6,8 @@
     "en": "Desert monitor (Varanus griseus)",
     "fr": "Varan du désert (Varanus griseus)",
     "es": "Varano del Desierto (Varanus griseus)",
-    "ja": "サバクオオトカゲ（Varanus griseus）",
-    "ko": "사막왕도마뱀 (Varanus griseus)"
+    "ja": "Varanus griseus",
+    "ko": "Varanus griseus"
   },
   "category": "biological",
   "description": "荒漠巨蜥（Varanus griseus）属于 Varanidae，为陆生爬行动物，在生态系统中属于消费者。文献与数据库记录其关联灌丛、温带森林、沙漠等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,68 @@
       "title": "Wikidata: Varanus griseus (Q838735)",
       "locator": "Entity Q838735 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9628941/vernacularNames",
+      "title": "GBIF vernacular names: Varanus griseus",
+      "locator": "Vernacular names for taxon key 9628941",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Varanus griseus",
+        "locator": "GBIF 9628941 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

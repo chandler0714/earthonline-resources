@@ -4,8 +4,8 @@
   "name": {
     "zh": "北花松鼠（Tamias sibiricus）",
     "en": "Siberian chipmunk (Tamias sibiricus)",
-    "fr": "Eutamias sibiricus",
-    "es": "Eutamias sibiricus",
+    "fr": "Ecureuil de corée (Tamias sibiricus)",
+    "es": "Ardilla terrestre de Siberia (Tamias sibiricus)",
     "ja": "シベリアシマリス（Tamias sibiricus）",
     "ko": "시베리아다람쥐 (Tamias sibiricus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Tamias sibiricus (Q329187)",
       "locator": "Entity Q329187 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2437450/vernacularNames",
+      "title": "GBIF vernacular names: Tamias sibiricus",
+      "locator": "Vernacular names for taxon key 2437450",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tamias sibiricus",
+        "locator": "GBIF 2437450 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q329187 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Invasive Alien Species in Belgium - HARMONIA database"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q329187 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q329187 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

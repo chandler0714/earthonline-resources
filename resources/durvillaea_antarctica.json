@@ -4,8 +4,8 @@
   "name": {
     "zh": "丛梗藻（Durvillaea antarctica）",
     "en": "New Zealand Bull Kelp (Durvillaea antarctica)",
-    "fr": "Durvillaea antarctica",
-    "es": "Durvillaea antarctica",
+    "fr": "Durvilléa antarctica (Durvillaea antarctica)",
+    "es": "Cochayuyo (Durvillaea antarctica)",
     "ja": "ダービリア・アンタルティカ（Durvillaea antarctica）",
     "ko": "Durvillaea antarctica"
   },
@@ -77,10 +77,70 @@
       "title": "Wikidata: Durvillaea antarctica (Q1765472)",
       "locator": "Entity Q1765472 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/3197450/vernacularNames",
+      "title": "GBIF vernacular names: Durvillaea antarctica",
+      "locator": "Vernacular names for taxon key 3197450",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Durvillaea antarctica",
+        "locator": "GBIF 3197450 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1765472 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1765472 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1765472 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

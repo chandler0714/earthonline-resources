@@ -5,7 +5,7 @@
     "zh": "小嘴鸻（Charadrius morinellus）",
     "en": "Eurasian Dotterel (Charadrius morinellus)",
     "fr": "Pluvier guignard (Charadrius morinellus)",
-    "es": "Eudromias morinellus (Charadrius morinellus)",
+    "es": "Chorlito Carambolo (Charadrius morinellus)",
     "ja": "コバシチドリ（Charadrius morinellus）",
     "ko": "흰눈썹물떼새 (Charadrius morinellus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Charadrius morinellus (Q202504)",
       "locator": "Entity Q202504 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480281/vernacularNames",
+      "title": "GBIF vernacular names: Charadrius morinellus",
+      "locator": "Vernacular names for taxon key 2480281",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Charadrius morinellus",
+        "locator": "GBIF 2480281 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202504 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202504 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202504 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202504 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

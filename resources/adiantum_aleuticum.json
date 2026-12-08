@@ -5,7 +5,7 @@
     "zh": "阿留申铁线蕨（Adiantum aleuticum）",
     "en": "Western Maidenhair Fern (Adiantum aleuticum)",
     "fr": "Adiante des Aléoutiennes (Adiantum aleuticum)",
-    "es": "Adiantum aleuticum",
+    "es": "Adiantum pedatum Linnaeus var aleuticum (Adiantum aleuticum)",
     "ja": "Adiantum aleuticum",
     "ko": "Adiantum aleuticum"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Adiantum aleuticum (Q4682650)",
       "locator": "Entity Q4682650 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2651843/vernacularNames",
+      "title": "GBIF vernacular names: Adiantum aleuticum",
+      "locator": "Vernacular names for taxon key 2651843",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Adiantum aleuticum",
+        "locator": "GBIF 2651843 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4682650 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of Vermont Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4682650 alias es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

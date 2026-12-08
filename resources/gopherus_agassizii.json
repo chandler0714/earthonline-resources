@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "gopherus_agassizii",
   "name": {
-    "zh": "沙漠地鼠龜（Gopherus agassizii）",
+    "zh": "沙漠地鼠龟（Gopherus agassizii）",
     "en": "Desert tortoise (Gopherus agassizii)",
     "fr": "Tortue du désert (Gopherus agassizii)",
-    "es": "Gopherus agassizii",
+    "es": "Galápago del Desierto (Gopherus agassizii)",
     "ja": "サバクゴファーガメ（Gopherus agassizii）",
     "ko": "사막거북 (Gopherus agassizii)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Gopherus agassizii (Q914356)",
       "locator": "Entity Q914356 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441814/vernacularNames",
+      "title": "GBIF vernacular names: Gopherus agassizii",
+      "locator": "Vernacular names for taxon key 2441814",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Gopherus agassizii",
+        "locator": "GBIF 2441814 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q914356 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q914356 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q914356 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q914356 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

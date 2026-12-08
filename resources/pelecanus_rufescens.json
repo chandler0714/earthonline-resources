@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "pelecanus_rufescens",
   "name": {
-    "zh": "粉背鵜鶘（Pelecanus rufescens）",
+    "zh": "粉背鹈鹕（Pelecanus rufescens）",
     "en": "Pink-backed Pelican (Pelecanus rufescens)",
     "fr": "Pélican gris (Pelecanus rufescens)",
     "es": "Pelícano rosado (Pelecanus rufescens)",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Pelecanus rufescens (Q527830)",
       "locator": "Entity Q527830 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480352/vernacularNames",
+      "title": "GBIF vernacular names: Pelecanus rufescens",
+      "locator": "Vernacular names for taxon key 2480352",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pelecanus rufescens",
+        "locator": "GBIF 2480352 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527830 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527830 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527830 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527830 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527830 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

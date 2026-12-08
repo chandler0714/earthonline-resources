@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "plesionika_ensis",
   "name": {
-    "zh": "Plesionika ensis",
+    "zh": "单刺红虾（Plesionika ensis）",
     "en": "Gladiator Striped Shrimp (Plesionika ensis)",
     "fr": "Crevette gladiateur rayée (Plesionika ensis)",
     "es": "Camarón gladiador rayado (Plesionika ensis)",
@@ -62,10 +62,75 @@
       "title": "World Register of Marine Species (WoRMS): Plesionika ensis",
       "locator": "AphiaID 107657; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4477779",
+      "title": "Wikidata: Plesionika ensis (Q4477779)",
+      "locator": "Entity Q4477779 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2222407/vernacularNames",
+      "title": "GBIF vernacular names: Plesionika ensis",
+      "locator": "Vernacular names for taxon key 2222407",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Plesionika ensis",
+        "locator": "GBIF 2222407 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4477779 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: World Register of Marine Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

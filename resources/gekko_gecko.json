@@ -4,8 +4,8 @@
   "name": {
     "zh": "大壁虎（Gekko gecko）",
     "en": "Tokay gecko (Gekko gecko)",
-    "fr": "Gecko tockay (Gekko gecko)",
-    "es": "Gekko gecko",
+    "fr": "Gecko tokay (Le) (Gekko gecko)",
+    "es": "Tucó (Gekko gecko)",
     "ja": "トッケイヤモリ（Gekko gecko）",
     "ko": "토케이도마뱀붙이 (Gekko gecko)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Gekko gecko (Q331213)",
       "locator": "Entity Q331213 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2447367/vernacularNames",
+      "title": "GBIF vernacular names: Gekko gecko",
+      "locator": "Vernacular names for taxon key 2447367",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Gekko gecko",
+        "locator": "GBIF 2447367 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q331213 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist Dutch Caribbean Species Register"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q331213 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q331213 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q331213 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

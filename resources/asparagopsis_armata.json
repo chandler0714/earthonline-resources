@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "asparagopsis_armata",
   "name": {
-    "zh": "Asparagopsis armata",
+    "zh": "刺海门冬（Asparagopsis armata）",
     "en": "Harpoon Weed (Asparagopsis armata)",
-    "fr": "Asparagopsis armata",
+    "fr": "Algue à crochets (Asparagopsis armata)",
     "es": "Asparagopsis armata",
     "ja": "Asparagopsis armata",
     "ko": "Asparagopsis armata"
@@ -77,10 +77,66 @@
       "title": "Wikidata: Asparagopsis armata (Q2866763)",
       "locator": "Entity Q2866763 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5279840/vernacularNames",
+      "title": "GBIF vernacular names: Asparagopsis armata",
+      "locator": "Vernacular names for taxon key 5279840",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Asparagopsis armata",
+        "locator": "GBIF 5279840 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

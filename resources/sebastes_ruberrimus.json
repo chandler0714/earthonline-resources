@@ -4,8 +4,8 @@
   "name": {
     "zh": "锉头平鲉（Sebastes ruberrimus）",
     "en": "Yelloweye rockfish (Sebastes ruberrimus)",
-    "fr": "Sebastes ruberrimus",
-    "es": "Sebastes ruberrimus",
+    "fr": "sébaste aux yeux jaunes (Sebastes ruberrimus)",
+    "es": "rocote ojo amarillo (Sebastes ruberrimus)",
     "ja": "Sebastes ruberrimus",
     "ko": "노랑눈우럭 (Sebastes ruberrimus)"
   },
@@ -77,10 +77,70 @@
       "title": "Wikidata: Sebastes ruberrimus (Q4847126)",
       "locator": "Entity Q4847126 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2335415/vernacularNames",
+      "title": "GBIF vernacular names: Sebastes ruberrimus",
+      "locator": "Vernacular names for taxon key 2335415",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sebastes ruberrimus",
+        "locator": "GBIF 2335415 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4847126 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4847126 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

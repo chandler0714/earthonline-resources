@@ -4,8 +4,8 @@
   "name": {
     "zh": "十字园蛛（Araneus diadematus）",
     "en": "Garden Spider (Araneus diadematus)",
-    "fr": "Aranea diadematus (Araneus diadematus)",
-    "es": "Araneus diadematus",
+    "fr": "araignée porte-croix (Araneus diadematus)",
+    "es": "arana de jardin europea (Araneus diadematus)",
     "ja": "ニワオニグモ（Araneus diadematus）",
     "ko": "유럽정원거미 (Araneus diadematus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Araneus diadematus (Q337509)",
       "locator": "Entity Q337509 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2160133/vernacularNames",
+      "title": "GBIF vernacular names: Araneus diadematus",
+      "locator": "Vernacular names for taxon key 2160133",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Araneus diadematus",
+        "locator": "GBIF 2160133 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q337509 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q337509 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q337509 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q337509 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

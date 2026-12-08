@@ -5,7 +5,7 @@
     "zh": "花蛤沙蛛（Hasarius adansoni）",
     "en": "Adanson's House Jumper (Hasarius adansoni)",
     "fr": "Atte marron, Atte fauve (Hasarius adansoni)",
-    "es": "Araña saltarina casera (Hasarius adansoni)",
+    "es": "Hasarius adansoni",
     "ja": "アダンソンハエトリ（Hasarius adansoni）",
     "ko": "초승달깡충거미 (Hasarius adansoni)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Hasarius adansoni (Q1058728)",
       "locator": "Entity Q1058728 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2177741/vernacularNames",
+      "title": "GBIF vernacular names: Hasarius adansoni",
+      "locator": "Vernacular names for taxon key 2177741",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hasarius adansoni",
+        "locator": "GBIF 2177741 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1058728 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1058728 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1058728 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,7 +4,7 @@
   "name": {
     "zh": "白颈蜂鸟（Florisuga mellivora）",
     "en": "White-necked jacobin (Florisuga mellivora)",
-    "fr": "Colibri jacobin (Florisuga mellivora)",
+    "fr": "Jacobin à nuque blanche (Florisuga mellivora)",
     "es": "Colibrí Capucha Azul (Florisuga mellivora)",
     "ja": "シロエリハチドリ（Florisuga mellivora）",
     "ko": "Florisuga mellivora"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Florisuga mellivora (Q1084570)",
       "locator": "Entity Q1084570 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2476195/vernacularNames",
+      "title": "GBIF vernacular names: Florisuga mellivora",
+      "locator": "Vernacular names for taxon key 2476195",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Florisuga mellivora",
+        "locator": "GBIF 2476195 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1084570 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1084570 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1084570 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,8 +4,8 @@
   "name": {
     "zh": "七星瓢虫（Coccinella septempunctata）",
     "en": "Seven-spot Ladybird (Coccinella septempunctata)",
-    "fr": "Coccinella septempunctata",
-    "es": "Coccinella septempunctata",
+    "fr": "Bête à Bon Dieu (Coccinella septempunctata)",
+    "es": "Catarina de siete motas (Coccinella septempunctata)",
     "ja": "ナナホシテントウ（Coccinella septempunctata）",
     "ko": "칠성무당벌레 (Coccinella septempunctata)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Coccinella septempunctata (Q159543)",
       "locator": "Entity Q159543 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/4990191/vernacularNames",
+      "title": "GBIF vernacular names: Coccinella septempunctata",
+      "locator": "Vernacular names for taxon key 4990191",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Coccinella septempunctata",
+        "locator": "GBIF 4990191 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159543 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159543 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159543 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

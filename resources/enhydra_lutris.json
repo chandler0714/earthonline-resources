@@ -4,8 +4,8 @@
   "name": {
     "zh": "海獭（Enhydra lutris）",
     "en": "Sea otter (Enhydra lutris)",
-    "fr": "Enhydra lutris",
-    "es": "Enhydra lutris",
+    "fr": "Énhydre marine (Enhydra lutris)",
+    "es": "Nutria Marina (Enhydra lutris)",
     "ja": "ラッコ（Enhydra lutris）",
     "ko": "해달 (Enhydra lutris)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Enhydra lutris (Q41407)",
       "locator": "Entity Q41407 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2433670/vernacularNames",
+      "title": "GBIF vernacular names: Enhydra lutris",
+      "locator": "Vernacular names for taxon key 2433670",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Enhydra lutris",
+        "locator": "GBIF 2433670 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q41407 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q41407 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q41407 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q41407 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q41407 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

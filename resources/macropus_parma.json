@@ -3,11 +3,11 @@
   "id": "macropus_parma",
   "name": {
     "zh": "帕尔马沙袋鼠（Macropus parma）",
-    "en": "Notamacropus parma",
-    "fr": "Notamacropus parma",
-    "es": "Notamacropus parma",
-    "ja": "Macropus parma",
-    "ko": "Macropus parma"
+    "en": "Parma Wallaby (Macropus parma)",
+    "fr": "Wallaby de Parma (Macropus parma)",
+    "es": "Macropus parma",
+    "ja": "パルマヤブワラビー（Macropus parma）",
+    "ko": "팔마왈라비 (Macropus parma)"
   },
   "category": "biological",
   "description": "帕尔马沙袋鼠（Macropus parma）属于 Macropodidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Macropus parma (Q109262322)",
       "locator": "Entity Q109262322 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219984/vernacularNames",
+      "title": "GBIF vernacular names: Macropus parma",
+      "locator": "Vernacular names for taxon key 5219984",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Macropus parma",
+        "locator": "GBIF 5219984 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209731 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Mammal Species of the World"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209731 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209731 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209731 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

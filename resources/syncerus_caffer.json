@@ -5,7 +5,7 @@
     "zh": "非洲水牛（Syncerus caffer）",
     "en": "African buffalo (Syncerus caffer)",
     "fr": "Buffle d'Afrique (Syncerus caffer)",
-    "es": "Syncerus caffer",
+    "es": "Bífalo africano (Syncerus caffer)",
     "ja": "アフリカスイギュウ（Syncerus caffer）",
     "ko": "아프리카물소 (Syncerus caffer)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Syncerus caffer (Q160042)",
       "locator": "Entity Q160042 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441034/vernacularNames",
+      "title": "GBIF vernacular names: Syncerus caffer",
+      "locator": "Vernacular names for taxon key 2441034",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Syncerus caffer",
+        "locator": "GBIF 2441034 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q160042 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q160042 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q160042 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q160042 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

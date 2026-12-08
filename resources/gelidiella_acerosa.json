@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "id": "gelidiella_acerosa",
   "name": {
-    "zh": "Gelidiella acerosa",
+    "zh": "凝花菜（Gelidiella acerosa）",
     "en": "Gelidiella acerosa",
     "fr": "Gelidiella acerosa",
     "es": "Gelidiella acerosa",
-    "ja": "Gelidiella acerosa",
+    "ja": "アガールアガール（Gelidiella acerosa）",
     "ko": "Gelidiella acerosa"
   },
   "category": "biological",
@@ -62,10 +62,71 @@
       "title": "World Register of Marine Species (WoRMS): Gelidiella acerosa",
       "locator": "AphiaID 145567; marine flag isMarine=1, isBrackish=None, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q45723152",
+      "title": "Wikidata: Gelidiella acerosa (Q45723152)",
+      "locator": "Entity Q45723152 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2663047/vernacularNames",
+      "title": "GBIF vernacular names: Gelidiella acerosa",
+      "locator": "Vernacular names for taxon key 2663047",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Gelidiella acerosa",
+        "locator": "GBIF 2663047 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q45723152 label zh-cn"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

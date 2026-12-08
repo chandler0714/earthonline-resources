@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "brevipalpus_lewisi",
   "name": {
-    "zh": "Brevipalpus lewisi",
+    "zh": "葡萄短须螨（Brevipalpus lewisi）",
     "en": "Citrus Flat Mite (Brevipalpus lewisi)",
     "fr": "Brevipalpus lewisi",
     "es": "Brevipalpus lewisi",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Brevipalpus lewisi McGregor, 1949",
       "locator": "Taxon key 2130885 (Brevipalpus lewisi); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Trombidiformes > Tenuipalpidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10435340",
+      "title": "Wikidata: Brevipalpus lewisi (Q10435340)",
+      "locator": "Entity Q10435340 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2130885/vernacularNames",
+      "title": "GBIF vernacular names: Brevipalpus lewisi",
+      "locator": "Vernacular names for taxon key 2130885",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Brevipalpus lewisi",
+        "locator": "GBIF 2130885 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10435340 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10435340 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "wollemia_nobilis",
   "name": {
-    "zh": "鳳尾杉（Wollemia nobilis）",
+    "zh": "凤尾杉（Wollemia nobilis）",
     "en": "Wollemi Pine (Wollemia nobilis)",
     "fr": "Pin de Wollemi (Wollemia nobilis)",
     "es": "Pino de Wollemi (Wollemia nobilis)",
     "ja": "ウォレミマツ（Wollemia nobilis）",
-    "ko": "울레미소나무 (Wollemia nobilis)"
+    "ko": "Wollemia nobilis"
   },
   "category": "biological",
   "description": "鳳尾杉（Wollemia nobilis）属于 Araucariaceae，为木本乔木植物，在生态系统中属于初级生产者。文献与数据库记录其关联温带森林、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Wollemia nobilis (Q12981878)",
       "locator": "Entity Q12981878 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2685085/vernacularNames",
+      "title": "GBIF vernacular names: Wollemia nobilis",
+      "locator": "Vernacular names for taxon key 2685085",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Wollemia nobilis",
+        "locator": "GBIF 2685085 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

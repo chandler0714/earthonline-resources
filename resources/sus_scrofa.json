@@ -5,7 +5,7 @@
     "zh": "野猪（Sus scrofa）",
     "en": "Wild boar (Sus scrofa)",
     "fr": "Sanglier (Sus scrofa)",
-    "es": "Sus scrofa",
+    "es": "Cerdo doméstico (Sus scrofa)",
     "ja": "イノシシ（Sus scrofa）",
     "ko": "멧돼지 (Sus scrofa)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Sus scrofa (Q58697)",
       "locator": "Entity Q58697 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/7705930/vernacularNames",
+      "title": "GBIF vernacular names: Sus scrofa",
+      "locator": "Vernacular names for taxon key 7705930",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sus scrofa",
+        "locator": "GBIF 7705930 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q58697 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q58697 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q58697 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Mamíferos de Ecuador/ Mammals of Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q58697 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q58697 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

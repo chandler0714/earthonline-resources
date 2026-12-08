@@ -3,10 +3,10 @@
   "id": "eragrostis_tenella",
   "name": {
     "zh": "鲫鱼草（Eragrostis tenella）",
-    "en": "Eragrostis amabilis (Eragrostis tenella)",
-    "fr": "Eragrostis amabilis (Eragrostis tenella)",
-    "es": "Eragrostis amabilis (Eragrostis tenella)",
-    "ja": "ヌカカゼクサ（Eragrostis tenella）",
+    "en": "Bug's egg grass (Eragrostis tenella)",
+    "fr": "Éragrostide délicate (Eragrostis tenella)",
+    "es": "Eragrostis tenella",
+    "ja": "Eragrostis tenella",
     "ko": "Eragrostis tenella"
   },
   "category": "biological",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Eragrostis tenella (Q87622848)",
       "locator": "Entity Q87622848 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2705426/vernacularNames",
+      "title": "GBIF vernacular names: Eragrostis tenella",
+      "locator": "Vernacular names for taxon key 2705426",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eragrostis tenella",
+        "locator": "GBIF 2705426 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2672639 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Germplasm Resources Information Network (GRIN) Taxonomy"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

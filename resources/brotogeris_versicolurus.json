@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "brotogeris_versicolurus",
   "name": {
-    "zh": "白翅鸚哥（Brotogeris versicolurus）",
+    "zh": "白翅鹦哥（Brotogeris versicolurus）",
     "en": "White-winged Parakeet (Brotogeris versicolurus)",
     "fr": "Toui à ailes variées (Brotogeris versicolurus)",
     "es": "Perico Aliamarillo (Brotogeris versicolurus)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Brotogeris versicolurus (Q1273110)",
       "locator": "Entity Q1273110 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2479582/vernacularNames",
+      "title": "GBIF vernacular names: Brotogeris versicolurus",
+      "locator": "Vernacular names for taxon key 2479582",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Brotogeris versicolurus",
+        "locator": "GBIF 2479582 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1273110 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1273110 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1273110 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

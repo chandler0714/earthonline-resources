@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "id": "raw_water",
   "name": {
-    "zh": "天然水样",
-    "en": "Natural water sample",
-    "fr": "Échantillon d'eau naturelle",
-    "es": "Muestra de agua natural",
-    "ja": "天然水試料",
+    "zh": "未处理水",
+    "en": "raw water",
+    "fr": "eau brute",
+    "es": "agua sucia",
+    "ja": "生水",
     "ko": "자연수 시료"
   },
   "category": "mixture",
@@ -67,10 +67,71 @@
       "title": "USGS National Field Manual, Collection of Water Samples",
       "locator": "Chapter A4, sections 4.1 and 4.2",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q832131",
+      "title": "Wikidata entity Q832131",
+      "locator": "Entity Q832131 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q832131"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q832131 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q832131 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q832131 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q832131 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q832131 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q832131: retained existing ko display for catalog check"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

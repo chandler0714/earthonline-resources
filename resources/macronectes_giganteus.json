@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "macronectes_giganteus",
   "name": {
-    "zh": "南方巨鸌（Macronectes giganteus）",
+    "zh": "南方巨鹱（Macronectes giganteus）",
     "en": "Southern Giant Petrel (Macronectes giganteus)",
     "fr": "Pétrel géant (Macronectes giganteus)",
     "es": "Abanto marino antártico (Macronectes giganteus)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Macronectes giganteus (Q276185)",
       "locator": "Entity Q276185 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481515/vernacularNames",
+      "title": "GBIF vernacular names: Macronectes giganteus",
+      "locator": "Vernacular names for taxon key 2481515",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Macronectes giganteus",
+        "locator": "GBIF 2481515 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q276185 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q276185 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q276185 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q276185 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

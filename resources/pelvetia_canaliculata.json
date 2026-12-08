@@ -4,10 +4,10 @@
   "name": {
     "zh": "Pelvetia canaliculata",
     "en": "Channelled Wrack (Pelvetia canaliculata)",
-    "fr": "Pelvetia canaliculata",
+    "fr": "Pelvétie (Pelvetia canaliculata)",
     "es": "Pelvetia canaliculata",
     "ja": "Pelvetia canaliculata",
-    "ko": "뜸부기속 (Pelvetia canaliculata)"
+    "ko": "Pelvetia canaliculata"
   },
   "category": "biological",
   "description": "Pelvetia canaliculata属于 Fucaceae，为海洋大型褐藻，在生态系统中属于初级生产者。文献记录其可能出现于海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -77,10 +77,64 @@
       "title": "Wikidata: Pelvetia canaliculata (Q16034789)",
       "locator": "Entity Q16034789 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/3196499/vernacularNames",
+      "title": "GBIF vernacular names: Pelvetia canaliculata",
+      "locator": "Vernacular names for taxon key 3196499",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pelvetia canaliculata",
+        "locator": "GBIF 3196499 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1669623 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

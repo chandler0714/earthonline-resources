@@ -5,7 +5,7 @@
     "zh": "黄喉蜂虎（Merops apiaster）",
     "en": "European Bee-eater (Merops apiaster)",
     "fr": "Guêpier d'Europe (Merops apiaster)",
-    "es": "Merops apiaster",
+    "es": "Abejaruco (Merops apiaster)",
     "ja": "ヨーロッパハチクイ（Merops apiaster）",
     "ko": "유럽벌잡이새 (Merops apiaster)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Merops apiaster (Q170718)",
       "locator": "Entity Q170718 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2475443/vernacularNames",
+      "title": "GBIF vernacular names: Merops apiaster",
+      "locator": "Vernacular names for taxon key 2475443",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Merops apiaster",
+        "locator": "GBIF 2475443 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q170718 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q170718 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q170718 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q170718 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q170718 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

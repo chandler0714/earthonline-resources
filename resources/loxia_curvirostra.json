@@ -5,7 +5,7 @@
     "zh": "红交嘴雀（Loxia curvirostra）",
     "en": "Red Crossbill (Loxia curvirostra)",
     "fr": "Bec-croisé des sapins (Loxia curvirostra)",
-    "es": "Loxia curvirostra",
+    "es": "Piquituerto Común (Loxia curvirostra)",
     "ja": "イスカ（Loxia curvirostra）",
     "ko": "솔잣새 (Loxia curvirostra)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Loxia curvirostra (Q26552)",
       "locator": "Entity Q26552 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9629160/vernacularNames",
+      "title": "GBIF vernacular names: Loxia curvirostra",
+      "locator": "Vernacular names for taxon key 9629160",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Loxia curvirostra",
+        "locator": "GBIF 9629160 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26552 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26552 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26552 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26552 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26552 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

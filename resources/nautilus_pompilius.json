@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "id": "nautilus_pompilius",
   "name": {
-    "zh": "鸚鵡螺（Nautilus pompilius）",
+    "zh": "鹦鹉螺（Nautilus pompilius）",
     "en": "Chambered nautilus (Nautilus pompilius)",
-    "fr": "Nautilus pompilius",
-    "es": "Nautilus pompilius",
-    "ja": "Nautilus pompilius",
+    "fr": "Nautile flammé (Nautilus pompilius)",
+    "es": "Nautilo común (Nautilus pompilius)",
+    "ja": "オウムガイ（Nautilus pompilius）",
     "ko": "황제앵무조개 (Nautilus pompilius)"
   },
   "category": "biological",
@@ -77,10 +77,72 @@
       "title": "Wikidata: Nautilus pompilius (Q872853)",
       "locator": "Entity Q872853 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2289202/vernacularNames",
+      "title": "GBIF vernacular names: Nautilus pompilius",
+      "locator": "Vernacular names for taxon key 2289202",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Nautilus pompilius",
+        "locator": "GBIF 2289202 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q872853 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q872853 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

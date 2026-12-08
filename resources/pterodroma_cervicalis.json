@@ -5,7 +5,7 @@
     "zh": "白翎海燕（Pterodroma cervicalis）",
     "en": "White-necked Petrel (Pterodroma cervicalis)",
     "fr": "Pétrel à col blanc (Pterodroma cervicalis)",
-    "es": "Petrel cuello blanco (Pterodroma cervicalis)",
+    "es": "Fardela de cuello blanco (Pterodroma cervicalis)",
     "ja": "クビワオオシロハラミズナギドリ（Pterodroma cervicalis）",
     "ko": "Pterodroma cervicalis"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Pterodroma cervicalis (Q574859)",
       "locator": "Entity Q574859 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481458/vernacularNames",
+      "title": "GBIF vernacular names: Pterodroma cervicalis",
+      "locator": "Vernacular names for taxon key 2481458",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pterodroma cervicalis",
+        "locator": "GBIF 2481458 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q574859 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q574859 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q574859 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q574859 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

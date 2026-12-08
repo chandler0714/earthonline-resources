@@ -3,9 +3,9 @@
   "id": "taxus_baccata",
   "name": {
     "zh": "欧洲红豆杉（Taxus baccata）",
-    "en": "Canada yew (Taxus baccata)",
+    "en": "Common Yew (Taxus baccata)",
     "fr": "If commun (Taxus baccata)",
-    "es": "Taxus baccata",
+    "es": "tejo comun (Taxus baccata)",
     "ja": "ヨーロッパイチイ（Taxus baccata）",
     "ko": "서양주목 (Taxus baccata)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Taxus baccata (Q179729)",
       "locator": "Entity Q179729 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5284517/vernacularNames",
+      "title": "GBIF vernacular names: Taxus baccata",
+      "locator": "Vernacular names for taxon key 5284517",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Taxus baccata",
+        "locator": "GBIF 5284517 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179729 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179729 alias fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179729 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179729 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q179729 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

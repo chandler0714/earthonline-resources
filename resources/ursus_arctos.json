@@ -4,8 +4,8 @@
   "name": {
     "zh": "棕熊（Ursus arctos）",
     "en": "Brown bear (Ursus arctos)",
-    "fr": "Ours brun (Ursus arctos)",
-    "es": "Ursus arctos",
+    "fr": "Ours brun, Ours (Ursus arctos)",
+    "es": "Oso Pardo (Ursus arctos)",
     "ja": "ヒグマ（Ursus arctos）",
     "ko": "불곰 (Ursus arctos)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Ursus arctos (Q36341)",
       "locator": "Entity Q36341 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2433433/vernacularNames",
+      "title": "GBIF vernacular names: Ursus arctos",
+      "locator": "Vernacular names for taxon key 2433433",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ursus arctos",
+        "locator": "GBIF 2433433 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q36341 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q36341 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q36341 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q36341 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

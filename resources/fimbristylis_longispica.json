@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "fimbristylis_longispica",
   "name": {
-    "zh": "Fimbristylis longispica",
+    "zh": "长穗飘拂草（Fimbristylis longispica）",
     "en": "Long-spike fimbristylis (Fimbristylis longispica)",
     "fr": "Fimbristylis longispica",
     "es": "Fimbristylis longispica",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Fimbristylis longispica Steud.",
       "locator": "Taxon key 2708530 (Fimbristylis longispica); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15245074",
+      "title": "Wikidata: Fimbristylis longispica (Q15245074)",
+      "locator": "Entity Q15245074 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2708530/vernacularNames",
+      "title": "GBIF vernacular names: Fimbristylis longispica",
+      "locator": "Vernacular names for taxon key 2708530",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis longispica",
+        "locator": "GBIF 2708530 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15245074 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of Vascular Plants in Korea"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15245074 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

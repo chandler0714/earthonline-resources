@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "laelaps_nuttalli",
   "name": {
-    "zh": "Laelaps nuttalli",
+    "zh": "纳氏厉螨（Laelaps nuttalli）",
     "en": "Mite (Laelaps nuttalli)",
     "fr": "Laelaps nuttalli",
     "es": "Laelaps nuttalli",
     "ja": "Laelaps nuttalli",
-    "ko": "Laelaps nuttalli"
+    "ko": "공주가시진드기 (Laelaps nuttalli)"
   },
   "category": "biological",
   "description": "Laelaps nuttalli属于 Laelapidae，为陆生或淡水无脊椎动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Laelaps nuttalli Hirst, 1916",
       "locator": "Taxon key 5800877 (Laelaps nuttalli); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Mesostigmata > Laelapidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q49511354",
+      "title": "Wikidata: Laelaps nuttalli (Q49511354)",
+      "locator": "Entity Q49511354 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5800877/vernacularNames",
+      "title": "GBIF vernacular names: Laelaps nuttalli",
+      "locator": "Vernacular names for taxon key 5800877",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Laelaps nuttalli",
+        "locator": "GBIF 5800877 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q49511354 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q49511354 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -3,7 +3,7 @@
   "id": "cupressus_macrocarpa",
   "name": {
     "zh": "大果柏（Cupressus macrocarpa）",
-    "en": "Hesperocyparis macrocarpa (Cupressus macrocarpa)",
+    "en": "Monterey Cypress (Cupressus macrocarpa)",
     "fr": "Cyprès de Lambert (Cupressus macrocarpa)",
     "es": "Ciprés de California (Cupressus macrocarpa)",
     "ja": "モントレーサイプレス（Cupressus macrocarpa）",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Cupressus macrocarpa (Q1137183)",
       "locator": "Entity Q1137183 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2684070/vernacularNames",
+      "title": "GBIF vernacular names: Cupressus macrocarpa",
+      "locator": "Vernacular names for taxon key 2684070",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cupressus macrocarpa",
+        "locator": "GBIF 2684070 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1137183 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1137183 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1137183 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1137183 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

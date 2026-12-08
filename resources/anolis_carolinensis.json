@@ -4,8 +4,8 @@
   "name": {
     "zh": "绿安乐蜥（Anolis carolinensis）",
     "en": "Green anole (Anolis carolinensis)",
-    "fr": "Anolis carolinensis",
-    "es": "Anolis carolinensis",
+    "fr": "Anole américain (Anolis carolinensis)",
+    "es": "Abaniquillo verde del noreste (Anolis carolinensis)",
     "ja": "グリーンアノール（Anolis carolinensis）",
     "ko": "녹색아놀도마뱀 (Anolis carolinensis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Anolis carolinensis (Q930252)",
       "locator": "Entity Q930252 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2466939/vernacularNames",
+      "title": "GBIF vernacular names: Anolis carolinensis",
+      "locator": "Vernacular names for taxon key 2466939",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Anolis carolinensis",
+        "locator": "GBIF 2466939 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q930252 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q930252 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q930252 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

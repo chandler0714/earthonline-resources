@@ -4,8 +4,8 @@
   "name": {
     "zh": "大西洋海神海蛞蝓（Glaucus atlanticus）",
     "en": "Blue Glaucus (Glaucus atlanticus)",
-    "fr": "Glaucus atlanticus",
-    "es": "Glaucus atlanticus",
+    "fr": "Dragon bleu pélagique (Glaucus atlanticus)",
+    "es": "Dragón marino azul (Glaucus atlanticus)",
     "ja": "アオミノウミウシ（Glaucus atlanticus）",
     "ko": "파란갯민숭달팽이 (Glaucus atlanticus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Glaucus atlanticus (Q131757)",
       "locator": "Entity Q131757 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5190072/vernacularNames",
+      "title": "GBIF vernacular names: Glaucus atlanticus",
+      "locator": "Vernacular names for taxon key 5190072",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Glaucus atlanticus",
+        "locator": "GBIF 5190072 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q131757 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q131757 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q131757 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

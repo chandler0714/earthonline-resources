@@ -3,9 +3,9 @@
   "id": "loxosceles_rufescens",
   "name": {
     "zh": "红头平甲蛛（Loxosceles rufescens）",
-    "en": "Mediterranean recluse spider (Loxosceles rufescens)",
+    "en": "Mediterranean Recluse (Loxosceles rufescens)",
     "fr": "Araignée violon brune (Loxosceles rufescens)",
-    "es": "Loxosceles rufescens",
+    "es": "Araña reclusa parda mediterránea (Loxosceles rufescens)",
     "ja": "イトグモ（Loxosceles rufescens）",
     "ko": "실거미 (Loxosceles rufescens)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Loxosceles rufescens (Q2301444)",
       "locator": "Entity Q2301444 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5170652/vernacularNames",
+      "title": "GBIF vernacular names: Loxosceles rufescens",
+      "locator": "Vernacular names for taxon key 5170652",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Loxosceles rufescens",
+        "locator": "GBIF 5170652 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2301444 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2301444 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2301444 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

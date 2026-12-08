@@ -4,8 +4,8 @@
   "name": {
     "zh": "毛竹（Phyllostachys edulis）",
     "en": "Tortoise Shell Bamboo (Phyllostachys edulis)",
-    "fr": "Phyllostachys edulis",
-    "es": "Phyllostachys edulis",
+    "fr": "Bambou Moso (Phyllostachys edulis)",
+    "es": "Phyllosthachys heterocycla var. pubescens (Phyllostachys edulis)",
     "ja": "モウソウチク（Phyllostachys edulis）",
     "ko": "죽순대 (Phyllostachys edulis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Phyllostachys edulis (Q1330347)",
       "locator": "Entity Q1330347 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5290168/vernacularNames",
+      "title": "GBIF vernacular names: Phyllostachys edulis",
+      "locator": "Vernacular names for taxon key 5290168",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phyllostachys edulis",
+        "locator": "GBIF 5290168 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1330347 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1330347 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1330347 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1330347 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

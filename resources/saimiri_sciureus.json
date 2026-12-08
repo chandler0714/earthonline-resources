@@ -5,7 +5,7 @@
     "zh": "松鼠猴（Saimiri sciureus）",
     "en": "Guianan squirrel monkey (Saimiri sciureus)",
     "fr": "Saïmiri commun (Saimiri sciureus)",
-    "es": "Mono ardilla (Saimiri sciureus)",
+    "es": "Barizo (Saimiri sciureus)",
     "ja": "コモンリスザル（Saimiri sciureus）",
     "ko": "기아나다람쥐원숭이 (Saimiri sciureus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Saimiri sciureus (Q476930)",
       "locator": "Entity Q476930 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2436661/vernacularNames",
+      "title": "GBIF vernacular names: Saimiri sciureus",
+      "locator": "Vernacular names for taxon key 2436661",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Saimiri sciureus",
+        "locator": "GBIF 2436661 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q476930 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q476930 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q476930 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q476930 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

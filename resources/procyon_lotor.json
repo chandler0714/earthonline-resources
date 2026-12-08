@@ -5,7 +5,7 @@
     "zh": "浣熊（Procyon lotor）",
     "en": "Raccoon (Procyon lotor)",
     "fr": "Raton laveur (Procyon lotor)",
-    "es": "Procyon lotor",
+    "es": "Mapache (Procyon lotor)",
     "ja": "アライグマ（Procyon lotor）",
     "ko": "아메리카너구리 (Procyon lotor)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Procyon lotor (Q121439)",
       "locator": "Entity Q121439 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5218786/vernacularNames",
+      "title": "GBIF vernacular names: Procyon lotor",
+      "locator": "Vernacular names for taxon key 5218786",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Procyon lotor",
+        "locator": "GBIF 5218786 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q121439 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q121439 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q121439 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q121439 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q121439 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

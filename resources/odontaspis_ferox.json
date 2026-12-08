@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "odontaspis_ferox",
   "name": {
-    "zh": "兇猛砂錐齒鯊（Odontaspis ferox）",
+    "zh": "凶猛砂锥齿鲨（Odontaspis ferox）",
     "en": "Smalltooth sand tiger (Odontaspis ferox)",
     "fr": "Squale féroce (Odontaspis ferox)",
     "es": "Surraig (Odontaspis ferox)",
@@ -77,10 +77,72 @@
       "title": "Wikidata: Odontaspis ferox (Q1110782)",
       "locator": "Entity Q1110782 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2420764/vernacularNames",
+      "title": "GBIF vernacular names: Odontaspis ferox",
+      "locator": "Vernacular names for taxon key 2420764",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Odontaspis ferox",
+        "locator": "GBIF 2420764 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1110782 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1110782 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: EUNIS Biodiversity Database"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1110782 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1110782 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

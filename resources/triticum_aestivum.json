@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "triticum_aestivum",
   "name": {
-    "zh": "普通小麦（Triticum aestivum）",
+    "zh": "小麦（Triticum aestivum）",
     "en": "Common wheat (Triticum aestivum)",
-    "fr": "Triticum aestivum",
-    "es": "Triticum aestivum",
-    "ja": "パンコムギ（Triticum aestivum）",
-    "ko": "보통밀 (Triticum aestivum)"
+    "fr": "blé commun (Triticum aestivum)",
+    "es": "Tritiko (Triticum aestivum)",
+    "ja": "コムギ（Triticum aestivum）",
+    "ko": "밀 (Triticum aestivum)"
   },
   "category": "biological",
   "description": "普通小麦（Triticum aestivum）属于 Poaceae，为禾本科草本植物，在生态系统中属于初级生产者。文献记录其可能出现于草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Triticum aestivum (Q161098)",
       "locator": "Entity Q161098 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/7795888/vernacularNames",
+      "title": "GBIF vernacular names: Triticum aestivum",
+      "locator": "Vernacular names for taxon key 7795888",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Triticum aestivum",
+        "locator": "GBIF 7795888 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",
