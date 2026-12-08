@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "macropus_eugenii",
   "name": {
-    "zh": "Macropus eugenii",
+    "zh": "尤金袋鼠（Macropus eugenii）",
     "en": "Tammar wallaby (Macropus eugenii)",
-    "fr": "Notamacropus eugenii",
-    "es": "Notamacropus eugenii",
-    "ja": "Macropus eugenii",
-    "ko": "Macropus eugenii"
+    "fr": "Wallaby de l'ile Eugène (Macropus eugenii)",
+    "es": "Macropus eugenii",
+    "ja": "ダマヤブワラビー（Macropus eugenii）",
+    "ko": "타마왈라비 (Macropus eugenii)"
   },
   "category": "biological",
   "description": "Macropus eugenii属于 Macropodidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Macropus eugenii (Q109262318)",
       "locator": "Entity Q109262318 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219989/vernacularNames",
+      "title": "GBIF vernacular names: Macropus eugenii",
+      "locator": "Vernacular names for taxon key 5219989",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Macropus eugenii",
+        "locator": "GBIF 5219989 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209645 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Mammal Species of the World"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209645 alias fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209645 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209645 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "odocoileus_virginianus",
   "name": {
-    "zh": "白尾鹿",
-    "en": "White-tailed deer",
-    "fr": "Cerf de Virginie",
-    "es": "Venado cola blanca",
-    "ja": "オジロジカ",
-    "ko": "흰꼬리사슴"
+    "zh": "白尾鹿（Odocoileus virginianus）",
+    "en": "White-tailed deer (Odocoileus virginianus)",
+    "fr": "Cerf de Virginie (Odocoileus virginianus)",
+    "es": "Venado cola blanca (Odocoileus virginianus)",
+    "ja": "オジロジカ（Odocoileus virginianus）",
+    "ko": "흰꼬리사슴 (Odocoileus virginianus)"
   },
   "category": "biological",
   "description": "Odocoileus virginianus 是鹿科的植食性哺乳动物。北美东部的种群常见于混交林及林缘，食物可包括北美白栎的橡子。北卡罗来纳州 Hollow Rock Nature Park 的调查记录了白尾鹿、北美白栎和云芝栓孔菌在同一地点出现。",
@@ -83,10 +83,86 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Respect Wildlife, including observing from a distance and leaving wildlife unfed.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q215887",
+      "title": "Wikidata: Odocoileus virginianus (Q215887)",
+      "locator": "Entity Q215887 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440965/vernacularNames",
+      "title": "GBIF vernacular names: Odocoileus virginianus",
+      "locator": "Vernacular names for taxon key 2440965",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2440965",
+      "title": "GBIF Backbone Taxonomy: Odocoileus virginianus",
+      "locator": "GBIF 2440965 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Odocoileus virginianus",
+        "locator": "GBIF 2440965 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q215887 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q215887 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q215887 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q215887 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "Eumandya parva",
     "en": "Spotty bobtail squid (Eumandya parva)",
     "fr": "Sépiole mouchetée (Eumandya parva)",
-    "es": "Sepiola manchada (Eumandya parva)",
+    "es": "Eumandya parva",
     "ja": "ヒメダンゴイカ（Eumandya parva）",
     "ko": "Eumandya parva"
   },
@@ -62,10 +62,66 @@
       "title": "World Register of Marine Species (WoRMS): Eumandya parva",
       "locator": "AphiaID 1437794; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10777796/vernacularNames",
+      "title": "GBIF vernacular names: Eumandya parva",
+      "locator": "Vernacular names for taxon key 10777796",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eumandya parva",
+        "locator": "GBIF 10777796 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

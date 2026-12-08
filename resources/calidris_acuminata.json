@@ -69,10 +69,72 @@
       "title": "Wikidata: Calidris acuminata (Q753760)",
       "locator": "Entity Q753760 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481769/vernacularNames",
+      "title": "GBIF vernacular names: Calidris acuminata",
+      "locator": "Vernacular names for taxon key 2481769",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Calidris acuminata",
+        "locator": "GBIF 2481769 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q753760 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q753760 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q753760 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q753760 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q753760 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

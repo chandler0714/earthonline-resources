@@ -5,7 +5,7 @@
     "zh": "红圆尾鹱（Pterodroma magentae）",
     "en": "Magenta Petrel (Pterodroma magentae)",
     "fr": "Pétrel de Magenta (Pterodroma magentae)",
-    "es": "Petrel taiko (Pterodroma magentae)",
+    "es": "Pterodroma magentae",
     "ja": "マジェンタミズナギドリ（Pterodroma magentae）",
     "ko": "Pterodroma magentae"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Pterodroma magentae (Q1266122)",
       "locator": "Entity Q1266122 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481476/vernacularNames",
+      "title": "GBIF vernacular names: Pterodroma magentae",
+      "locator": "Vernacular names for taxon key 2481476",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pterodroma magentae",
+        "locator": "GBIF 2481476 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1266122 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1266122 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1266122 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

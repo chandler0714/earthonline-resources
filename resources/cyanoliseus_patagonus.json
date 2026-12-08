@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "cyanoliseus_patagonus",
   "name": {
-    "zh": "掘穴鸚鵡（Cyanoliseus patagonus）",
+    "zh": "掘穴鹦鹉（Cyanoliseus patagonus）",
     "en": "Burrowing Parrot (Cyanoliseus patagonus)",
     "fr": "Conure de Patagonie (Cyanoliseus patagonus)",
-    "es": "Loro barranquero (Cyanoliseus patagonus)",
+    "es": "Tricahue (Cyanoliseus patagonus)",
     "ja": "イワインコ（Cyanoliseus patagonus）",
     "ko": "Cyanoliseus patagonus"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Cyanoliseus patagonus (Q211253)",
       "locator": "Entity Q211253 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2479529/vernacularNames",
+      "title": "GBIF vernacular names: Cyanoliseus patagonus",
+      "locator": "Vernacular names for taxon key 2479529",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cyanoliseus patagonus",
+        "locator": "GBIF 2479529 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q211253 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q211253 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q211253 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q211253 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

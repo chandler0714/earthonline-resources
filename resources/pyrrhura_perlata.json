@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "pyrrhura_perlata",
   "name": {
-    "zh": "赤紅腹鸚哥（Pyrrhura perlata）",
+    "zh": "赤红腹鹦哥（Pyrrhura perlata）",
     "en": "Crimson-bellied Parakeet (Pyrrhura perlata)",
     "fr": "Conure à ventre rouge (Pyrrhura perlata)",
-    "es": "Cotorra ventrirroja (Pyrrhura perlata)",
+    "es": "Pyrrhura perlata",
     "ja": "アカハラウロコインコ（Pyrrhura perlata）",
     "ko": "Pyrrhura perlata"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Pyrrhura perlata (Q1030321)",
       "locator": "Entity Q1030321 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2479851/vernacularNames",
+      "title": "GBIF vernacular names: Pyrrhura perlata",
+      "locator": "Vernacular names for taxon key 2479851",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pyrrhura perlata",
+        "locator": "GBIF 2479851 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1030321 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1030321 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1030321 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

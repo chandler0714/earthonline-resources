@@ -5,7 +5,7 @@
     "zh": "牛（Bos taurus）",
     "en": "Cattle (Bos taurus)",
     "fr": "Boeuf domestique, Vache domestique (Bos taurus)",
-    "es": "Bos primigenius taurus (Bos taurus)",
+    "es": "Toro, vaca (Bos taurus)",
     "ja": "ウシ（Bos taurus）",
     "ko": "소 (Bos taurus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Bos taurus (Q830)",
       "locator": "Entity Q830 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441022/vernacularNames",
+      "title": "GBIF vernacular names: Bos taurus",
+      "locator": "Vernacular names for taxon key 2441022",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bos taurus",
+        "locator": "GBIF 2441022 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q19610691 alias zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Mamíferos de Ecuador/ Mammals of Ecuador"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

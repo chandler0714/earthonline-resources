@@ -3,10 +3,10 @@
   "id": "cyrtomium_falcatum",
   "name": {
     "zh": "全缘贯众（Cyrtomium falcatum）",
-    "en": "Japanese Netvein Hollyfern (Cyrtomium falcatum)",
+    "en": "House Holly-fern (Cyrtomium falcatum)",
     "fr": "Cyrtomium en faux, Fougère-houx (Cyrtomium falcatum)",
     "es": "Cyrtomium falcatum",
-    "ja": "oni-yabusotetsu（Cyrtomium falcatum）",
+    "ja": "Cyrtomium falcatum",
     "ko": "Cyrtomium falcatum"
   },
   "category": "biological",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Cyrtomium falcatum (Q2415732)",
       "locator": "Entity Q2415732 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2650829/vernacularNames",
+      "title": "GBIF vernacular names: Cyrtomium falcatum",
+      "locator": "Vernacular names for taxon key 2650829",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cyrtomium falcatum",
+        "locator": "GBIF 2650829 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2415732 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

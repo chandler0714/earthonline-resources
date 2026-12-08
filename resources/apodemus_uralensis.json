@@ -5,7 +5,7 @@
     "zh": "乌拉尔姬鼠（Apodemus uralensis）",
     "en": "Ural Field Mouse (Apodemus uralensis)",
     "fr": "Mulot pygmée (Apodemus uralensis)",
-    "es": "Apodemus microps (Apodemus uralensis)",
+    "es": "Ratón De Campo Enano (Apodemus uralensis)",
     "ja": "ウラルアカネズミ（Apodemus uralensis）",
     "ko": "우랄들쥐 (Apodemus uralensis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Apodemus uralensis (Q3325387)",
       "locator": "Entity Q3325387 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2437775/vernacularNames",
+      "title": "GBIF vernacular names: Apodemus uralensis",
+      "locator": "Vernacular names for taxon key 2437775",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Apodemus uralensis",
+        "locator": "GBIF 2437775 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3325387 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3325387 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3325387 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3325387 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3325387 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

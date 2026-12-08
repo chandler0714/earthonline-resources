@@ -4,7 +4,7 @@
   "name": {
     "zh": "黑食籽雀（Sporophila corvina）",
     "en": "Variable Seedeater (Sporophila corvina)",
-    "fr": "Sporophile variable (Sporophila corvina)",
+    "fr": "Sporophila corvina",
     "es": "Espiguero Variable (Sporophila corvina)",
     "ja": "カワリヒメウソ（Sporophila corvina）",
     "ko": "Sporophila corvina"
@@ -69,10 +69,68 @@
       "title": "Wikidata: Sporophila corvina (Q3121257)",
       "locator": "Entity Q3121257 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2491356/vernacularNames",
+      "title": "GBIF vernacular names: Sporophila corvina",
+      "locator": "Vernacular names for taxon key 2491356",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sporophila corvina",
+        "locator": "GBIF 2491356 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3121257 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3121257 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

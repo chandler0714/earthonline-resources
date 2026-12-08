@@ -5,7 +5,7 @@
     "zh": "棕雨燕（Cypsiurus parvus）",
     "en": "African Palm Swift (Cypsiurus parvus)",
     "fr": "Martinet des palmes (Cypsiurus parvus)",
-    "es": "Vencejo palmero africano (Cypsiurus parvus)",
+    "es": "Cypsiurus parvus",
     "ja": "ヤシアマツバメ（Cypsiurus parvus）",
     "ko": "Cypsiurus parvus"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Cypsiurus parvus (Q772286)",
       "locator": "Entity Q772286 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2477093/vernacularNames",
+      "title": "GBIF vernacular names: Cypsiurus parvus",
+      "locator": "Vernacular names for taxon key 2477093",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cypsiurus parvus",
+        "locator": "GBIF 2477093 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q772286 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q772286 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q772286 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

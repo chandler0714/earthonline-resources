@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "fimbristylis_pauciflora",
   "name": {
-    "zh": "Fimbristylis pauciflora",
+    "zh": "海南飘拂草（Fimbristylis pauciflora）",
     "en": "Fimbry (Fimbristylis pauciflora)",
     "fr": "Fimbristylis pauciflora",
     "es": "Fimbristylis pauciflora",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Fimbristylis pauciflora R.Br.",
       "locator": "Taxon key 2708493 (Fimbristylis pauciflora); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15587280",
+      "title": "Wikidata: Fimbristylis pauciflora (Q15587280)",
+      "locator": "Entity Q15587280 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2708493/vernacularNames",
+      "title": "GBIF vernacular names: Fimbristylis pauciflora",
+      "locator": "Vernacular names for taxon key 2708493",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis pauciflora",
+        "locator": "GBIF 2708493 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15587280 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: GreenList ver. 2.02rc"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

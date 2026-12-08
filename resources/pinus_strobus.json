@@ -4,8 +4,8 @@
   "name": {
     "zh": "北美乔松（Pinus strobus）",
     "en": "Weymouth Pine (Pinus strobus)",
-    "fr": "Pinus strobus",
-    "es": "Pinus strobus",
+    "fr": "pin blanc (Pinus strobus)",
+    "es": "Pino de Weymouth (Pinus strobus)",
     "ja": "ストローブマツ（Pinus strobus）",
     "ko": "스트로브잣나무 (Pinus strobus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Pinus strobus (Q157230)",
       "locator": "Entity Q157230 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5284982/vernacularNames",
+      "title": "GBIF vernacular names: Pinus strobus",
+      "locator": "Vernacular names for taxon key 5284982",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pinus strobus",
+        "locator": "GBIF 5284982 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157230 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157230 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157230 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q157230 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

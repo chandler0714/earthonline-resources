@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "macrocystis_pyrifera",
   "name": {
-    "zh": "巨藻",
-    "en": "Giant kelp",
-    "fr": "Varech géant (Macrocystis pyrifera)",
-    "es": "Sargazo gigante (Macrocystis pyrifera)",
+    "zh": "巨藻（Macrocystis pyrifera）",
+    "en": "Giant kelp (Macrocystis pyrifera)",
+    "fr": "Kelp géant (Macrocystis pyrifera)",
+    "es": "Cachiyuyo (Macrocystis pyrifera)",
     "ja": "ジャイアントケルプ（Macrocystis pyrifera）",
-    "ko": "자이언트켈프 (Macrocystis pyrifera)"
+    "ko": "거대다시마 (Macrocystis pyrifera)"
   },
   "category": "biological",
   "description": "Macrocystis pyrifera 是形成海带林的大型褐藻。它在近岸水下岩礁上固着，是依赖光合作用的生产者，也为鱼类与无脊椎动物提供庇护。紫海胆（Strongylocentrotus purpuratus）可取食巨藻。",
@@ -91,10 +91,86 @@
       "title": "Angwin, R. E., Hentschel, B. T., and Anderson, T. W. (2022). Purple sea urchins fed prepared diets and kelp. Aquaculture International 30, 1353–1367. DOI: 10.1007/s10499-022-00863-1.",
       "locator": "Abstract, kelp diet arm. Individually identifies Strongylocentrotus purpuratus and Macrocystis pyrifera in a controlled feeding trial.",
       "accessed": "2026-11-26"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5422328/vernacularNames",
+      "title": "GBIF vernacular names: Macrocystis pyrifera",
+      "locator": "Vernacular names for taxon key 5422328",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q278392",
+      "title": "Wikidata: Macrocystis pyrifera (Q278392)",
+      "locator": "Entity Q278392 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5422328",
+      "title": "GBIF Backbone Taxonomy: Macrocystis pyrifera",
+      "locator": "GBIF 5422328 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Macrocystis pyrifera",
+        "locator": "GBIF 5422328 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q278392 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

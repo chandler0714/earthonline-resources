@@ -5,7 +5,7 @@
     "zh": "美东金花鼠（Tamias striatus）",
     "en": "Eastern chipmunk (Tamias striatus)",
     "fr": "Tamia rayé (Tamias striatus)",
-    "es": "La ardilla listada (Tamias striatus)",
+    "es": "Ardilla Listada del Este Americano (Tamias striatus)",
     "ja": "トウブシマリス（Tamias striatus）",
     "ko": "동부다람쥐 (Tamias striatus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Tamias striatus (Q692664)",
       "locator": "Entity Q692664 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2437438/vernacularNames",
+      "title": "GBIF vernacular names: Tamias striatus",
+      "locator": "Vernacular names for taxon key 2437438",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tamias striatus",
+        "locator": "GBIF 2437438 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q692664 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of the Mammals of Vermont, USA"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q692664 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q692664 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

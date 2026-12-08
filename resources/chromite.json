@@ -4,7 +4,7 @@
   "name": {
     "zh": "铬铁矿",
     "en": "Chromite",
-    "fr": "Chromite",
+    "fr": "FeCr2O4",
     "es": "Cromita",
     "ja": "クロム鉄鉱",
     "ko": "크로마이트"
@@ -97,7 +97,61 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q107172"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q107172 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q107172: retained existing en display for catalog check"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q107172 alias fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q107172 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q107172 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q107172 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

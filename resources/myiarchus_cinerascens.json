@@ -5,7 +5,7 @@
     "zh": "灰喉蠅霸鶲（Myiarchus cinerascens）",
     "en": "Ash-throated Flycatcher (Myiarchus cinerascens)",
     "fr": "Tyran à gorge cendrée (Myiarchus cinerascens)",
-    "es": "Papamoscas cenizo (Myiarchus cinerascens)",
+    "es": "Copetón Garganticeniza (Myiarchus cinerascens)",
     "ja": "ハイノドヒタキモドキ（Myiarchus cinerascens）",
     "ko": "Myiarchus cinerascens"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Myiarchus cinerascens (Q650369)",
       "locator": "Entity Q650369 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2483600/vernacularNames",
+      "title": "GBIF vernacular names: Myiarchus cinerascens",
+      "locator": "Vernacular names for taxon key 2483600",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Myiarchus cinerascens",
+        "locator": "GBIF 2483600 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q650369 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q650369 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q650369 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

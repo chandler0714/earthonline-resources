@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "buteo_lagopus",
   "name": {
-    "zh": "毛脚鵟（Buteo lagopus）",
+    "zh": "毛脚𫛭（Buteo lagopus）",
     "en": "Rough-legged Buzzard (Buteo lagopus)",
     "fr": "Buse pattue (Buteo lagopus)",
     "es": "Busardo calzado (Buteo lagopus)",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Buteo lagopus (Q26407)",
       "locator": "Entity Q26407 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480524/vernacularNames",
+      "title": "GBIF vernacular names: Buteo lagopus",
+      "locator": "Vernacular names for taxon key 2480524",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Buteo lagopus",
+        "locator": "GBIF 2480524 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26407 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26407 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26407 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26407 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26407 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

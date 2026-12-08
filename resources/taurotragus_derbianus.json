@@ -5,7 +5,7 @@
     "zh": "德氏大羚羊（Taurotragus derbianus）",
     "en": "Giant eland (Taurotragus derbianus)",
     "fr": "Eland de Derby (Taurotragus derbianus)",
-    "es": "Taurotragus derbianus",
+    "es": "Eland de Derby (Taurotragus derbianus)",
     "ja": "ジャイアントイランド（Taurotragus derbianus）",
     "ko": "자이언트일런드 (Taurotragus derbianus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Taurotragus derbianus (Q695736)",
       "locator": "Entity Q695736 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5220168/vernacularNames",
+      "title": "GBIF vernacular names: Taurotragus derbianus",
+      "locator": "Vernacular names for taxon key 5220168",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Taurotragus derbianus",
+        "locator": "GBIF 5220168 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695736 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695736 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695736 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695736 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

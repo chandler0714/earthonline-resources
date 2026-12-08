@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "picea_glauca",
   "name": {
-    "zh": "白云杉",
-    "en": "White spruce",
-    "fr": "Épinette blanche",
-    "es": "Pícea blanca",
-    "ja": "カナダトウヒ",
-    "ko": "글라우카가문비나무"
+    "zh": "白云杉（Picea glauca）",
+    "en": "White spruce (Picea glauca)",
+    "fr": "Épinette blanche (Picea glauca)",
+    "es": "Pícea blanca (Picea glauca)",
+    "ja": "カナダトウヒ（Picea glauca）",
+    "ko": "Picea glauca"
   },
   "category": "biological",
   "description": "Picea glauca 是北美北部原生的松科常绿乔木，是北方针叶林的生产者，在阿拉斯加和加拿大部分林地可形成优势树冠。有记录显示，雪鞋兔会取食白云杉幼苗和幼树的芽及新梢。",
@@ -76,10 +76,84 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Travel and Camp on Durable Surfaces; Leave What You Find.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q128116",
+      "title": "Wikidata: Picea glauca (Q128116)",
+      "locator": "Entity Q128116 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5284745/vernacularNames",
+      "title": "GBIF vernacular names: Picea glauca",
+      "locator": "Vernacular names for taxon key 5284745",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5284745",
+      "title": "GBIF Backbone Taxonomy: Picea glauca",
+      "locator": "GBIF 5284745 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Picea glauca",
+        "locator": "GBIF 5284745 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q128116 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q128116 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q128116 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q128116 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

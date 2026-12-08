@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "haliotis_rufescens",
   "name": {
-    "zh": "紅鮑（Haliotis rufescens）",
+    "zh": "红鲍（Haliotis rufescens）",
     "en": "Red abalone (Haliotis rufescens)",
-    "fr": "Haliotis rufescens",
-    "es": "Haliotis rufescens",
+    "fr": "Ormeau du Pacifique (Haliotis rufescens)",
+    "es": "abulón rojo (Haliotis rufescens)",
     "ja": "Haliotis rufescens",
     "ko": "Haliotis rufescens"
   },
@@ -77,10 +77,68 @@
       "title": "Wikidata: Haliotis rufescens (Q123631)",
       "locator": "Entity Q123631 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2293078/vernacularNames",
+      "title": "GBIF vernacular names: Haliotis rufescens",
+      "locator": "Vernacular names for taxon key 2293078",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Haliotis rufescens",
+        "locator": "GBIF 2293078 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q123631 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q123631 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

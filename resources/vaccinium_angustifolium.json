@@ -5,9 +5,9 @@
     "zh": "矮丛蓝莓（Vaccinium angustifolium）",
     "en": "Lowbush blueberry (Vaccinium angustifolium)",
     "fr": "Bleuet à feuilles étroites (Vaccinium angustifolium)",
-    "es": "Arándano bajo (Vaccinium angustifolium)",
-    "ja": "ローブッシュブルーベリー（Vaccinium angustifolium）",
-    "ko": "로우부시 블루베리(Vaccinium angustifolium)"
+    "es": "Vaccinium angustifolium",
+    "ja": "Vaccinium angustifolium",
+    "ko": "Vaccinium angustifolium"
   },
   "category": "biological",
   "description": "矮丛蓝莓（Vaccinium angustifolium）是北美东部原生的低矮灌木，见于部分林地和开阔地。其成熟浆果有鲜食记录。",
@@ -89,10 +89,80 @@
       "title": "Canadian Food Inspection Agency, DGR-19-04",
       "locator": "French common name paired with Vaccinium angustifolium in the list of host plants",
       "accessed": "2026-11-25"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q512441",
+      "title": "Wikidata: Vaccinium angustifolium (Q512441)",
+      "locator": "Entity Q512441 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2882868/vernacularNames",
+      "title": "GBIF vernacular names: Vaccinium angustifolium",
+      "locator": "Vernacular names for taxon key 2882868",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2882868",
+      "title": "GBIF Backbone Taxonomy: Vaccinium angustifolium",
+      "locator": "GBIF 2882868 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Vaccinium angustifolium",
+        "locator": "GBIF 2882868 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q512441 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q512441 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

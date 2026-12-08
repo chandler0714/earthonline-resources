@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "tetranychus_tumidus",
   "name": {
-    "zh": "Tetranychus tumidus",
-    "en": "Tumid spider mite (Tetranychus tumidus)",
+    "zh": "突叶螨（Tetranychus tumidus）",
+    "en": "Tetranychus tumidus",
     "fr": "Tetranychus tumidus",
     "es": "Tetranychus tumidus",
     "ja": "Tetranychus tumidus",
@@ -54,10 +54,62 @@
       "title": "GBIF Backbone Taxonomy: Tetranychus tumidus Banks, 1900",
       "locator": "Taxon key 2130247 (Tetranychus tumidus); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Trombidiformes > Tetranychidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10693994",
+      "title": "Wikidata: Tetranychus tumidus (Q10693994)",
+      "locator": "Entity Q10693994 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tetranychus tumidus",
+        "locator": "GBIF 2130247 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10693994 label zh"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "加拿大香脂冷杉（Abies balsamea）",
     "en": "Balsam Fir (Abies balsamea)",
     "fr": "Sapin baumier (Abies balsamea)",
-    "es": "Abies balsamea",
+    "es": "abeto balsámico (Abies balsamea)",
     "ja": "バルサムモミ（Abies balsamea）",
     "ko": "발삼전나무 (Abies balsamea)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Abies balsamea (Q428023)",
       "locator": "Entity Q428023 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2685383/vernacularNames",
+      "title": "GBIF vernacular names: Abies balsamea",
+      "locator": "Vernacular names for taxon key 2685383",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Abies balsamea",
+        "locator": "GBIF 2685383 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q428023 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q428023 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q428023 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

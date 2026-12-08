@@ -4,7 +4,7 @@
   "name": {
     "zh": "长尾豚鼠（Dinomys branickii）",
     "en": "Pacarana (Dinomys branickii)",
-    "fr": "Dinomys branickii",
+    "fr": "Pacarana (Dinomys branickii)",
     "es": "Tinajo (Dinomys branickii)",
     "ja": "パカラナ（Dinomys branickii）",
     "ko": "파카라나 (Dinomys branickii)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Dinomys branickii (Q284417)",
       "locator": "Entity Q284417 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2437612/vernacularNames",
+      "title": "GBIF vernacular names: Dinomys branickii",
+      "locator": "Vernacular names for taxon key 2437612",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dinomys branickii",
+        "locator": "GBIF 2437612 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q284417 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q284417 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q284417 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q284417 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q284417 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

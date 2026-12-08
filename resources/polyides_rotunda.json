@@ -7,7 +7,7 @@
     "fr": "Polyides rotunda",
     "es": "Polyides rotunda",
     "ja": "Polyides rotunda",
-    "ko": "폴리이데스 로툰다 (Polyides rotunda)"
+    "ko": "Polyides rotunda"
   },
   "category": "biological",
   "description": "Polyides rotunda属于 Polyidaceae，为海洋大型红藻，在生态系统中属于初级生产者。文献与数据库记录其关联海岸潮间带、温带海藻林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -80,7 +80,50 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Polyides rotunda",
+        "locator": "GBIF 8231752 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

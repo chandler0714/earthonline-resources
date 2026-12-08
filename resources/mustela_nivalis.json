@@ -5,7 +5,7 @@
     "zh": "伶鼬（Mustela nivalis）",
     "en": "Least weasel (Mustela nivalis)",
     "fr": "Belette (Mustela nivalis)",
-    "es": "Comadreja egipcia (Mustela nivalis)",
+    "es": "Comadreja (Mustela nivalis)",
     "ja": "イイズナ（Mustela nivalis）",
     "ko": "쇠족제비 (Mustela nivalis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Mustela nivalis (Q25311)",
       "locator": "Entity Q25311 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5218987/vernacularNames",
+      "title": "GBIF vernacular names: Mustela nivalis",
+      "locator": "Vernacular names for taxon key 5218987",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Mustela nivalis",
+        "locator": "GBIF 5218987 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25311 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25311 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25311 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

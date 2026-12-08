@@ -3,11 +3,11 @@
   "id": "hexaprotodon_liberiensis",
   "name": {
     "zh": "倭河马（Hexaprotodon liberiensis）",
-    "en": "Choeropsis liberiensis (Hexaprotodon liberiensis)",
-    "fr": "Hexaprotodon liberiensis",
-    "es": "Choeropsis liberiensis (Hexaprotodon liberiensis)",
+    "en": "Pygmy Hippopotamus (Hexaprotodon liberiensis)",
+    "fr": "Hippopotame pygmée (Hexaprotodon liberiensis)",
+    "es": "Hipopótamo enano (Hexaprotodon liberiensis)",
     "ja": "コビトカバ（Hexaprotodon liberiensis）",
-    "ko": "피그미하마 (Hexaprotodon liberiensis)"
+    "ko": "애기하마 (Hexaprotodon liberiensis)"
   },
   "category": "biological",
   "description": "倭河马（Hexaprotodon liberiensis）属于 Hippopotamidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Hexaprotodon liberiensis (Q22110899)",
       "locator": "Entity Q22110899 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441249/vernacularNames",
+      "title": "GBIF vernacular names: Hexaprotodon liberiensis",
+      "locator": "Vernacular names for taxon key 2441249",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hexaprotodon liberiensis",
+        "locator": "GBIF 2441249 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202241 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Order Artiodactyla"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202241 alias fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202241 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202241 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q202241 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

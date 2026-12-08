@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "hornblende",
   "name": {
-    "zh": "普通角閃石",
-    "en": "Hornblende",
-    "fr": "Hornblende",
+    "zh": "普通角闪石",
+    "en": "hornblende amphibole series",
+    "fr": "Gamsigradite",
     "es": "Hornblenda",
     "ja": "普通角閃石",
     "ko": "hornblende"
@@ -89,7 +89,61 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q1057300"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1057300 label zh"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1057300 alias en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1057300 alias fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1057300 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1057300 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q1057300: retained existing ko display for catalog check"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -3,11 +3,11 @@
   "id": "lasiurus_cinereus",
   "name": {
     "zh": "Aeorestes cinereus",
-    "en": "Lasiurus cinereus (Aeorestes cinereus)",
-    "fr": "Lasiurus cinereus (Aeorestes cinereus)",
-    "es": "Lasiurus cinereus (Aeorestes cinereus)",
+    "en": "Hoary Bat (Aeorestes cinereus)",
+    "fr": "Chauve-souris grisonnante (Aeorestes cinereus)",
+    "es": "Murciélago-cola peluda canoso (Aeorestes cinereus)",
     "ja": "Aeorestes cinereus",
-    "ko": "흰박쥐 (Aeorestes cinereus)"
+    "ko": "Aeorestes cinereus"
   },
   "category": "biological",
   "description": "Aeorestes cinereus属于 Vespertilionidae，为翼手目飞行哺乳动物（蝙蝠），在生态系统中属于消费者。文献记录其可能出现于温带森林、寒带针叶林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Aeorestes cinereus (Q587145)",
       "locator": "Entity Q587145 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/11138256/vernacularNames",
+      "title": "GBIF vernacular names: Aeorestes cinereus",
+      "locator": "Vernacular names for taxon key 11138256",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Aeorestes cinereus",
+        "locator": "GBIF 11138256 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

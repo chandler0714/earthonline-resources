@@ -3,9 +3,9 @@
   "id": "eumandya_phenax",
   "name": {
     "zh": "Eumandya phenax",
-    "en": "Euprymna phenax (Eumandya phenax)",
-    "fr": "Euprymna phenax (Eumandya phenax)",
-    "es": "Euprymna phenax (Eumandya phenax)",
+    "en": "Eumandya phenax",
+    "fr": "Eumandya phenax",
+    "es": "Eumandya phenax",
     "ja": "ダマシミミイカ（Eumandya phenax）",
     "ko": "Eumandya phenax"
   },
@@ -77,10 +77,62 @@
       "title": "Wikidata: Eumandya phenax (Q2253207)",
       "locator": "Entity Q2253207 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10955601/vernacularNames",
+      "title": "GBIF vernacular names: Eumandya phenax",
+      "locator": "Vernacular names for taxon key 10955601",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eumandya phenax",
+        "locator": "GBIF 10955601 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

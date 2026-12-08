@@ -5,7 +5,7 @@
     "zh": "高角羚（Aepyceros melampus）",
     "en": "Impala (Aepyceros melampus)",
     "fr": "Impala (Aepyceros melampus)",
-    "es": "Aepyceros melampus",
+    "es": "Impala (Aepyceros melampus)",
     "ja": "インパラ（Aepyceros melampus）",
     "ko": "임팔라 (Aepyceros melampus)"
   },
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Aepyceros melampus",
+        "locator": "GBIF 2441144 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q132576 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q132576 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q132576 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q132576 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q132576 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q132576 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

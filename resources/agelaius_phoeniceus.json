@@ -5,9 +5,9 @@
     "zh": "红翅黑鹂（Agelaius phoeniceus）",
     "en": "Red-winged Blackbird (Agelaius phoeniceus)",
     "fr": "Carouge à épaulettes (Agelaius phoeniceus)",
-    "es": "Agelaius phoeniceus",
+    "es": "Acolchichi (Agelaius phoeniceus)",
     "ja": "ハゴロモガラス（Agelaius phoeniceus）",
-    "ko": "Agelaius phoeniceus"
+    "ko": "붉은날개검은새 (Agelaius phoeniceus)"
   },
   "category": "biological",
   "description": "红翅黑鹂（Agelaius phoeniceus）属于 Icteridae，为飞行鸟类，在生态系统中属于消费者。文献记录其可能出现于湿地、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Agelaius phoeniceus (Q754043)",
       "locator": "Entity Q754043 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9409198/vernacularNames",
+      "title": "GBIF vernacular names: Agelaius phoeniceus",
+      "locator": "Vernacular names for taxon key 9409198",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Agelaius phoeniceus",
+        "locator": "GBIF 9409198 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Colaboraciones Americanas Sobre Aves"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

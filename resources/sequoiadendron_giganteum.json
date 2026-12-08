@@ -5,7 +5,7 @@
     "zh": "巨杉（Sequoiadendron giganteum）",
     "en": "Giant sequoia (Sequoiadendron giganteum)",
     "fr": "Séquoia géant (Sequoiadendron giganteum)",
-    "es": "Sequoiadendron giganteum",
+    "es": "secuoya gigante (Sequoiadendron giganteum)",
     "ja": "セコイアデンドロン（Sequoiadendron giganteum）",
     "ko": "거삼나무 (Sequoiadendron giganteum)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Sequoiadendron giganteum (Q149851)",
       "locator": "Entity Q149851 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2684120/vernacularNames",
+      "title": "GBIF vernacular names: Sequoiadendron giganteum",
+      "locator": "Vernacular names for taxon key 2684120",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sequoiadendron giganteum",
+        "locator": "GBIF 2684120 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q149851 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q149851 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q149851 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q149851 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

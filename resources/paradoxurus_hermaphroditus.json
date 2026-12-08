@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "paradoxurus_hermaphroditus",
   "name": {
-    "zh": "椰子貓（Paradoxurus hermaphroditus）",
+    "zh": "椰子猫（Paradoxurus hermaphroditus）",
     "en": "Asian palm civet (Paradoxurus hermaphroditus)",
-    "fr": "Civette hermaphrodite (Paradoxurus hermaphroditus)",
+    "fr": "Pougouné (Paradoxurus hermaphroditus)",
     "es": "Civeta de las palmeras (Paradoxurus hermaphroditus)",
     "ja": "パームシベット（Paradoxurus hermaphroditus）",
     "ko": "말레이사향고양이 (Paradoxurus hermaphroditus)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Paradoxurus hermaphroditus (Q18764)",
       "locator": "Entity Q18764 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2434708/vernacularNames",
+      "title": "GBIF vernacular names: Paradoxurus hermaphroditus",
+      "locator": "Vernacular names for taxon key 2434708",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Paradoxurus hermaphroditus",
+        "locator": "GBIF 2434708 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18764 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18764 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18764 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q18764 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

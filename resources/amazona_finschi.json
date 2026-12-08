@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "amazona_finschi",
   "name": {
-    "zh": "紫冠亞馬遜鸚鵡（Amazona finschi）",
+    "zh": "紫冠亚马逊鹦鹉（Amazona finschi）",
     "en": "Lilac-crowned Amazon (Amazona finschi)",
     "fr": "Amazone à couronne lilas (Amazona finschi)",
     "es": "Perico Guayabero (Amazona finschi)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Amazona finschi (Q882929)",
       "locator": "Entity Q882929 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2479669/vernacularNames",
+      "title": "GBIF vernacular names: Amazona finschi",
+      "locator": "Vernacular names for taxon key 2479669",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Amazona finschi",
+        "locator": "GBIF 2479669 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q882929 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q882929 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q882929 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q882929 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

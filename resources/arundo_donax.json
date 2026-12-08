@@ -3,7 +3,7 @@
   "id": "arundo_donax",
   "name": {
     "zh": "芦荻（Arundo donax）",
-    "en": "Arundo grass, Bamboo reed, Cow cane, Donax cane, Giant cane, River cane, Spanish cane/reed, Wild cane, Reedgrass (Arundo donax)",
+    "en": "Giant Reed (Arundo donax)",
     "fr": "Canne de Provence, Grand roseau, Roseau de Provence (Arundo donax)",
     "es": "Morsana común (Arundo donax)",
     "ja": "ダンチク（Arundo donax）",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Arundo donax (Q161114)",
       "locator": "Entity Q161114 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2703041/vernacularNames",
+      "title": "GBIF vernacular names: Arundo donax",
+      "locator": "Vernacular names for taxon key 2703041",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Arundo donax",
+        "locator": "GBIF 2703041 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161114 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: DAISIE - Inventory of alien invasive species in Europe"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161114 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161114 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

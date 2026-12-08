@@ -4,7 +4,7 @@
   "name": {
     "zh": "黑猩猩（Pan troglodytes）",
     "en": "Chimpanzee (Pan troglodytes)",
-    "fr": "Pan troglodytes",
+    "fr": "Chimpanzé (Pan troglodytes)",
     "es": "Chimpancé común (Pan troglodytes)",
     "ja": "チンパンジー（Pan troglodytes）",
     "ko": "침팬지 (Pan troglodytes)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Pan troglodytes (Q4126704)",
       "locator": "Entity Q4126704 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219534/vernacularNames",
+      "title": "GBIF vernacular names: Pan troglodytes",
+      "locator": "Vernacular names for taxon key 5219534",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pan troglodytes",
+        "locator": "GBIF 5219534 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4126704 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4126704 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Hominidae"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4126704 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4126704 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4126704 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

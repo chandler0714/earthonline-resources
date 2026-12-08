@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "acanthophora_muscoides",
   "name": {
-    "zh": "Acanthophora muscoides",
+    "zh": "藓状鱼栖苔（Acanthophora muscoides）",
     "en": "Acanthophora muscoides",
     "fr": "Acanthophora muscoides",
     "es": "Acanthophora muscoides",
@@ -62,10 +62,62 @@
       "title": "World Register of Marine Species (WoRMS): Acanthophora muscoides",
       "locator": "AphiaID 146357; marine flag isMarine=1, isBrackish=None, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q42323778",
+      "title": "Wikidata: Acanthophora muscoides (Q42323778)",
+      "locator": "Entity Q42323778 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Acanthophora muscoides",
+        "locator": "GBIF 5277305 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42323778 label zh-cn"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

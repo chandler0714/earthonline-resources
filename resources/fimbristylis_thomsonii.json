@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "fimbristylis_thomsonii",
   "name": {
-    "zh": "鬼野飄拂草（Fimbristylis thomsonii）",
+    "zh": "鬼野飘拂草（Fimbristylis thomsonii）",
     "en": "Fimbristylis thomsonii",
     "fr": "Fimbristylis thomsonii",
     "es": "Fimbristylis thomsonii",
@@ -54,10 +54,71 @@
       "title": "GBIF Backbone Taxonomy: Fimbristylis thomsonii Boeckeler",
       "locator": "Taxon key 2708224 (Fimbristylis thomsonii); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15248690",
+      "title": "Wikidata: Fimbristylis thomsonii (Q15248690)",
+      "locator": "Entity Q15248690 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2708224/vernacularNames",
+      "title": "GBIF vernacular names: Fimbristylis thomsonii",
+      "locator": "Vernacular names for taxon key 2708224",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis thomsonii",
+        "locator": "GBIF 2708224 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15248690 label zh-tw"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: GreenList ver. 2.02rc"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

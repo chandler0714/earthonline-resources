@@ -5,7 +5,7 @@
     "zh": "Blechnum occidentale",
     "en": "Hammock Fern (Blechnum occidentale)",
     "fr": "Blechnum occidentale",
-    "es": "Helecho pluma rosa (Blechnum occidentale)",
+    "es": "Tsuttavu’vu (Blechnum occidentale)",
     "ja": "アメリカシシガシラ（Blechnum occidentale）",
     "ko": "Blechnum occidentale"
   },
@@ -69,10 +69,66 @@
       "title": "Wikidata: Blechnum occidentale (Q15545699)",
       "locator": "Entity Q15545699 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2651529/vernacularNames",
+      "title": "GBIF vernacular names: Blechnum occidentale",
+      "locator": "Vernacular names for taxon key 2651529",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Blechnum occidentale",
+        "locator": "GBIF 2651529 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist Dutch Caribbean Species Register"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Listado de plantas de uso y aprovechamiento sostenible en Ecuador"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

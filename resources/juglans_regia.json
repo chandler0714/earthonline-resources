@@ -5,7 +5,7 @@
     "zh": "核桃（Juglans regia）",
     "en": "Walnut (Juglans regia)",
     "fr": "Noyer commun (Juglans regia)",
-    "es": "juglans regia",
+    "es": "Nogal (Juglans regia)",
     "ja": "シナノグルミ（Juglans regia）",
     "ko": "호두나무 (Juglans regia)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Juglans regia (Q46871)",
       "locator": "Entity Q46871 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/3054368/vernacularNames",
+      "title": "GBIF vernacular names: Juglans regia",
+      "locator": "Vernacular names for taxon key 3054368",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Juglans regia",
+        "locator": "GBIF 3054368 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q46871 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q46871 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q46871 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q46871 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

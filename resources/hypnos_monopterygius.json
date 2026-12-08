@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "hypnos_monopterygius",
   "name": {
-    "zh": "澳洲睡電鰩（Hypnos monopterygius）",
+    "zh": "澳洲睡电鳐（Hypnos monopterygius）",
     "en": "Coffin ray (Hypnos monopterygius)",
-    "fr": "Hypnos monopterygium (Hypnos monopterygius)",
+    "fr": "Hypnos (genre) (Hypnos monopterygius)",
     "es": "Hypnos monopterygius",
     "ja": "ゴウシュウシビレエイ（Hypnos monopterygius）",
     "ko": "히프노스 모놉테리기우스 (Hypnos monopterygius)"
@@ -80,7 +80,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hypnos monopterygius",
+        "locator": "GBIF 2420564 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q865792 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q865792 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q865792 alias fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q865792 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q865792 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

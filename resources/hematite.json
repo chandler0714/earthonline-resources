@@ -3,7 +3,7 @@
   "id": "hematite",
   "name": {
     "zh": "赤铁矿",
-    "en": "Hematite",
+    "en": "haematite",
     "fr": "Hématite",
     "es": "Hematita",
     "ja": "赤鉄鉱",
@@ -113,10 +113,71 @@
       "title": "Wikipedia: Hematite",
       "locator": "Mineral infobox for Hematite.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q103223",
+      "title": "Wikidata entity Q103223",
+      "locator": "Entity Q103223 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q103223"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q103223 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q103223 label en-gb"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q103223 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q103223 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q103223 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q103223 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

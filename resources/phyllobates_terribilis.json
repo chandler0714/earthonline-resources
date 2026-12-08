@@ -4,8 +4,8 @@
   "name": {
     "zh": "金色箭毒蛙（Phyllobates terribilis）",
     "en": "Golden poison frog (Phyllobates terribilis)",
-    "fr": "Phyllobate terrible (Phyllobates terribilis)",
-    "es": "Rana dorada venenosa (Phyllobates terribilis)",
+    "fr": "Kokoï de Colombie (Phyllobates terribilis)",
+    "es": "el maxo (Phyllobates terribilis)",
     "ja": "モウドクフキヤガエル（Phyllobates terribilis）",
     "ko": "황금독화살개구리 (Phyllobates terribilis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Phyllobates terribilis (Q963997)",
       "locator": "Entity Q963997 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5218020/vernacularNames",
+      "title": "GBIF vernacular names: Phyllobates terribilis",
+      "locator": "Vernacular names for taxon key 5218020",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phyllobates terribilis",
+        "locator": "GBIF 5218020 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q963997 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q963997 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q963997 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q963997 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q963997 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

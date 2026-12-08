@@ -4,8 +4,8 @@
   "name": {
     "zh": "鹊鹩（Grallina cyanoleuca）",
     "en": "Magpie-lark (Grallina cyanoleuca)",
-    "fr": "Gralline pie (Grallina cyanoleuca)",
-    "es": "Grallina australiana (Grallina cyanoleuca)",
+    "fr": "Grallina cyanoleuca",
+    "es": "Grallina cyanoleuca",
     "ja": "ツチスドリ（Grallina cyanoleuca）",
     "ko": "Grallina cyanoleuca"
   },
@@ -72,7 +72,56 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Grallina cyanoleuca",
+        "locator": "GBIF 2486655 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1190650 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1190650 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1190650 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

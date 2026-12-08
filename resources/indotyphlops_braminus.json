@@ -4,7 +4,7 @@
   "name": {
     "zh": "钩盲蛇（Indotyphlops braminus）",
     "en": "Braminy Bling Snake, Flower Pot Snake (Indotyphlops braminus)",
-    "fr": "Typhlops brahme (Le), Serpent des pots de terre, Serpent-aveugle commun, Typhlops commun, Typhlops brame (Indotyphlops braminus)",
+    "fr": "Serpent des pots de terre (Indotyphlops braminus)",
     "es": "Serpiente ciega tropical afroasiática (Indotyphlops braminus)",
     "ja": "ブラーミニメクラヘビ（Indotyphlops braminus）",
     "ko": "브라미니장님뱀 (Indotyphlops braminus)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Indotyphlops braminus (Q22299988)",
       "locator": "Entity Q22299988 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9357542/vernacularNames",
+      "title": "GBIF vernacular names: Indotyphlops braminus",
+      "locator": "Vernacular names for taxon key 9357542",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Indotyphlops braminus",
+        "locator": "GBIF 9357542 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22299988 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22299988 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

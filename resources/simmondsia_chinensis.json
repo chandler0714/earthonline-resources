@@ -5,7 +5,7 @@
     "zh": "西蒙德木（Simmondsia chinensis）",
     "en": "Jojoba (Simmondsia chinensis)",
     "fr": "Jojoba (Simmondsia chinensis)",
-    "es": "Simmondsia chinensis",
+    "es": "jojoba (Simmondsia chinensis)",
     "ja": "ホホバ（Simmondsia chinensis）",
     "ko": "호호바 (Simmondsia chinensis)"
   },
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Simmondsia chinensis",
+        "locator": "GBIF 5361949 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q267749 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q267749 label en-gb"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q267749 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q267749 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q267749 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q267749 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

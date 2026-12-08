@@ -3,8 +3,8 @@
   "id": "colpomenia_sinuosa",
   "name": {
     "zh": "囊藻（Colpomenia sinuosa）",
-    "en": "Oyster thief (Colpomenia sinuosa)",
-    "fr": "Colpomenia sinuosa",
+    "en": "Colpomenia sinuosa",
+    "fr": "Colpoménia sinueux (Colpomenia sinuosa)",
     "es": "Colpomenia sinuosa",
     "ja": "フクロノリ（Colpomenia sinuosa）",
     "ko": "Colpomenia sinuosa"
@@ -77,10 +77,66 @@
       "title": "Wikidata: Colpomenia sinuosa (Q17986598)",
       "locator": "Entity Q17986598 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/3197958/vernacularNames",
+      "title": "GBIF vernacular names: Colpomenia sinuosa",
+      "locator": "Vernacular names for taxon key 3197958",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Colpomenia sinuosa",
+        "locator": "GBIF 3197958 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q17986598 label zh"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q17986598 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

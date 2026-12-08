@@ -4,8 +4,8 @@
   "name": {
     "zh": "海月水母（Aurelia aurita）",
     "en": "Moon Jelly, Common jellyfish (Aurelia aurita)",
-    "fr": "Aurelia aurita",
-    "es": "Aurelia aurita",
+    "fr": "Méduse commune, Aurélie, Méduse lune (Aurelia aurita)",
+    "es": "Medusa boca de bandera (Aurelia aurita)",
     "ja": "ミズクラゲ（Aurelia aurita）",
     "ko": "보름달물해파리 (Aurelia aurita)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Aurelia aurita (Q26864)",
       "locator": "Entity Q26864 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2264442/vernacularNames",
+      "title": "GBIF vernacular names: Aurelia aurita",
+      "locator": "Vernacular names for taxon key 2264442",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Aurelia aurita",
+        "locator": "GBIF 2264442 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26864 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26864 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26864 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

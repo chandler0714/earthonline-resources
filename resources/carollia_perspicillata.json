@@ -4,7 +4,7 @@
   "name": {
     "zh": "昭短尾叶鼻蝠（Carollia perspicillata）",
     "en": "Seba's short-tailed bat (Carollia perspicillata)",
-    "fr": "Carollia commune (Carollia perspicillata)",
+    "fr": "Carollia perspicillata",
     "es": "Murciélago frutero común (Carollia perspicillata)",
     "ja": "セバタンビヘラコウモリ（Carollia perspicillata）",
     "ko": "세바짧은꼬리박쥐 (Carollia perspicillata)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Carollia perspicillata (Q302191)",
       "locator": "Entity Q302191 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2433176/vernacularNames",
+      "title": "GBIF vernacular names: Carollia perspicillata",
+      "locator": "Vernacular names for taxon key 2433176",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Carollia perspicillata",
+        "locator": "GBIF 2433176 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q302191 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q302191 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Mamíferos de Colombia"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q302191 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

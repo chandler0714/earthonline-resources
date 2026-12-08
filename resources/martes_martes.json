@@ -4,7 +4,7 @@
   "name": {
     "zh": "松貂（Martes martes）",
     "en": "European pine marten (Martes martes)",
-    "fr": "Martre des pins (Martes martes)",
+    "fr": "Martre des pins, Martre (Martes martes)",
     "es": "Marta (Martes martes)",
     "ja": "マツテン（Martes martes）",
     "ko": "유럽솔담비 (Martes martes)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Martes martes (Q26046)",
       "locator": "Entity Q26046 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5218878/vernacularNames",
+      "title": "GBIF vernacular names: Martes martes",
+      "locator": "Vernacular names for taxon key 5218878",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Martes martes",
+        "locator": "GBIF 5218878 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26046 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Mammal Species of the World"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26046 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26046 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26046 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

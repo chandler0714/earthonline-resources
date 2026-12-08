@@ -3,7 +3,7 @@
   "id": "chrysotile",
   "name": {
     "zh": "纤蛇纹石",
-    "en": "Chrysotile",
+    "en": "chrysotile asbestos",
     "fr": "Chrysotile",
     "es": "Crisotilo",
     "ja": "クリソタイル",
@@ -80,7 +80,61 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q118781"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q118781 label zh-hans"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q118781 alias en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q118781: retained existing fr display for catalog check"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q118781 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q118781 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q118781: retained existing ko display for catalog check"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

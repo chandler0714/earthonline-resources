@@ -6,7 +6,7 @@
     "en": "Chondrus ocellatus",
     "fr": "Chondrus ocellatus",
     "es": "Chondrus ocellatus",
-    "ja": "Chondrus ocellatus",
+    "ja": "ツノマタ（Chondrus ocellatus）",
     "ko": "진두발 (Chondrus ocellatus)"
   },
   "category": "biological",
@@ -62,10 +62,73 @@
       "title": "World Register of Marine Species (WoRMS): Chondrus ocellatus",
       "locator": "AphiaID 371694; marine flag isMarine=1, isBrackish=None, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q47457255",
+      "title": "Wikidata: Chondrus ocellatus (Q47457255)",
+      "locator": "Entity Q47457255 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5279111/vernacularNames",
+      "title": "GBIF vernacular names: Chondrus ocellatus",
+      "locator": "Vernacular names for taxon key 5279111",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Chondrus ocellatus",
+        "locator": "GBIF 5279111 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q47457255 label zh-hans"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q47457255 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

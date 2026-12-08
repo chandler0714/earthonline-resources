@@ -5,7 +5,7 @@
     "zh": "黄腹鹨（Anthus rubescens）",
     "en": "American Pipit (Anthus rubescens)",
     "fr": "Pipit d'Amérique (Anthus rubescens)",
-    "es": "Bisbita de agua (Anthus rubescens)",
+    "es": "Bisbita Americana (Anthus rubescens)",
     "ja": "アメリカタヒバリ（Anthus rubescens）",
     "ko": "밭종다리 (Anthus rubescens)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Anthus rubescens (Q871527)",
       "locator": "Entity Q871527 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2490263/vernacularNames",
+      "title": "GBIF vernacular names: Anthus rubescens",
+      "locator": "Vernacular names for taxon key 2490263",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Anthus rubescens",
+        "locator": "GBIF 2490263 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q871527 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q871527 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q871527 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q871527 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q871527 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

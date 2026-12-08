@@ -4,7 +4,7 @@
   "name": {
     "zh": "大兜翼蝠（Peropteryx kappleri）",
     "en": "Greater dog-like bat (Peropteryx kappleri)",
-    "fr": "Greater dog-like bat (Peropteryx kappleri)",
+    "fr": "Grand Péroptère (Peropteryx kappleri)",
     "es": "Murciélago perro mayor (Peropteryx kappleri)",
     "ja": "イヌガオサシオコウモリ（Peropteryx kappleri）",
     "ko": "큰개닮은박쥐 (Peropteryx kappleri)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Peropteryx kappleri (Q1833599)",
       "locator": "Entity Q1833599 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2433142/vernacularNames",
+      "title": "GBIF vernacular names: Peropteryx kappleri",
+      "locator": "Vernacular names for taxon key 2433142",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Peropteryx kappleri",
+        "locator": "GBIF 2433142 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1833599 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Emballonuridae"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1833599 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

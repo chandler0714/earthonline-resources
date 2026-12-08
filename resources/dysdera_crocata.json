@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "dysdera_crocata",
   "name": {
-    "zh": "野豬蛛（Dysdera crocata）",
+    "zh": "野猪蛛（Dysdera crocata）",
     "en": "Woodlouse spider (Dysdera crocata)",
-    "fr": "Dysdera crocata",
-    "es": "Dysdera crocata",
+    "fr": "Dysdère armée (Dysdera crocata)",
+    "es": "Araña Cazadora de Bichos Bolita (Dysdera crocata)",
     "ja": "イノシシグモ（Dysdera crocata）",
     "ko": "돼지거미 (Dysdera crocata)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Dysdera crocata (Q1150747)",
       "locator": "Entity Q1150747 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2139331/vernacularNames",
+      "title": "GBIF vernacular names: Dysdera crocata",
+      "locator": "Vernacular names for taxon key 2139331",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dysdera crocata",
+        "locator": "GBIF 2139331 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1150747 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

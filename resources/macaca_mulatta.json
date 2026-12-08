@@ -5,7 +5,7 @@
     "zh": "普通猕猴（Macaca mulatta）",
     "en": "Rhesus macaque (Macaca mulatta)",
     "fr": "Macaque rhésus (Macaca mulatta)",
-    "es": "Macaca mulatta",
+    "es": "Mono Resus (Macaca mulatta)",
     "ja": "アカゲザル（Macaca mulatta）",
     "ko": "히말라야원숭이 (Macaca mulatta)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Macaca mulatta (Q156606)",
       "locator": "Entity Q156606 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2436604/vernacularNames",
+      "title": "GBIF vernacular names: Macaca mulatta",
+      "locator": "Vernacular names for taxon key 2436604",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Macaca mulatta",
+        "locator": "GBIF 2436604 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156606 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156606 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156606 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156606 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156606 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

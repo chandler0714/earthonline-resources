@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "panonychus_citri",
   "name": {
-    "zh": "柑桔葉蟎（Panonychus citri）",
+    "zh": "柑桔叶螨（Panonychus citri）",
     "en": "Citrus red mite (Panonychus citri)",
     "fr": "Panonychus citri",
     "es": "Panonychus citri",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Panonychus citri (McGregor, 1916)",
       "locator": "Taxon key 2129330 (Panonychus citri); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Trombidiformes > Tetranychidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3893379",
+      "title": "Wikidata: Panonychus citri (Q3893379)",
+      "locator": "Entity Q3893379 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2129330/vernacularNames",
+      "title": "GBIF vernacular names: Panonychus citri",
+      "locator": "Vernacular names for taxon key 2129330",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Panonychus citri",
+        "locator": "GBIF 2129330 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3893379 label zh-tw"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3893379 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

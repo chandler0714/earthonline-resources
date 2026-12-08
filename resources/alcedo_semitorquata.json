@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "alcedo_semitorquata",
   "name": {
-    "zh": "半領翠鳥（Alcedo semitorquata）",
+    "zh": "半领翠鸟（Alcedo semitorquata）",
     "en": "Half-collared Kingfisher (Alcedo semitorquata)",
     "fr": "Martin-pêcheur à demi-collier (Alcedo semitorquata)",
     "es": "Martín pescador cobalto (Alcedo semitorquata)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Alcedo semitorquata (Q1058311)",
       "locator": "Entity Q1058311 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2475520/vernacularNames",
+      "title": "GBIF vernacular names: Alcedo semitorquata",
+      "locator": "Vernacular names for taxon key 2475520",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Alcedo semitorquata",
+        "locator": "GBIF 2475520 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1058311 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1058311 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1058311 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1058311 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

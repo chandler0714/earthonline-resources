@@ -4,7 +4,7 @@
   "name": {
     "zh": "红尾霸鹟（Terenotriccus erythrurus）",
     "en": "Ruddy-tailed Flycatcher (Terenotriccus erythrurus)",
-    "fr": "Moucherolle rougequeue (Terenotriccus erythrurus)",
+    "fr": "Terenotriccus erythrurus",
     "es": "Mosquerito Colirrojizo (Terenotriccus erythrurus)",
     "ja": "チビタイランチョウ（Terenotriccus erythrurus）",
     "ko": "Terenotriccus erythrurus"
@@ -69,10 +69,68 @@
       "title": "Wikidata: Terenotriccus erythrurus (Q901888)",
       "locator": "Entity Q901888 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2484022/vernacularNames",
+      "title": "GBIF vernacular names: Terenotriccus erythrurus",
+      "locator": "Vernacular names for taxon key 2484022",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Terenotriccus erythrurus",
+        "locator": "GBIF 2484022 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q901888 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q901888 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q901888 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

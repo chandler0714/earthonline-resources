@@ -4,8 +4,8 @@
   "name": {
     "zh": "海鸬鹚（Phalacrocorax pelagicus）",
     "en": "Pelagic Cormorant (Phalacrocorax pelagicus)",
-    "fr": "Urile pelagicus (Phalacrocorax pelagicus)",
-    "es": "Urile pelagicus (Phalacrocorax pelagicus)",
+    "fr": "Cormoran pélagique (Phalacrocorax pelagicus)",
+    "es": "Cormorán pelágico (Phalacrocorax pelagicus)",
     "ja": "ヒメウ（Phalacrocorax pelagicus）",
     "ko": "쇠가마우지 (Phalacrocorax pelagicus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Phalacrocorax pelagicus (Q83022790)",
       "locator": "Entity Q83022790 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481870/vernacularNames",
+      "title": "GBIF vernacular names: Phalacrocorax pelagicus",
+      "locator": "Vernacular names for taxon key 2481870",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phalacrocorax pelagicus",
+        "locator": "GBIF 2481870 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q541664 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Taxonomy in Flux Checklist"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q541664 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q541664 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q541664 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

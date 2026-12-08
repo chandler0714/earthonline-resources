@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "endopachys_grayi",
   "name": {
-    "zh": "灰白內生珊瑚（Endopachys grayi）",
+    "zh": "灰白内生珊瑚（Endopachys grayi）",
     "en": "Endopachys grayi",
     "fr": "Endopachys grayi",
     "es": "Endopachys grayi",
@@ -62,10 +62,62 @@
       "title": "World Register of Marine Species (WoRMS): Endopachys grayi",
       "locator": "AphiaID 289891; marine flag isMarine=1, isBrackish=None, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3945074",
+      "title": "Wikidata: Endopachys grayi (Q3945074)",
+      "locator": "Entity Q3945074 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Endopachys grayi",
+        "locator": "GBIF 2259594 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3945074 label zh"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

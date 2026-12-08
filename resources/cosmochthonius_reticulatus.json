@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "cosmochthonius_reticulatus",
   "name": {
-    "zh": "Cosmochthonius reticulatus",
+    "zh": "网广缝甲螨（Cosmochthonius reticulatus）",
     "en": "Cosmochthonius reticulatus",
     "fr": "Cosmochthonius reticulatus",
     "es": "Cosmochthonius reticulatus",
     "ja": "Cosmochthonius reticulatus",
-    "ko": "Cosmochthonius reticulatus"
+    "ko": "그물띠응애 (Cosmochthonius reticulatus)"
   },
   "category": "biological",
   "description": "Cosmochthonius reticulatus属于 Cosmochthoniidae，为陆生或淡水无脊椎动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -54,10 +54,64 @@
       "title": "GBIF Backbone Taxonomy: Cosmochthonius reticulatus Grandjean, 1947",
       "locator": "Taxon key 2192947 (Cosmochthonius reticulatus); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Sarcoptiformes > Cosmochthoniidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4629588",
+      "title": "Wikidata: Cosmochthonius reticulatus (Q4629588)",
+      "locator": "Entity Q4629588 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cosmochthonius reticulatus",
+        "locator": "GBIF 2192947 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4629588 label zh-hans"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4629588 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

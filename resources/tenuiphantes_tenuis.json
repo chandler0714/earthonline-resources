@@ -3,7 +3,7 @@
   "id": "tenuiphantes_tenuis",
   "name": {
     "zh": "Tenuiphantes tenuis",
-    "en": "Dwarf weaver (Tenuiphantes tenuis)",
+    "en": "Common Ground-Weaver (Tenuiphantes tenuis)",
     "fr": "Tenuiphantes tenuis",
     "es": "Tenuiphantes tenuis",
     "ja": "Tenuiphantes tenuis",
@@ -69,10 +69,62 @@
       "title": "Wikidata: Tenuiphantes tenuis (Q1760703)",
       "locator": "Entity Q1760703 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2135959/vernacularNames",
+      "title": "GBIF vernacular names: Tenuiphantes tenuis",
+      "locator": "Vernacular names for taxon key 2135959",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tenuiphantes tenuis",
+        "locator": "GBIF 2135959 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

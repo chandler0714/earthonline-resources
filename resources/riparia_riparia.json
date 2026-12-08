@@ -5,7 +5,7 @@
     "zh": "崖沙燕（Riparia riparia）",
     "en": "Sand Martin (Riparia riparia)",
     "fr": "Hirondelle de rivage (Riparia riparia)",
-    "es": "Golondrina zapadora (Riparia riparia)",
+    "es": "\"Martín Arenero, Golondrina Parda\" (Riparia riparia)",
     "ja": "ショウドウツバメ（Riparia riparia）",
     "ko": "갈색제비 (Riparia riparia)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Riparia riparia (Q25909)",
       "locator": "Entity Q25909 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2489160/vernacularNames",
+      "title": "GBIF vernacular names: Riparia riparia",
+      "locator": "Vernacular names for taxon key 2489160",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Riparia riparia",
+        "locator": "GBIF 2489160 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25909 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25909 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25909 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25909 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

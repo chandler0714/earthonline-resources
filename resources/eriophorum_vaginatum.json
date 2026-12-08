@@ -4,8 +4,8 @@
   "name": {
     "zh": "羊胡子草（Eriophorum vaginatum）",
     "en": "Hare's-tail Cottongrass (Eriophorum vaginatum)",
-    "fr": "Eriophorum vaginatum",
-    "es": "Eriophorum vaginatum",
+    "fr": "linaigrette à large gaine (Eriophorum vaginatum)",
+    "es": "Eriophorum caespitosum var. humilius (Eriophorum vaginatum)",
     "ja": "ワタスゲ（Eriophorum vaginatum）",
     "ko": "황새풀 (Eriophorum vaginatum)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Eriophorum vaginatum (Q161797)",
       "locator": "Entity Q161797 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2730185/vernacularNames",
+      "title": "GBIF vernacular names: Eriophorum vaginatum",
+      "locator": "Vernacular names for taxon key 2730185",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eriophorum vaginatum",
+        "locator": "GBIF 2730185 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161797 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161797 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161797 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161797 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

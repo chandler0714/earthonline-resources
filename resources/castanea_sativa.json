@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "castanea_sativa",
   "name": {
-    "zh": "歐洲栗（Castanea sativa）",
+    "zh": "欧洲栗（Castanea sativa）",
     "en": "Sweet chestnut (Castanea sativa)",
     "fr": "Châtaignier commun (Castanea sativa)",
-    "es": "Castanea sativa",
+    "es": "Castaño (Castanea sativa)",
     "ja": "ヨーロッパグリ（Castanea sativa）",
     "ko": "유럽밤나무 (Castanea sativa)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Castanea sativa (Q22699)",
       "locator": "Entity Q22699 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5333294/vernacularNames",
+      "title": "GBIF vernacular names: Castanea sativa",
+      "locator": "Vernacular names for taxon key 5333294",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Castanea sativa",
+        "locator": "GBIF 5333294 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22699 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22699 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22699 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22699 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,9 +5,9 @@
     "zh": "小红蛱蝶（Vanessa cardui）",
     "en": "Painted Lady (Vanessa cardui)",
     "fr": "Belle-Dame (Vanessa cardui)",
-    "es": "Vanessa cardui",
+    "es": "cardera (Vanessa cardui)",
     "ja": "ヒメアカタテハ（Vanessa cardui）",
-    "ko": "Vanessa cardui"
+    "ko": "작은멋쟁이나비 (Vanessa cardui)"
   },
   "category": "biological",
   "description": "小红蛱蝶（Vanessa cardui）属于 Nymphalidae，为有翅飞行昆虫，在生态系统中属于消费者。文献记录其可能出现于草原、沙漠、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Vanessa cardui (Q158603)",
       "locator": "Entity Q158603 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/4299368/vernacularNames",
+      "title": "GBIF vernacular names: Vanessa cardui",
+      "locator": "Vernacular names for taxon key 4299368",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Vanessa cardui",
+        "locator": "GBIF 4299368 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158603 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Swiss National Butterflies and Forester Moths Databank (Checklist)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Propuesta actualizada de nombres comunes en castellano para las mariposas de la península ibérica, Baleares, Ceuta, Melilla y Canarias (Lepidoptera: Papilionoidea)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158603 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

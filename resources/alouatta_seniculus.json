@@ -4,7 +4,7 @@
   "name": {
     "zh": "红吼猴（Alouatta seniculus）",
     "en": "Venezuelan red howler (Alouatta seniculus)",
-    "fr": "Hurleur roux (Alouatta seniculus)",
+    "fr": "Hurleur roux du Venezuela (Alouatta seniculus)",
     "es": "Mono (Alouatta seniculus)",
     "ja": "アカホエザル（Alouatta seniculus）",
     "ko": "베네수엘라붉은고함원숭이 (Alouatta seniculus)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Alouatta seniculus (Q583362)",
       "locator": "Entity Q583362 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2436648/vernacularNames",
+      "title": "GBIF vernacular names: Alouatta seniculus",
+      "locator": "Vernacular names for taxon key 2436648",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Alouatta seniculus",
+        "locator": "GBIF 2436648 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q583362 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Order Primates"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Mamíferos de Colombia"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q583362 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q583362 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

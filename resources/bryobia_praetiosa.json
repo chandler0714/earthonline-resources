@@ -4,7 +4,7 @@
   "name": {
     "zh": "苜蓿苔螨（Bryobia praetiosa）",
     "en": "Clover mite (Bryobia praetiosa)",
-    "fr": "Bryobia praetiosa",
+    "fr": "Bryobe des graminées (Bryobia praetiosa)",
     "es": "Bryobia praetiosa",
     "ja": "Bryobia praetiosa",
     "ko": "클로버응애 (Bryobia praetiosa)"
@@ -69,10 +69,68 @@
       "title": "Wikidata: Bryobia praetiosa (Q4981050)",
       "locator": "Entity Q4981050 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2128763/vernacularNames",
+      "title": "GBIF vernacular names: Bryobia praetiosa",
+      "locator": "Vernacular names for taxon key 2128763",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bryobia praetiosa",
+        "locator": "GBIF 2128763 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4981050 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Taxon list of pest organisms for IPM at natural history collections compiled at the SNSB"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4981050 alias fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4981050 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

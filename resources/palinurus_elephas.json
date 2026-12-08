@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "palinurus_elephas",
   "name": {
-    "zh": "棘刺龍蝦（Palinurus elephas）",
+    "zh": "棘刺龙虾（Palinurus elephas）",
     "en": "Spiny Lobster (Palinurus elephas)",
     "fr": "Langouste rouge (Palinurus elephas)",
-    "es": "Palinurus elephas",
+    "es": "langosta (Palinurus elephas)",
     "ja": "ヨーロッパイセエビ（Palinurus elephas）",
     "ko": "유럽닭새우 (Palinurus elephas)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Palinurus elephas (Q8162866)",
       "locator": "Entity Q8162866 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2221606/vernacularNames",
+      "title": "GBIF vernacular names: Palinurus elephas",
+      "locator": "Vernacular names for taxon key 2221606",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Palinurus elephas",
+        "locator": "GBIF 2221606 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q8162866 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q8162866 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q8162866 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

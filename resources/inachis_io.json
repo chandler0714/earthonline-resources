@@ -5,7 +5,7 @@
     "zh": "孔雀蛱蝶（Aglais io）",
     "en": "Peacock (Aglais io)",
     "fr": "Paon du jour (Aglais io)",
-    "es": "Aglais io",
+    "es": "pavo real (Aglais io)",
     "ja": "クジャクチョウ（Aglais io）",
     "ko": "공작나비 (Aglais io)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Aglais io (Q158699)",
       "locator": "Entity Q158699 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/4535827/vernacularNames",
+      "title": "GBIF vernacular names: Aglais io",
+      "locator": "Vernacular names for taxon key 4535827",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Aglais io",
+        "locator": "GBIF 4535827 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158699 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158699 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Propuesta actualizada de nombres comunes en castellano para las mariposas de la península ibérica, Baleares, Ceuta, Melilla y Canarias (Lepidoptera: Papilionoidea)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158699 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q158699 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,10 +4,10 @@
   "name": {
     "zh": "蓝马鸡（Crossoptilon auritum）",
     "en": "Blue Eared Pheasant (Crossoptilon auritum)",
-    "fr": "Hokki bleu (Crossoptilon auritum)",
+    "fr": "Crossoptilon auritum",
     "es": "Faisán orejudo azul (Crossoptilon auritum)",
     "ja": "アオミミキジ（Crossoptilon auritum）",
-    "ko": "Crossoptilon auritum"
+    "ko": "푸른귀꿩 (Crossoptilon auritum)"
   },
   "category": "biological",
   "description": "蓝马鸡（Crossoptilon auritum）属于 Phasianidae，为飞行鸟类，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Crossoptilon auritum (Q278987)",
       "locator": "Entity Q278987 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2474099/vernacularNames",
+      "title": "GBIF vernacular names: Crossoptilon auritum",
+      "locator": "Vernacular names for taxon key 2474099",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Crossoptilon auritum",
+        "locator": "GBIF 2474099 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q278987 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q278987 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q278987 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

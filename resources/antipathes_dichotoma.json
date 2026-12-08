@@ -4,7 +4,7 @@
   "name": {
     "zh": "二叉黑角珊瑚（Antipathes dichotoma）",
     "en": "Black coral (Antipathes dichotoma)",
-    "fr": "Corail noir (Antipathes dichotoma)",
+    "fr": "Antipathes dichotoma",
     "es": "Antipathes dichotoma",
     "ja": "Antipathes dichotoma",
     "ko": "Antipathes dichotoma"
@@ -77,10 +77,64 @@
       "title": "Wikidata: Antipathes dichotoma (Q4007485)",
       "locator": "Entity Q4007485 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2258249/vernacularNames",
+      "title": "GBIF vernacular names: Antipathes dichotoma",
+      "locator": "Vernacular names for taxon key 2258249",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Antipathes dichotoma",
+        "locator": "GBIF 2258249 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4007485 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Cnidaria"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

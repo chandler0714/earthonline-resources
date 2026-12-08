@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "myriopathes_japonica",
   "name": {
-    "zh": "Myriopathes japonica",
+    "zh": "朝鲜海松（Myriopathes japonica）",
     "en": "Myriopathes japonica",
     "fr": "Myriopathes japonica",
     "es": "Myriopathes japonica",
@@ -62,10 +62,73 @@
       "title": "World Register of Marine Species (WoRMS): Myriopathes japonica",
       "locator": "AphiaID 290434; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4009019",
+      "title": "Wikidata: Myriopathes japonica (Q4009019)",
+      "locator": "Entity Q4009019 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2258421/vernacularNames",
+      "title": "GBIF vernacular names: Myriopathes japonica",
+      "locator": "Vernacular names for taxon key 2258421",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Myriopathes japonica",
+        "locator": "GBIF 2258421 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4009019 label zh-hans"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4009019 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

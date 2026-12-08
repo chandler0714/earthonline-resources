@@ -5,7 +5,7 @@
     "zh": "柏木（Cupressus funebris）",
     "en": "Funereal Cypress (Cupressus funebris)",
     "fr": "Cyprès de Chine (Cupressus funebris)",
-    "es": "Cupressus funebris",
+    "es": "Cipres llorón (Cupressus funebris)",
     "ja": "シダレイトスギ（Cupressus funebris）",
     "ko": "Cupressus funebris"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Cupressus funebris (Q149709)",
       "locator": "Entity Q149709 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2684076/vernacularNames",
+      "title": "GBIF vernacular names: Cupressus funebris",
+      "locator": "Vernacular names for taxon key 2684076",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cupressus funebris",
+        "locator": "GBIF 2684076 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q149709 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q149709 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q149709 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q149709 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

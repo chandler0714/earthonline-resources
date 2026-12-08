@@ -5,7 +5,7 @@
     "zh": "百慕大海燕（Pterodroma cahow）",
     "en": "Bermuda Petrel (Pterodroma cahow)",
     "fr": "Pétrel des Bermudes (Pterodroma cahow)",
-    "es": "Petrel cahow (Pterodroma cahow)",
+    "es": "Fardela de Bermudas (Pterodroma cahow)",
     "ja": "バミューダミズナギドリ（Pterodroma cahow）",
     "ko": "Pterodroma cahow"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Pterodroma cahow (Q203590)",
       "locator": "Entity Q203590 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481465/vernacularNames",
+      "title": "GBIF vernacular names: Pterodroma cahow",
+      "locator": "Vernacular names for taxon key 2481465",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pterodroma cahow",
+        "locator": "GBIF 2481465 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q203590 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q203590 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q203590 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q203590 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

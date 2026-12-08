@@ -4,7 +4,7 @@
   "name": {
     "zh": "东方蛇鹈（Anhinga melanogaster）",
     "en": "Oriental Darter (Anhinga melanogaster)",
-    "fr": "Anhinga roux (Anhinga melanogaster)",
+    "fr": "Anhinga à ventre noir (Anhinga melanogaster)",
     "es": "Pato aguja asiático (Anhinga melanogaster)",
     "ja": "アジアヘビウ（Anhinga melanogaster）",
     "ko": "Anhinga melanogaster"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Anhinga melanogaster (Q282242)",
       "locator": "Entity Q282242 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482081/vernacularNames",
+      "title": "GBIF vernacular names: Anhinga melanogaster",
+      "locator": "Vernacular names for taxon key 2482081",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Anhinga melanogaster",
+        "locator": "GBIF 2482081 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q282242 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q282242 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q282242 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

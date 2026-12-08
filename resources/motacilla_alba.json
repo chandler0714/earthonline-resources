@@ -5,7 +5,7 @@
     "zh": "白鹡鸰（Motacilla alba）",
     "en": "White Wagtail (Motacilla alba)",
     "fr": "Bergeronnette grise (Motacilla alba)",
-    "es": "Motacilla alba",
+    "es": "Lavandera Blanca (Motacilla alba)",
     "ja": "タイリクハクセキレイ（Motacilla alba）",
     "ko": "알락할미새 (Motacilla alba)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Motacilla alba (Q25399)",
       "locator": "Entity Q25399 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9687165/vernacularNames",
+      "title": "GBIF vernacular names: Motacilla alba",
+      "locator": "Vernacular names for taxon key 9687165",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Motacilla alba",
+        "locator": "GBIF 9687165 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25399 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25399 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25399 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25399 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

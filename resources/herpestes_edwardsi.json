@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "herpestes_edwardsi",
   "name": {
-    "zh": "灰獴（Herpestes edwardsi）",
-    "en": "Herpestes edwardsii",
-    "fr": "Herpestes edwardsii",
-    "es": "Herpestes edwardsii",
-    "ja": "ハイイロマングース（Herpestes edwardsi）",
-    "ko": "인도회색몽구스 (Herpestes edwardsi)"
+    "zh": "Herpestes edwardsi",
+    "en": "Indian Gray Mongoose (Herpestes edwardsi)",
+    "fr": "Mangouste d'Edwards (Herpestes edwardsi)",
+    "es": "Herpestes edwardsi",
+    "ja": "Herpestes edwardsi",
+    "ko": "Herpestes edwardsi"
   },
   "category": "biological",
   "description": "灰獴（Herpestes edwardsi）属于 Herpestidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,64 @@
       "title": "Wikidata: Herpestes edwardsi (Q613760)",
       "locator": "Entity Q613760 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2434286/vernacularNames",
+      "title": "GBIF vernacular names: Herpestes edwardsi",
+      "locator": "Vernacular names for taxon key 2434286",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Herpestes edwardsi",
+        "locator": "GBIF 2434286 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Herpestidae"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Herpestidae"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

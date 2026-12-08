@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "macropus_rufogriseus",
   "name": {
-    "zh": "Macropus rufogriseus",
-    "en": "Notamacropus rufogriseus",
-    "fr": "Notamacropus rufogriseus",
-    "es": "Notamacropus rufogriseus",
+    "zh": "红颈袋鼠（Macropus rufogriseus）",
+    "en": "Red-necked wallaby (Macropus rufogriseus)",
+    "fr": "Wallaby à cou rouge (Macropus rufogriseus)",
+    "es": "Ualabi de cuello rojo (Macropus rufogriseus)",
     "ja": "アカクビワラビー（Macropus rufogriseus）",
-    "ko": "Macropus rufogriseus"
+    "ko": "붉은목왈라비 (Macropus rufogriseus)"
   },
   "category": "biological",
   "description": "Macropus rufogriseus属于 Macropodidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Macropus rufogriseus (Q109262323)",
       "locator": "Entity Q109262323 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440196/vernacularNames",
+      "title": "GBIF vernacular names: Macropus rufogriseus",
+      "locator": "Vernacular names for taxon key 2440196",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Macropus rufogriseus",
+        "locator": "GBIF 2440196 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q249024 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q249024 label en-gb"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q249024 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q249024 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q249024 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

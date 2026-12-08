@@ -5,7 +5,7 @@
     "zh": "暗腹雪鸡（Tetraogallus himalayensis）",
     "en": "Himalayan Snowcock (Tetraogallus himalayensis)",
     "fr": "Tétraogalle de l'Himalaya (Tetraogallus himalayensis)",
-    "es": "Perdigallo himalayo (Tetraogallus himalayensis)",
+    "es": "Tetraogallus himalayensis",
     "ja": "ヒマラヤセッケイ（Tetraogallus himalayensis）",
     "ko": "히말라야눈꿩 (Tetraogallus himalayensis)"
   },
@@ -72,7 +72,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tetraogallus himalayensis",
+        "locator": "GBIF 2473455 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q732340 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q732340 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q732340 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q732340 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q732340 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

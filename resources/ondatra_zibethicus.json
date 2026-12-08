@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "ondatra_zibethicus",
   "name": {
-    "zh": "麝鼠",
-    "en": "Muskrat",
+    "zh": "麝鼠（Ondatra zibethicus）",
+    "en": "Muskrat (Ondatra zibethicus)",
     "fr": "Rat musqué (Ondatra zibethicus)",
     "es": "Rata almizclera (Ondatra zibethicus)",
     "ja": "マスクラット（Ondatra zibethicus）",
@@ -78,10 +78,79 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Respect Wildlife. Supports checking local rules, distant observation and leaving animals undisturbed.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q26283",
+      "title": "Wikidata: Ondatra zibethicus (Q26283)",
+      "locator": "Entity Q26283 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/5219858",
+      "title": "GBIF Backbone Taxonomy: Ondatra zibethicus",
+      "locator": "GBIF 5219858 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ondatra zibethicus",
+        "locator": "GBIF 5219858 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26283 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26283 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26283 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26283 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26283 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26283 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

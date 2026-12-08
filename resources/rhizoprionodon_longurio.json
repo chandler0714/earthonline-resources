@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "rhizoprionodon_longurio",
   "name": {
-    "zh": "太平洋斜鋸牙鯊（Rhizoprionodon longurio）",
+    "zh": "太平洋斜锯牙鲨（Rhizoprionodon longurio）",
     "en": "Pacific sharpnose shark (Rhizoprionodon longurio)",
     "fr": "Requin Bironche (Rhizoprionodon longurio)",
     "es": "Cazón Picudo del Pacífico (Rhizoprionodon longurio)",
@@ -77,10 +77,68 @@
       "title": "Wikidata: Rhizoprionodon longurio (Q2065578)",
       "locator": "Entity Q2065578 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2417896/vernacularNames",
+      "title": "GBIF vernacular names: Rhizoprionodon longurio",
+      "locator": "Vernacular names for taxon key 2417896",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Rhizoprionodon longurio",
+        "locator": "GBIF 2417896 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2065578 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

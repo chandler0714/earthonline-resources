@@ -4,8 +4,8 @@
   "name": {
     "zh": "普通黄胡蜂（Vespula vulgaris）",
     "en": "Common Wasp, Common yellow jacket (Vespula vulgaris)",
-    "fr": "Vespula vulgaris",
-    "es": "Vespula vulgaris",
+    "fr": "Guêpe commune (Vespula vulgaris)",
+    "es": "Avispa Europea (Vespula vulgaris)",
     "ja": "キオビクロスズメバチ（Vespula vulgaris）",
     "ko": "점박이땅벌 (Vespula vulgaris)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Vespula vulgaris (Q260482)",
       "locator": "Entity Q260482 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/1311671/vernacularNames",
+      "title": "GBIF vernacular names: Vespula vulgaris",
+      "locator": "Vernacular names for taxon key 1311671",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Vespula vulgaris",
+        "locator": "GBIF 1311671 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q260482 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q260482 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q260482 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

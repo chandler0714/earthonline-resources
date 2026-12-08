@@ -3,9 +3,9 @@
   "id": "nearchaster_aciculosus",
   "name": {
     "zh": "Nearchaster aciculosus",
-    "en": "Nearchaster aciculosus",
-    "fr": "Nearchaster aciculosus",
-    "es": "Nearchaster aciculosus",
+    "en": "Nearchaster (Nearchaster) aciculosus (Nearchaster aciculosus)",
+    "fr": "Nearchaster (Nearchaster) aciculosus (Nearchaster aciculosus)",
+    "es": "Nearchaster (Nearchaster) aciculosus (Nearchaster aciculosus)",
     "ja": "Nearchaster aciculosus",
     "ko": "Nearchaster aciculosus"
   },
@@ -62,10 +62,66 @@
       "title": "World Register of Marine Species (WoRMS): Nearchaster (Nearchaster) aciculosus",
       "locator": "AphiaID 380816; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2708526",
+      "title": "Wikidata: Nearchaster aciculosus (Q2708526)",
+      "locator": "Entity Q2708526 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Nearchaster aciculosus",
+        "locator": "GBIF 2269715 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2708526 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2708526 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2708526 label es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

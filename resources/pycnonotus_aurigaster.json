@@ -5,7 +5,7 @@
     "zh": "白喉红臀鹎（Pycnonotus aurigaster）",
     "en": "Sooty-headed Bulbul (Pycnonotus aurigaster)",
     "fr": "Bulbul cul-d'or (Pycnonotus aurigaster)",
-    "es": "Bulbul ventridorado (Pycnonotus aurigaster)",
+    "es": "Pycnonotus aurigaster",
     "ja": "コシジロヒヨドリ（Pycnonotus aurigaster）",
     "ko": "Pycnonotus aurigaster"
   },
@@ -72,7 +72,58 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pycnonotus aurigaster",
+        "locator": "GBIF 2486121 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q614824 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q614824 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q614824 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q614824 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

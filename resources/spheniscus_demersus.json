@@ -5,7 +5,7 @@
     "zh": "黑脚企鹅（Spheniscus demersus）",
     "en": "African Penguin (Spheniscus demersus)",
     "fr": "Manchot du Cap (Spheniscus demersus)",
-    "es": "Spheniscus demersus",
+    "es": "Pingüino de El Cabo (Spheniscus demersus)",
     "ja": "ケープペンギン（Spheniscus demersus）",
     "ko": "아프리카펭귄 (Spheniscus demersus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Spheniscus demersus (Q244813)",
       "locator": "Entity Q244813 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5229384/vernacularNames",
+      "title": "GBIF vernacular names: Spheniscus demersus",
+      "locator": "Vernacular names for taxon key 5229384",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Spheniscus demersus",
+        "locator": "GBIF 5229384 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q244813 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q244813 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q244813 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q244813 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q244813 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

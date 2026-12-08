@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "sciurus_stramineus",
   "name": {
-    "zh": "麥桔松鼠（Sciurus stramineus）",
+    "zh": "麦桔松鼠（Sciurus stramineus）",
     "en": "Guayaquil squirrel (Sciurus stramineus)",
     "fr": "Écureuil du Guayaquil (Sciurus stramineus)",
     "es": "Sciurus stramineus",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Sciurus stramineus (Q1769870)",
       "locator": "Entity Q1769870 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219690/vernacularNames",
+      "title": "GBIF vernacular names: Sciurus stramineus",
+      "locator": "Vernacular names for taxon key 5219690",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sciurus stramineus",
+        "locator": "GBIF 5219690 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1769870 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

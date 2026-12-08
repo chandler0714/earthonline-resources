@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "quercus_alba",
   "name": {
-    "zh": "北美白栎",
-    "en": "White oak",
-    "fr": "Chêne blanc d’Amérique",
-    "es": "Roble blanco americano (Quercus alba)",
-    "ja": "ホワイトオーク (Quercus alba)",
-    "ko": "화이트오크 (Quercus alba)"
+    "zh": "北美白橡（Quercus alba）",
+    "en": "White oak (Quercus alba)",
+    "fr": "Chêne blanc d’Amérique (Quercus alba)",
+    "es": "Quercus alba",
+    "ja": "ホワイトオーク（Quercus alba）",
+    "ko": "Quercus alba"
   },
   "category": "biological",
   "description": "北美白栎（Quercus alba）是北美东部原生的壳斗科落叶乔木。它生长于温带林地，叶片具圆裂片。橡子是多种野生动物的食物。",
@@ -90,10 +90,82 @@
       "title": "University of Tennessee Forest Resources Center and Arboretum, White Oak",
       "locator": "Leaf morphology, range and periodic acorn production",
       "accessed": "2026-11-25"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q469555",
+      "title": "Wikidata: Quercus alba (Q469555)",
+      "locator": "Entity Q469555 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2879737/vernacularNames",
+      "title": "GBIF vernacular names: Quercus alba",
+      "locator": "Vernacular names for taxon key 2879737",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2879737",
+      "title": "GBIF Backbone Taxonomy: Quercus alba",
+      "locator": "GBIF 2879737 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Quercus alba",
+        "locator": "GBIF 2879737 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q469555 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of the Vascular Plants (Tracheophyta) of Vermont, USA"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q469555 alias fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

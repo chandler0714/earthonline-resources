@@ -5,7 +5,7 @@
     "zh": "戴胜（Upupa epops）",
     "en": "Eurasian Hoopoe (Upupa epops)",
     "fr": "Huppe fasciée (Upupa epops)",
-    "es": "Upupa epops",
+    "es": "Abubilla (Upupa epops)",
     "ja": "ヤツガシラ（Upupa epops）",
     "ko": "후투티 (Upupa epops)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Upupa epops (Q25247)",
       "locator": "Entity Q25247 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2498415/vernacularNames",
+      "title": "GBIF vernacular names: Upupa epops",
+      "locator": "Vernacular names for taxon key 2498415",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Upupa epops",
+        "locator": "GBIF 2498415 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25247 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25247 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25247 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25247 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25247 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

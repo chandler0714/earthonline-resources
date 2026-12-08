@@ -3,11 +3,11 @@
   "id": "pecari_tajacu",
   "name": {
     "zh": "領西貒（Pecari tajacu）",
-    "en": "Dicotyles tajacu (Pecari tajacu)",
-    "fr": "Dicotyles tajacu (Pecari tajacu)",
-    "es": "Dicotyles tajacu (Pecari tajacu)",
+    "en": "collared peccary (Pecari tajacu)",
+    "fr": "Pécari à collier (Pecari tajacu)",
+    "es": "Báquiro Cinchado (Pecari tajacu)",
     "ja": "クビワペッカリー（Pecari tajacu）",
-    "ko": "Pecari tajacu"
+    "ko": "목도리페커리 (Pecari tajacu)"
   },
   "category": "biological",
   "description": "領西貒（Pecari tajacu）属于 Tayassuidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Pecari tajacu (Q125498219)",
       "locator": "Entity Q125498219 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440995/vernacularNames",
+      "title": "GBIF vernacular names: Pecari tajacu",
+      "locator": "Vernacular names for taxon key 2440995",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pecari tajacu",
+        "locator": "GBIF 2440995 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q741516 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q741516 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q741516 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q741516 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q741516 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

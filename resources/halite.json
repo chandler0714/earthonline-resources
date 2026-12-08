@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "halite",
   "name": {
-    "zh": "石盐矿物",
-    "en": "Halite",
+    "zh": "石盐",
+    "en": "rock salt",
     "fr": "Halite",
     "es": "Halita",
     "ja": "岩塩",
@@ -113,10 +113,71 @@
       "title": "Wikipedia: Halite",
       "locator": "Mineral infobox for Halite.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q5314",
+      "title": "Wikidata entity Q5314",
+      "locator": "Entity Q5314 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q5314"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5314 label zh"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5314 alias en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q5314: retained existing fr display for catalog check"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5314 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5314 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q5314 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

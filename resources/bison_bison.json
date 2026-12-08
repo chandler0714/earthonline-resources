@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "bison_bison",
   "name": {
-    "zh": "美洲野牛",
-    "en": "American bison",
-    "fr": "Bison d’Amérique",
-    "es": "Bisonte americano",
-    "ja": "アメリカバイソン",
-    "ko": "아메리카들소"
+    "zh": "美洲野牛（Bison bison）",
+    "en": "American bison (Bison bison)",
+    "fr": "Bison d’Amérique (Bison bison)",
+    "es": "Bisonte americano (Bison bison)",
+    "ja": "アメリカバイソン（Bison bison）",
+    "ko": "아메리카들소 (Bison bison)"
   },
   "category": "biological",
   "description": "Bison bison 是北美大型食草哺乳动物，是温带草原的消费者。堪萨斯州孔扎草原生物站记录，大须芒草是当地高草草原野牛取食的多种禾草之一。",
@@ -84,10 +84,86 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Respect Wildlife, which calls for observing at a distance.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q82728",
+      "title": "Wikidata: Bison bison (Q82728)",
+      "locator": "Entity Q82728 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441176/vernacularNames",
+      "title": "GBIF vernacular names: Bison bison",
+      "locator": "Vernacular names for taxon key 2441176",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2441176",
+      "title": "GBIF Backbone Taxonomy: Bison bison",
+      "locator": "GBIF 2441176 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bison bison",
+        "locator": "GBIF 2441176 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q82728 alias zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q82728 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q82728 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q82728 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

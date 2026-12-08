@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "haematopus_ater",
   "name": {
-    "zh": "黑蠣鷸（Haematopus ater）",
+    "zh": "黑蛎鹬（Haematopus ater）",
     "en": "Blackish Oystercatcher (Haematopus ater)",
     "fr": "Huîtrier noir (Haematopus ater)",
     "es": "Ostrero Negruzco (Haematopus ater)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Haematopus ater (Q1048773)",
       "locator": "Entity Q1048773 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480262/vernacularNames",
+      "title": "GBIF vernacular names: Haematopus ater",
+      "locator": "Vernacular names for taxon key 2480262",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Haematopus ater",
+        "locator": "GBIF 2480262 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1048773 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1048773 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1048773 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1048773 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

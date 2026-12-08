@@ -4,7 +4,7 @@
   "name": {
     "zh": "睡鼠（Glis glis）",
     "en": "Edible dormouse (Glis glis)",
-    "fr": "Loir gris (Glis glis)",
+    "fr": "Loir gris, Loir (Glis glis)",
     "es": "Lirón Gris (Glis glis)",
     "ja": "オオヤマネ（Glis glis）",
     "ko": "큰겨울잠쥐 (Glis glis)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Glis glis (Q147128)",
       "locator": "Entity Q147128 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5706486/vernacularNames",
+      "title": "GBIF vernacular names: Glis glis",
+      "locator": "Vernacular names for taxon key 5706486",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Glis glis",
+        "locator": "GBIF 5706486 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q147128 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q147128 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q147128 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q147128 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

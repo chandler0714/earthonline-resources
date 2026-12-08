@@ -4,8 +4,8 @@
   "name": {
     "zh": "柚木（Tectona grandis）",
     "en": "Teak (Tectona grandis)",
-    "fr": "Tectona grandis",
-    "es": "Tectona grandis",
+    "fr": "Teck (Tectona grandis)",
+    "es": "Sámago (Tectona grandis)",
     "ja": "チーク（Tectona grandis）",
     "ko": "티크 (Tectona grandis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Tectona grandis (Q156938)",
       "locator": "Entity Q156938 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2925649/vernacularNames",
+      "title": "GBIF vernacular names: Tectona grandis",
+      "locator": "Vernacular names for taxon key 2925649",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tectona grandis",
+        "locator": "GBIF 2925649 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156938 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156938 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q156938 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

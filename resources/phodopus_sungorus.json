@@ -4,7 +4,7 @@
   "name": {
     "zh": "短尾侏儒仓鼠（Phodopus sungorus）",
     "en": "Winter white dwarf hamster (Phodopus sungorus)",
-    "fr": "Hamster russe (Phodopus sungorus)",
+    "fr": "Hamster de Dzoungarie (Phodopus sungorus)",
     "es": "Hámster ruso (Phodopus sungorus)",
     "ja": "ジャンガリアンハムスター（Phodopus sungorus）",
     "ko": "중가리아햄스터 (Phodopus sungorus)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Phodopus sungorus (Q214633)",
       "locator": "Entity Q214633 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2437845/vernacularNames",
+      "title": "GBIF vernacular names: Phodopus sungorus",
+      "locator": "Vernacular names for taxon key 2437845",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phodopus sungorus",
+        "locator": "GBIF 2437845 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q214633 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Cricetidae"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Mamíferos de Ecuador/ Mammals of Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q214633 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q214633 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

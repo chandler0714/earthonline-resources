@@ -3,8 +3,8 @@
   "id": "elysia_chlorotica",
   "name": {
     "zh": "绿叶海蛞蝓（Elysia chlorotica）",
-    "en": "Elysia chloroticelus (Elysia chlorotica)",
-    "fr": "Elysia chlorotica",
+    "en": "Eastern Emerald Elysia (Elysia chlorotica)",
+    "fr": "Elysie émeraude (Elysia chlorotica)",
     "es": "Elysia chlorotica",
     "ja": "エリシア・クロロティカ（Elysia chlorotica）",
     "ko": "엘리시아 클로로티카 (Elysia chlorotica)"
@@ -77,10 +77,70 @@
       "title": "Wikidata: Elysia chlorotica (Q133568)",
       "locator": "Entity Q133568 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5192082/vernacularNames",
+      "title": "GBIF vernacular names: Elysia chlorotica",
+      "locator": "Vernacular names for taxon key 5192082",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Elysia chlorotica",
+        "locator": "GBIF 5192082 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133568 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Martha's Vineyard species checklist"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133568 alias fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133568 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q133568 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

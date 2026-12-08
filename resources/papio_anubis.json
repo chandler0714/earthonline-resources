@@ -5,7 +5,7 @@
     "zh": "东非狒狒（Papio anubis）",
     "en": "Olive baboon (Papio anubis)",
     "fr": "Babouin olive (Papio anubis)",
-    "es": "Papio anubis",
+    "es": "Papión Oliva (Papio anubis)",
     "ja": "アヌビスヒヒ（Papio anubis）",
     "ko": "올리브개코원숭이 (Papio anubis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Papio anubis (Q208561)",
       "locator": "Entity Q208561 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5707341/vernacularNames",
+      "title": "GBIF vernacular names: Papio anubis",
+      "locator": "Vernacular names for taxon key 5707341",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Papio anubis",
+        "locator": "GBIF 5707341 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208561 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208561 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208561 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208561 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q208561 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

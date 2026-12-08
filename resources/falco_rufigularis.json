@@ -4,7 +4,7 @@
   "name": {
     "zh": "食蝠隼（Falco rufigularis）",
     "en": "Bat Falcon (Falco rufigularis)",
-    "fr": "Faucon des chauves-souris (Falco rufigularis)",
+    "fr": "Falco rufigularis",
     "es": "Halcón murcielaguero (Falco rufigularis)",
     "ja": "コウモリハヤブサ（Falco rufigularis）",
     "ko": "Falco rufigularis"
@@ -69,10 +69,68 @@
       "title": "Wikidata: Falco rufigularis (Q844220)",
       "locator": "Entity Q844220 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481033/vernacularNames",
+      "title": "GBIF vernacular names: Falco rufigularis",
+      "locator": "Vernacular names for taxon key 2481033",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Falco rufigularis",
+        "locator": "GBIF 2481033 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q844220 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q844220 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q844220 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

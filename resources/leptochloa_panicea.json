@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "id": "leptochloa_panicea",
   "name": {
-    "zh": "Leptochloa panicea",
+    "zh": "虮子草（Leptochloa panicea）",
     "en": "Mucronate Sprangletop (Leptochloa panicea)",
     "fr": "Leptochloa panicea",
     "es": "Leptochloa panicea",
-    "ja": "Leptochloa panicea",
+    "ja": "イトアゼガヤ（Leptochloa panicea）",
     "ko": "Leptochloa panicea"
   },
   "category": "biological",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Leptochloa panicea (Retz.) Ohwi",
       "locator": "Taxon key 2703872 (Leptochloa panicea); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Poaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15239662",
+      "title": "Wikidata: Leptochloa panicea (Q15239662)",
+      "locator": "Entity Q15239662 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2703872/vernacularNames",
+      "title": "GBIF vernacular names: Leptochloa panicea",
+      "locator": "Vernacular names for taxon key 2703872",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Leptochloa panicea",
+        "locator": "GBIF 2703872 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15239662 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: GreenList ver. 2.02rc"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

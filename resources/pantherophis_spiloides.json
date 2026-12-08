@@ -4,8 +4,8 @@
   "name": {
     "zh": "灰鼠蛇（Pantherophis spiloides）",
     "en": "Central ratsnake (Pantherophis spiloides)",
-    "fr": "Couleuvre obscure (Pantherophis spiloides)",
-    "es": "Culebra ratonera gris (Pantherophis spiloides)",
+    "fr": "Pantherophis spiloides",
+    "es": "Pantherophis spiloides",
     "ja": "Pantherophis spiloides",
     "ko": "Pantherophis spiloides"
   },
@@ -72,7 +72,54 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pantherophis spiloides",
+        "locator": "GBIF 7576179 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2998811 label zh-cn"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2998811 alias en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

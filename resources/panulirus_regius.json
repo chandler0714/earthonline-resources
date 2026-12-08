@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "id": "panulirus_regius",
   "name": {
-    "zh": "華貴龍蝦（Panulirus regius）",
+    "zh": "华贵龙虾（Panulirus regius）",
     "en": "Spiny lobster (Panulirus regius)",
     "fr": "Langusta (Panulirus regius)",
     "es": "Langosta verde (Panulirus regius)",
-    "ja": "iseebi（Panulirus regius）",
+    "ja": "Panulirus regius",
     "ko": "Panulirus regius"
   },
   "category": "biological",
@@ -62,10 +62,68 @@
       "title": "World Register of Marine Species (WoRMS): Panulirus regius",
       "locator": "AphiaID 107707; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2221637/vernacularNames",
+      "title": "GBIF vernacular names: Panulirus regius",
+      "locator": "Vernacular names for taxon key 2221637",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Panulirus regius",
+        "locator": "GBIF 2221637 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

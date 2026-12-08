@@ -5,7 +5,7 @@
     "zh": "白腰滨鹬（Calidris fuscicollis）",
     "en": "White-rumped Sandpiper (Calidris fuscicollis)",
     "fr": "Bécasseau à croupion blanc (Calidris fuscicollis)",
-    "es": "Playero rabadilla blanca (Calidris fuscicollis)",
+    "es": "\"Playero Lomiblanco, Playero Rabadilla Blanca\" (Calidris fuscicollis)",
     "ja": "コシジロウズラシギ（Calidris fuscicollis）",
     "ko": "흰허리도요 (Calidris fuscicollis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Calidris fuscicollis (Q599749)",
       "locator": "Entity Q599749 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481756/vernacularNames",
+      "title": "GBIF vernacular names: Calidris fuscicollis",
+      "locator": "Vernacular names for taxon key 2481756",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Calidris fuscicollis",
+        "locator": "GBIF 2481756 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q599749 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q599749 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q599749 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q599749 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q599749 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

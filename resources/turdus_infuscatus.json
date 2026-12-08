@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "turdus_infuscatus",
   "name": {
-    "zh": "黑鶇（Turdus infuscatus）",
+    "zh": "黑鸫（Turdus infuscatus）",
     "en": "Black Thrush (Turdus infuscatus)",
     "fr": "Merle enfumé (Turdus infuscatus)",
-    "es": "Mirlo negro (Turdus infuscatus)",
+    "es": "Zorzal montañés (Turdus infuscatus)",
     "ja": "メキシコクロウタドリ（Turdus infuscatus）",
     "ko": "Turdus infuscatus"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Turdus infuscatus (Q770366)",
       "locator": "Entity Q770366 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2490786/vernacularNames",
+      "title": "GBIF vernacular names: Turdus infuscatus",
+      "locator": "Vernacular names for taxon key 2490786",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Turdus infuscatus",
+        "locator": "GBIF 2490786 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q770366 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q770366 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q770366 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q770366 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

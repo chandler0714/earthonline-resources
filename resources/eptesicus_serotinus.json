@@ -4,7 +4,7 @@
   "name": {
     "zh": "大棕蝠（Eptesicus serotinus）",
     "en": "Serotine bat (Eptesicus serotinus)",
-    "fr": "Cnephaeus serotinus (Eptesicus serotinus)",
+    "fr": "Sérotine commune (Eptesicus serotinus)",
     "es": "Murciélago Hortelano (Eptesicus serotinus)",
     "ja": "Eptesicus serotinus",
     "ko": "문둥이박쥐 (Eptesicus serotinus)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Eptesicus serotinus (Q214869)",
       "locator": "Entity Q214869 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2432359/vernacularNames",
+      "title": "GBIF vernacular names: Eptesicus serotinus",
+      "locator": "Vernacular names for taxon key 2432359",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eptesicus serotinus",
+        "locator": "GBIF 2432359 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q214869 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q214869 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q214869 alias es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q214869 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

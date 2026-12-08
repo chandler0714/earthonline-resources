@@ -5,7 +5,7 @@
     "zh": "墨西哥钝口螈（Ambystoma mexicanum）",
     "en": "Axolotl (Ambystoma mexicanum)",
     "fr": "Axolotl (Ambystoma mexicanum)",
-    "es": "Ambystoma mexicanum",
+    "es": "Ajolote (Ambystoma mexicanum)",
     "ja": "メキシコサンショウウオ（Ambystoma mexicanum）",
     "ko": "아홀로틀 (Ambystoma mexicanum)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Ambystoma mexicanum (Q22718)",
       "locator": "Entity Q22718 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2431950/vernacularNames",
+      "title": "GBIF vernacular names: Ambystoma mexicanum",
+      "locator": "Vernacular names for taxon key 2431950",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ambystoma mexicanum",
+        "locator": "GBIF 2431950 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22718 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22718 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22718 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22718 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q22718 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,7 +4,7 @@
   "name": {
     "zh": "褐马鸡（Crossoptilon mantchuricum）",
     "en": "Brown Eared Pheasant (Crossoptilon mantchuricum)",
-    "fr": "Hokki brun (Crossoptilon mantchuricum)",
+    "fr": "Faisan de Mandchourie (Crossoptilon mantchuricum)",
     "es": "Faisán Orejudo de Manchuria (Crossoptilon mantchuricum)",
     "ja": "ミミキジ（Crossoptilon mantchuricum）",
     "ko": "Crossoptilon mantchuricum"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Crossoptilon mantchuricum (Q790606)",
       "locator": "Entity Q790606 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2474098/vernacularNames",
+      "title": "GBIF vernacular names: Crossoptilon mantchuricum",
+      "locator": "Vernacular names for taxon key 2474098",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Crossoptilon mantchuricum",
+        "locator": "GBIF 2474098 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q790606 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q790606 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q790606 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q790606 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

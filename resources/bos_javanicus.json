@@ -5,7 +5,7 @@
     "zh": "爪哇野牛（Bos javanicus）",
     "en": "Banteng (Bos javanicus)",
     "fr": "Banteng (Bos javanicus)",
-    "es": "Bos javanicus",
+    "es": "Banteng (Bos javanicus)",
     "ja": "バンテン（Bos javanicus）",
     "ko": "반텡 (Bos javanicus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Bos javanicus (Q183035)",
       "locator": "Entity Q183035 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441027/vernacularNames",
+      "title": "GBIF vernacular names: Bos javanicus",
+      "locator": "Vernacular names for taxon key 2441027",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bos javanicus",
+        "locator": "GBIF 2441027 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q183035 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q183035 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q183035 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q183035 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q183035 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

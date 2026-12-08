@@ -5,7 +5,7 @@
     "zh": "鹿角锹甲（Lucanus cervus）",
     "en": "Stag Beetle (Lucanus cervus)",
     "fr": "Lucane cerf-volant (Lucanus cervus)",
-    "es": "Lucanus cervus",
+    "es": "Ciervo Volante (Lucanus cervus)",
     "ja": "ヨーロッパミヤマクワガタ（Lucanus cervus）",
     "ko": "유럽사슴벌레 (Lucanus cervus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Lucanus cervus (Q190491)",
       "locator": "Entity Q190491 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5743122/vernacularNames",
+      "title": "GBIF vernacular names: Lucanus cervus",
+      "locator": "Vernacular names for taxon key 5743122",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Lucanus cervus",
+        "locator": "GBIF 5743122 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q190491 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q190491 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q190491 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

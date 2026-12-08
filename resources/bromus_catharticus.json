@@ -5,7 +5,7 @@
     "zh": "大扁雀麦（Bromus catharticus）",
     "en": "Rescuegrass (Bromus catharticus)",
     "fr": "Brome faux Uniola (Bromus catharticus)",
-    "es": "Yana milin (Bromus catharticus)",
+    "es": "Ashco Micuna (Bromus catharticus)",
     "ja": "イヌムギ（Bromus catharticus）",
     "ko": "큰이삭풀 (Bromus catharticus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Bromus catharticus (Q2919408)",
       "locator": "Entity Q2919408 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2703723/vernacularNames",
+      "title": "GBIF vernacular names: Bromus catharticus",
+      "locator": "Vernacular names for taxon key 2703723",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Bromus catharticus",
+        "locator": "GBIF 2703723 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2919408 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: IUCN Red List Vascular Plants (2018, metropolitan France) - IUCN Liste Rouge de la Flore Vasculaire (2018, métropolitaine France)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2919408 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "sebastes_melanops",
   "name": {
-    "zh": "黑睛平鲉（Sebastes melanops）",
+    "zh": "黑晴平鲉（Sebastes melanops）",
     "en": "black rockfish (Sebastes melanops)",
     "fr": "sébaste noir (Sebastes melanops)",
     "es": "Sebastes melanops",
@@ -88,8 +88,8 @@
   "review": {
     "status": "catalog_checked",
     "catalog": {
-      "checked": "2026-12-08",
-      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
       "identity": {
         "source_ids": [
           "gbif"
@@ -99,11 +99,11 @@
       },
       "names": {
         "zh": {
-          "basis": "source_vernacular",
+          "basis": "source_label",
           "source_ids": [
-            "academia_sinica"
+            "wikidata"
           ],
-          "locator": "Academia Sinica Latin–Chinese fish dictionary Sebastes melanops; simplified 鲉"
+          "locator": "Q3476850 label zh-hans"
         },
         "en": {
           "basis": "source_vernacular",

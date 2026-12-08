@@ -5,7 +5,7 @@
     "zh": "大嘴乌鸦（Corvus macrorhynchos）",
     "en": "Large-billed Crow (Corvus macrorhynchos)",
     "fr": "Corbeau à gros bec (Corvus macrorhynchos)",
-    "es": "Cuervo picudo (Corvus macrorhynchos)",
+    "es": "Cuervo de la selva (Corvus macrorhynchos)",
     "ja": "ハシブトガラス（Corvus macrorhynchos）",
     "ko": "큰부리까마귀 (Corvus macrorhynchos)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Corvus macrorhynchos (Q111674)",
       "locator": "Entity Q111674 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482487/vernacularNames",
+      "title": "GBIF vernacular names: Corvus macrorhynchos",
+      "locator": "Vernacular names for taxon key 2482487",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Corvus macrorhynchos",
+        "locator": "GBIF 2482487 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q111674 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q111674 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q111674 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q111674 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q111674 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

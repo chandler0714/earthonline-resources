@@ -4,7 +4,7 @@
   "name": {
     "zh": "蹄兔（Procavia capensis）",
     "en": "Rock hyrax (Procavia capensis)",
-    "fr": "Daman de rocher (Procavia capensis)",
+    "fr": "Daman du Cap (Procavia capensis)",
     "es": "Damán de el Cabo (Procavia capensis)",
     "ja": "ケープハイラックス（Procavia capensis）",
     "ko": "바위너구리 (Procavia capensis)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Procavia capensis (Q323847)",
       "locator": "Entity Q323847 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219598/vernacularNames",
+      "title": "GBIF vernacular names: Procavia capensis",
+      "locator": "Vernacular names for taxon key 5219598",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Procavia capensis",
+        "locator": "GBIF 5219598 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q323847 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q323847 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q323847 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

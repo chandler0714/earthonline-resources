@@ -4,7 +4,7 @@
   "name": {
     "zh": "白鼬（Mustela erminea）",
     "en": "Stoat (Mustela erminea)",
-    "fr": "Mustela erminea",
+    "fr": "Hermine (Mustela erminea)",
     "es": "Armiño (Mustela erminea)",
     "ja": "オコジョ（Mustela erminea）",
     "ko": "북방족제비 (Mustela erminea)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Mustela erminea (Q25345)",
       "locator": "Entity Q25345 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219019/vernacularNames",
+      "title": "GBIF vernacular names: Mustela erminea",
+      "locator": "Vernacular names for taxon key 5219019",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Mustela erminea",
+        "locator": "GBIF 5219019 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25345 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: EUNIS Biodiversity Database"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25345 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25345 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25345 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

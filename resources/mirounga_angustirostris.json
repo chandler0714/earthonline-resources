@@ -5,7 +5,7 @@
     "zh": "北象海豹（Mirounga angustirostris）",
     "en": "Northern elephant seal (Mirounga angustirostris)",
     "fr": "Éléphant de mer du nord (Mirounga angustirostris)",
-    "es": "Mirounga angustirostris",
+    "es": "Elefante Marino (Mirounga angustirostris)",
     "ja": "キタゾウアザラシ（Mirounga angustirostris）",
     "ko": "북방코끼리물범 (Mirounga angustirostris)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Mirounga angustirostris (Q626023)",
       "locator": "Entity Q626023 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2434813/vernacularNames",
+      "title": "GBIF vernacular names: Mirounga angustirostris",
+      "locator": "Vernacular names for taxon key 2434813",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Mirounga angustirostris",
+        "locator": "GBIF 2434813 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q626023 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q626023 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q626023 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q626023 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q626023 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

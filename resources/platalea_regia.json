@@ -4,7 +4,7 @@
   "name": {
     "zh": "皇家琵鹭（Platalea regia）",
     "en": "Royal Spoonbill (Platalea regia)",
-    "fr": "Spatule royale (Platalea regia)",
+    "fr": "Platalea regia",
     "es": "Espátula real (Platalea regia)",
     "ja": "オーストラリアヘラサギ（Platalea regia）",
     "ko": "검은부리저어새 (Platalea regia)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Platalea regia (Q722981)",
       "locator": "Entity Q722981 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480799/vernacularNames",
+      "title": "GBIF vernacular names: Platalea regia",
+      "locator": "Vernacular names for taxon key 2480799",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Platalea regia",
+        "locator": "GBIF 2480799 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q722981 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q722981 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q722981 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q722981 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

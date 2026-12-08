@@ -2,11 +2,11 @@
   "schema_version": "1.0",
   "id": "grateloupia_turuturu",
   "name": {
-    "zh": "带形蜈蚣藻（Grateloupia turuturu）",
+    "zh": "Grateloupia turuturu",
     "en": "Devil's Tongue Weed, Asian red seaweed (Grateloupia turuturu)",
-    "fr": "Grateloupia turuturu",
+    "fr": "Grateloupe du Pacifique (Grateloupia turuturu)",
     "es": "Grateloupia turuturu",
-    "ja": "ツルツル（Grateloupia turuturu）",
+    "ja": "Grateloupia turuturu",
     "ko": "Grateloupia turuturu"
   },
   "category": "biological",
@@ -77,10 +77,64 @@
       "title": "Wikidata: Grateloupia turuturu (Q3115690)",
       "locator": "Entity Q3115690 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2658889/vernacularNames",
+      "title": "GBIF vernacular names: Grateloupia turuturu",
+      "locator": "Vernacular names for taxon key 2658889",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Grateloupia turuturu",
+        "locator": "GBIF 2658889 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

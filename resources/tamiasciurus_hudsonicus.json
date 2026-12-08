@@ -5,7 +5,7 @@
     "zh": "北美红松鼠（Tamiasciurus hudsonicus）",
     "en": "American red squirrel (Tamiasciurus hudsonicus)",
     "fr": "Écureuil roux (Tamiasciurus hudsonicus)",
-    "es": "Ardilla roja americana (Tamiasciurus hudsonicus)",
+    "es": "Tamiasciurus hudsonicus",
     "ja": "アメリカアカリス（Tamiasciurus hudsonicus）",
     "ko": "아메리카붉은다람쥐 (Tamiasciurus hudsonicus)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Tamiasciurus hudsonicus (Q326976)",
       "locator": "Entity Q326976 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2437282/vernacularNames",
+      "title": "GBIF vernacular names: Tamiasciurus hudsonicus",
+      "locator": "Vernacular names for taxon key 2437282",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tamiasciurus hudsonicus",
+        "locator": "GBIF 2437282 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q326976 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q326976 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q326976 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

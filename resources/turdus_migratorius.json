@@ -7,7 +7,7 @@
     "fr": "Merle d’Amérique (Turdus migratorius)",
     "es": "Zorzal robín (Turdus migratorius)",
     "ja": "コマツグミ（Turdus migratorius）",
-    "ko": "아메리카지빠귀(Turdus migratorius)"
+    "ko": "아메리카지빠귀 (Turdus migratorius)"
   },
   "category": "biological",
   "description": "旅鸫是北美的一种鸟，见于林缘和开阔地。文献记录其取食矮丛蓝莓（Vaccinium angustifolium）的果实。",
@@ -73,10 +73,86 @@
       "title": "National Institute of Biological Resources (Korea), Study on Korean names for major managed species and the national species list",
       "locator": "Page 157 (catalog page 165), entry 68, Turdus migratorius. The review proposes 아메리카지빠귀 as the Korean name and documents earlier variants.",
       "accessed": "2026-11-26"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q460967",
+      "title": "Wikidata: Turdus migratorius (Q460967)",
+      "locator": "Entity Q460967 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9510564/vernacularNames",
+      "title": "GBIF vernacular names: Turdus migratorius",
+      "locator": "Vernacular names for taxon key 9510564",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/9510564",
+      "title": "GBIF Backbone Taxonomy: Turdus migratorius",
+      "locator": "GBIF 9510564 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Turdus migratorius",
+        "locator": "GBIF 9510564 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q460967 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q460967 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q460967 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q460967 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

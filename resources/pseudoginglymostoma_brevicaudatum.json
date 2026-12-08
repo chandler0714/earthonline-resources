@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "pseudoginglymostoma_brevicaudatum",
   "name": {
-    "zh": "短尾護士鯊（Pseudoginglymostoma brevicaudatum）",
+    "zh": "短尾护士鲨（Pseudoginglymostoma brevicaudatum）",
     "en": "Short-tail nurse shark (Pseudoginglymostoma brevicaudatum)",
     "fr": "Requin-nourrice à queue courte (Pseudoginglymostoma brevicaudatum)",
     "es": "Gata nodriza rabicorta (Pseudoginglymostoma brevicaudatum)",
@@ -77,10 +77,70 @@
       "title": "Wikidata: Pseudoginglymostoma brevicaudatum (Q29117)",
       "locator": "Entity Q29117 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2417493/vernacularNames",
+      "title": "GBIF vernacular names: Pseudoginglymostoma brevicaudatum",
+      "locator": "Vernacular names for taxon key 2417493",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pseudoginglymostoma brevicaudatum",
+        "locator": "GBIF 2417493 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q29117 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q29117 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q29117 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "红脸鸬鹚（Phalacrocorax urile）",
     "en": "Red-faced Cormorant (Phalacrocorax urile)",
     "fr": "Cormoran à face rouge (Phalacrocorax urile)",
-    "es": "Urile urile (Phalacrocorax urile)",
+    "es": "cormorán carirrojo (Phalacrocorax urile)",
     "ja": "チシマウガラス（Phalacrocorax urile）",
     "ko": "붉은뺨가마우지 (Phalacrocorax urile)"
   },
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phalacrocorax urile",
+        "locator": "GBIF 2481874 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q926664 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q926664 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q926664 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q926664 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q926664 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q926664 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

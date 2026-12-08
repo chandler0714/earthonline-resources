@@ -5,7 +5,7 @@
     "zh": "白额鹱（Calonectris leucomelas）",
     "en": "Streaked Shearwater (Calonectris leucomelas)",
     "fr": "Puffin leucomèle (Calonectris leucomelas)",
-    "es": "Pardela rayada (Calonectris leucomelas)",
+    "es": "Calonectris leucomelas",
     "ja": "オオミズナギドリ（Calonectris leucomelas）",
     "ko": "슴새 (Calonectris leucomelas)"
   },
@@ -72,7 +72,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Calonectris leucomelas",
+        "locator": "GBIF 2481519 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q181320 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q181320 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q181320 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q181320 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q181320 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

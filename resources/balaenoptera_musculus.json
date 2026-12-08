@@ -5,7 +5,7 @@
     "zh": "蓝鲸（Balaenoptera musculus）",
     "en": "Blue whale (Balaenoptera musculus)",
     "fr": "Baleine bleue (Balaenoptera musculus)",
-    "es": "Balaenoptera musculus",
+    "es": "Ballena Azul (Balaenoptera musculus)",
     "ja": "シロナガスクジラ（Balaenoptera musculus）",
     "ko": "대왕고래 (Balaenoptera musculus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Balaenoptera musculus (Q42196)",
       "locator": "Entity Q42196 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440735/vernacularNames",
+      "title": "GBIF vernacular names: Balaenoptera musculus",
+      "locator": "Vernacular names for taxon key 2440735",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Balaenoptera musculus",
+        "locator": "GBIF 2440735 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42196 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42196 label en-gb"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42196 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: The IUCN Red List of Threatened Species"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42196 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42196 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "双吻前口蝠鲼（Mobula birostris）",
     "en": "Giant oceanic manta ray (Mobula birostris)",
     "fr": "Raie manta océanique (Mobula birostris)",
-    "es": "Manta birostris (Mobula birostris)",
+    "es": "Manta Cornuda (Mobula birostris)",
     "ja": "オニイトマキエイ（Mobula birostris）",
     "ko": "대왕쥐가오리 (Mobula birostris)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Mobula birostris (Q321976)",
       "locator": "Entity Q321976 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9548142/vernacularNames",
+      "title": "GBIF vernacular names: Mobula birostris",
+      "locator": "Vernacular names for taxon key 9548142",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Mobula birostris",
+        "locator": "GBIF 9548142 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321976 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321976 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321976 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321976 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321976 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

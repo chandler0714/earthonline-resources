@@ -5,7 +5,7 @@
     "zh": "高山雨燕（Tachymarptis melba）",
     "en": "Alpine Swift (Tachymarptis melba)",
     "fr": "Martinet à ventre blanc (Tachymarptis melba)",
-    "es": "Vencejo real (Tachymarptis melba)",
+    "es": "Vencejo Alpino (Tachymarptis melba)",
     "ja": "シロハラアマツバメ（Tachymarptis melba）",
     "ko": "고산칼새 (Tachymarptis melba)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Tachymarptis melba (Q321267)",
       "locator": "Entity Q321267 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2477411/vernacularNames",
+      "title": "GBIF vernacular names: Tachymarptis melba",
+      "locator": "Vernacular names for taxon key 2477411",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tachymarptis melba",
+        "locator": "GBIF 2477411 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321267 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321267 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321267 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321267 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q321267 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

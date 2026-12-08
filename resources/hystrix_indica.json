@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "hystrix_indica",
   "name": {
-    "zh": "印度豪豬（Hystrix indica）",
+    "zh": "印度豪猪（Hystrix indica）",
     "en": "Indian crested porcupine (Hystrix indica)",
     "fr": "Porc-épic indien (Hystrix indica)",
     "es": "Puercoespín de la India (Hystrix indica)",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Hystrix indica (Q741524)",
       "locator": "Entity Q741524 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219884/vernacularNames",
+      "title": "GBIF vernacular names: Hystrix indica",
+      "locator": "Vernacular names for taxon key 5219884",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hystrix indica",
+        "locator": "GBIF 5219884 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q741524 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Hystricidae"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q741524 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

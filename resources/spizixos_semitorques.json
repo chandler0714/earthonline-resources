@@ -5,7 +5,7 @@
     "zh": "领雀嘴鹎（Spizixos semitorques）",
     "en": "Collared Finchbill (Spizixos semitorques)",
     "fr": "Bulbul à semi-collier (Spizixos semitorques)",
-    "es": "Bulbul collarejo (Spizixos semitorques)",
+    "es": "Spizixos semitorques",
     "ja": "カヤノボリ（Spizixos semitorques）",
     "ko": "목도리핀치빌 (Spizixos semitorques)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Spizixos semitorques (Q591461)",
       "locator": "Entity Q591461 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2486222/vernacularNames",
+      "title": "GBIF vernacular names: Spizixos semitorques",
+      "locator": "Vernacular names for taxon key 2486222",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Spizixos semitorques",
+        "locator": "GBIF 2486222 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q591461 label zh-cn"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q591461 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q591461 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q591461 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

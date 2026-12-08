@@ -5,7 +5,7 @@
     "zh": "大西洋鲱（Clupea harengus）",
     "en": "Atlantic herring (Clupea harengus)",
     "fr": "Hareng (Clupea harengus)",
-    "es": "Clupea harengus",
+    "es": "Arenque (Clupea harengus)",
     "ja": "タイセイヨウニシン（Clupea harengus）",
     "ko": "대서양청어 (Clupea harengus)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Clupea harengus (Q2396858)",
       "locator": "Entity Q2396858 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/8351946/vernacularNames",
+      "title": "GBIF vernacular names: Clupea harengus",
+      "locator": "Vernacular names for taxon key 8351946",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Clupea harengus",
+        "locator": "GBIF 8351946 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2396858 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2396858 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2396858 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2396858 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

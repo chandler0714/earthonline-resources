@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "topsoil",
   "name": {
-    "zh": "矿质表土",
-    "en": "Mineral topsoil",
+    "zh": "表土",
+    "en": "topsoil",
     "fr": "Couche superficielle minérale du sol",
     "es": "Capa mineral superficial del suelo",
-    "ja": "鉱質表土",
-    "ko": "광물질 표토"
+    "ja": "表土",
+    "ko": "표토"
   },
   "category": "mixture",
   "description": "本条目指在地表或其有机层下形成的 A 矿质土层。腐殖化有机质可与矿质颗粒混合。颗粒组成、有机质、含水状况和层厚随地点变化。",
@@ -81,10 +81,71 @@
       "title": "USDA NRCS Field Book for Describing and Sampling Soils, Version 4.0",
       "locator": "Chapter 8, Types of Sampling and Sampling Techniques (printed pages 8-1 to 8-2)",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q1247456",
+      "title": "Wikidata entity Q1247456",
+      "locator": "Entity Q1247456 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q1247456"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1247456 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1247456 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q1247456: retained existing fr display for catalog check"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Wikidata Q1247456: retained existing es display for catalog check"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1247456 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1247456 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

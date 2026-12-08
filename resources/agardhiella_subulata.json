@@ -7,7 +7,7 @@
     "fr": "Agardhiella subulata",
     "es": "Agardhiella subulata",
     "ja": "Agardhiella subulata",
-    "ko": "Agardhiella subulata"
+    "ko": "미끌바늘 (Agardhiella subulata)"
   },
   "category": "biological",
   "description": "Agardhiella subulata属于 Solieriaceae，为海洋大型红藻，在生态系统中属于初级生产者。文献与数据库记录其关联海岸潮间带、温带海藻林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -62,10 +62,64 @@
       "title": "World Register of Marine Species (WoRMS): Agardhiella subulata",
       "locator": "AphiaID 145677; marine flag isMarine=1, isBrackish=None, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5279568/vernacularNames",
+      "title": "GBIF vernacular names: Agardhiella subulata",
+      "locator": "Vernacular names for taxon key 5279568",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Agardhiella subulata",
+        "locator": "GBIF 5279568 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Martha's Vineyard species checklist"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

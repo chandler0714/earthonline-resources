@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "rhizoglyphus_echinopus",
   "name": {
-    "zh": "Rhizoglyphus echinopus",
+    "zh": "赤足根螨（Rhizoglyphus echinopus）",
     "en": "Bulb mite (Rhizoglyphus echinopus)",
     "fr": "Rhizoglyphus echinopus",
     "es": "Rhizoglyphus echinopus",
@@ -54,10 +54,71 @@
       "title": "GBIF Backbone Taxonomy: Rhizoglyphus echinopus (Fumouze & Robin, 1868)",
       "locator": "Taxon key 2181950 (Rhizoglyphus echinopus); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Sarcoptiformes > Acaridae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3429549",
+      "title": "Wikidata: Rhizoglyphus echinopus (Q3429549)",
+      "locator": "Entity Q3429549 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2181950/vernacularNames",
+      "title": "GBIF vernacular names: Rhizoglyphus echinopus",
+      "locator": "Vernacular names for taxon key 2181950",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Rhizoglyphus echinopus",
+        "locator": "GBIF 2181950 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3429549 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

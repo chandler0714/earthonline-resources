@@ -6,8 +6,8 @@
     "en": "Burmann's basketgrass (Oplismenus burmanni)",
     "fr": "Oplismène de Burmann (Oplismenus burmanni)",
     "es": "Pasto africano de canasta (Oplismenus burmanni)",
-    "ja": "Oplismenus burmanni",
-    "ko": "Oplismenus burmanni"
+    "ja": "コチヂミザサ（Oplismenus burmanni）",
+    "ko": "민주름조개풀 (Oplismenus burmanni)"
   },
   "category": "biological",
   "description": "日本求米草（Oplismenus burmanni）属于 Poaceae，为禾本科草本植物，在生态系统中属于初级生产者。文献与数据库记录其关联草原、稀树草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -54,10 +54,79 @@
       "title": "GBIF Backbone Taxonomy: Oplismenus burmanni (Retz.) P.Beauv.",
       "locator": "Taxon key 2705738 (Oplismenus burmanni); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Poaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q65944569",
+      "title": "Wikidata: Oplismenus burmanni (Q65944569)",
+      "locator": "Entity Q65944569 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2705738/vernacularNames",
+      "title": "GBIF vernacular names: Oplismenus burmanni",
+      "locator": "Vernacular names for taxon key 2705738",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Oplismenus burmanni",
+        "locator": "GBIF 2705738 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q65944569 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

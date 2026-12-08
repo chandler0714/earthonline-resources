@@ -4,7 +4,7 @@
   "name": {
     "zh": "锯尾蜥虎（Hemidactylus garnotii）",
     "en": "Indo-Pacific gecko (Hemidactylus garnotii)",
-    "fr": "Hémidactyle indo-pacifique (Hemidactylus garnotii)",
+    "fr": "Gecko de Garnot (Le), Hémidactyle indo-pacifique, Hémidactyle de Garnot (Hemidactylus garnotii)",
     "es": "Hemidactylus garnotii",
     "ja": "Hemidactylus garnotii",
     "ko": "Hemidactylus garnotii"
@@ -69,10 +69,66 @@
       "title": "Wikidata: Hemidactylus garnotii (Q2664812)",
       "locator": "Entity Q2664812 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/9066541/vernacularNames",
+      "title": "GBIF vernacular names: Hemidactylus garnotii",
+      "locator": "Vernacular names for taxon key 9066541",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hemidactylus garnotii",
+        "locator": "GBIF 9066541 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "巨人柱（Carnegiea gigantea）",
     "en": "Saguaro (Carnegiea gigantea)",
     "fr": "Saguaro (Carnegiea gigantea)",
-    "es": "Carnegiea gigantea",
+    "es": "Saguaro (Carnegiea gigantea)",
     "ja": "ベンケイチュウ（Carnegiea gigantea）",
     "ko": "변경주선인장 (Carnegiea gigantea)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Carnegiea gigantea (Q275573)",
       "locator": "Entity Q275573 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5384200/vernacularNames",
+      "title": "GBIF vernacular names: Carnegiea gigantea",
+      "locator": "Vernacular names for taxon key 5384200",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Carnegiea gigantea",
+        "locator": "GBIF 5384200 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q275573 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q275573 label en-gb"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q275573 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q275573 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q275573 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

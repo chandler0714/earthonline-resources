@@ -5,7 +5,7 @@
     "zh": "Myriopathes ulex",
     "en": "Myriopathes ulex",
     "fr": "Myriopathes ulex",
-    "es": "Coral negro (Myriopathes ulex)",
+    "es": "Myriopathes ulex",
     "ja": "Myriopathes ulex",
     "ko": "관목해송 (Myriopathes ulex)"
   },
@@ -62,10 +62,62 @@
       "title": "World Register of Marine Species (WoRMS): Myriopathes ulex",
       "locator": "AphiaID 290441; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4006712",
+      "title": "Wikidata: Myriopathes ulex (Q4006712)",
+      "locator": "Entity Q4006712 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Myriopathes ulex",
+        "locator": "GBIF 2258409 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4006712 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

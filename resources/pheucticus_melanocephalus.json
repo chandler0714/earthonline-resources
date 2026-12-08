@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "pheucticus_melanocephalus",
   "name": {
-    "zh": "黑頭白翅嶺雀（Pheucticus melanocephalus）",
+    "zh": "黑头白翅岭雀（Pheucticus melanocephalus）",
     "en": "Black-headed grosbeak (Pheucticus melanocephalus)",
     "fr": "Cardinal à tête noire (Pheucticus melanocephalus)",
-    "es": "Picogordo tigrillo (Pheucticus melanocephalus)",
+    "es": "Pheucticus melanocephalus",
     "ja": "チャバライカル（Pheucticus melanocephalus）",
     "ko": "Pheucticus melanocephalus"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Pheucticus melanocephalus (Q998547)",
       "locator": "Entity Q998547 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2490487/vernacularNames",
+      "title": "GBIF vernacular names: Pheucticus melanocephalus",
+      "locator": "Vernacular names for taxon key 2490487",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pheucticus melanocephalus",
+        "locator": "GBIF 2490487 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist Dutch Caribbean Species Register"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q998547 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q998547 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,10 +4,10 @@
   "name": {
     "zh": "多稈畫眉草（Eragrostis multicaulis）",
     "en": "Multi-stem Lovegrass (Eragrostis multicaulis)",
-    "fr": "Éragrostide à tiges nombreuses, Andropogon pied-de-poule, Éragrostis à tiges nombreuses (Eragrostis multicaulis)",
+    "fr": "Eragrostide a tiges multiples (Eragrostis multicaulis)",
     "es": "Eragrostis multicaulis",
     "ja": "ニワホコリ（Eragrostis multicaulis）",
-    "ko": "Eragrostis multicaulis"
+    "ko": "비노리 (Eragrostis multicaulis)"
   },
   "category": "biological",
   "description": "多稈畫眉草（Eragrostis multicaulis）属于 Poaceae，为禾本科草本植物，在生态系统中属于初级生产者。文献与数据库记录其关联草原、稀树草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -54,10 +54,77 @@
       "title": "GBIF Backbone Taxonomy: Eragrostis multicaulis Steud.",
       "locator": "Taxon key 2705401 (Eragrostis multicaulis); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Poaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q161434",
+      "title": "Wikidata: Eragrostis multicaulis (Q161434)",
+      "locator": "Entity Q161434 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2705401/vernacularNames",
+      "title": "GBIF vernacular names: Eragrostis multicaulis",
+      "locator": "Vernacular names for taxon key 2705401",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eragrostis multicaulis",
+        "locator": "GBIF 2705401 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161434 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of Vascular Plants in Korea"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q161434 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

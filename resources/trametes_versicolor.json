@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "trametes_versicolor",
   "name": {
-    "zh": "云芝栓孔菌",
-    "en": "Turkey tail fungus",
-    "fr": "Tramète versicolore",
-    "es": "Hongo cola de pavo",
-    "ja": "カワラタケ",
-    "ko": "구름버섯"
+    "zh": "云芝栓孔菌（Trametes versicolor）",
+    "en": "Turkey-tail (Trametes versicolor)",
+    "fr": "Tramète versicolore, Tramète à couleur changeante (Trametes versicolor)",
+    "es": "yesquero multicolor (Trametes versicolor)",
+    "ja": "カワラタケ（Trametes versicolor）",
+    "ko": "구름버섯 (Trametes versicolor)"
   },
   "category": "biological",
   "description": "Trametes versicolor 是多孔菌科的木材分解者，常见于硬木枯木，可造成白腐。",
@@ -83,10 +83,86 @@
       "title": "National Park Service, Leave No Trace Seven Principles",
       "locator": "Plan Ahead and Prepare; Travel and Camp on Durable Surfaces; Leave What You Find.",
       "accessed": "2026-11-20"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q753833",
+      "title": "Wikidata: Trametes versicolor (Q753833)",
+      "locator": "Entity Q753833 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2548311/vernacularNames",
+      "title": "GBIF vernacular names: Trametes versicolor",
+      "locator": "Vernacular names for taxon key 2548311",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/2548311",
+      "title": "GBIF Backbone Taxonomy: Trametes versicolor",
+      "locator": "GBIF 2548311 ACCEPTED",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Trametes versicolor",
+        "locator": "GBIF 2548311 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q753833 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Martha's Vineyard species checklist"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Vernacular names of Iberian fungi in Spain"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q753833 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q753833 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

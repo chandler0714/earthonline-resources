@@ -4,7 +4,7 @@
   "name": {
     "zh": "香雪松（Calocedrus decurrens）",
     "en": "Californian Incense-cedar (Calocedrus decurrens)",
-    "fr": "Calocèdre décurrent, Libocèdre décurrent, Cèdre blanc de Californie, Alocèdre, Calocèdre (Calocedrus decurrens)",
+    "fr": "Calocèdre (Calocedrus decurrens)",
     "es": "Cedro Incienso (Calocedrus decurrens)",
     "ja": "オニヒバ（Calocedrus decurrens）",
     "ko": "Calocedrus decurrens"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Calocedrus decurrens (Q1399164)",
       "locator": "Entity Q1399164 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2683936/vernacularNames",
+      "title": "GBIF vernacular names: Calocedrus decurrens",
+      "locator": "Vernacular names for taxon key 2683936",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Calocedrus decurrens",
+        "locator": "GBIF 2683936 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1399164 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1399164 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

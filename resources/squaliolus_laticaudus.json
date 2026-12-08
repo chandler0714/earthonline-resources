@@ -4,7 +4,7 @@
   "name": {
     "zh": "宽尾拟角鲨（Squaliolus laticaudus）",
     "en": "Spined pygmy shark (Squaliolus laticaudus)",
-    "fr": "Requin nain (Squaliolus laticaudus)",
+    "fr": "Squale Nain (Squaliolus laticaudus)",
     "es": "Tollo Pigmeo Espinudo (Squaliolus laticaudus)",
     "ja": "オオメコビトザメ（Squaliolus laticaudus）",
     "ko": "Squaliolus laticaudus"
@@ -77,10 +77,70 @@
       "title": "Wikidata: Squaliolus laticaudus (Q952103)",
       "locator": "Entity Q952103 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2420898/vernacularNames",
+      "title": "GBIF vernacular names: Squaliolus laticaudus",
+      "locator": "Vernacular names for taxon key 2420898",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Squaliolus laticaudus",
+        "locator": "GBIF 2420898 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q952103 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q952103 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: The IUCN Red List of Threatened Species"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q952103 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

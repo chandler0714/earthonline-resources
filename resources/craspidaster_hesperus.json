@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "craspidaster_hesperus",
   "name": {
-    "zh": "Craspidaster hesperus",
+    "zh": "镶边海星（Craspidaster hesperus）",
     "en": "Craspidaster hesperus",
     "fr": "Craspidaster hesperus",
     "es": "Craspidaster hesperus",
     "ja": "Craspidaster hesperus",
-    "ko": "Craspidaster hesperus"
+    "ko": "모서리불가사리 (Craspidaster hesperus)"
   },
   "category": "biological",
   "description": "Craspidaster hesperus属于 Astropectinidae，为海洋棘皮动物，在生态系统中属于消费者。文献与数据库记录其关联海岸潮间带、温带海藻林等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -80,7 +80,54 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Craspidaster hesperus",
+        "locator": "GBIF 2270517 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2284450 label zh"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2284450 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

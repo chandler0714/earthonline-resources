@@ -4,8 +4,8 @@
   "name": {
     "zh": "叙利亚啄木鸟（Dendrocopos syriacus）",
     "en": "Syrian Woodpecker (Dendrocopos syriacus)",
-    "fr": "Pic syriaque (Dendrocopos syriacus)",
-    "es": "Syrische bonte specht (Dendrocopos syriacus)",
+    "fr": "Dendrocopos syriacus",
+    "es": "Pico Sirio (Dendrocopos syriacus)",
     "ja": "カオジロアカゲラ（Dendrocopos syriacus）",
     "ko": "시리아딱따구리 (Dendrocopos syriacus)"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Dendrocopos syriacus (Q752481)",
       "locator": "Entity Q752481 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2478031/vernacularNames",
+      "title": "GBIF vernacular names: Dendrocopos syriacus",
+      "locator": "Vernacular names for taxon key 2478031",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dendrocopos syriacus",
+        "locator": "GBIF 2478031 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q752481 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q752481 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q752481 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

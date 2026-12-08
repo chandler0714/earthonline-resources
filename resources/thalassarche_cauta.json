@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "thalassarche_cauta",
   "name": {
-    "zh": "白頂信天翁（Thalassarche cauta）",
+    "zh": "白顶信天翁（Thalassarche cauta）",
     "en": "Shy Albatross (Thalassarche cauta)",
     "fr": "Albatros à cape blanche (Thalassarche cauta)",
     "es": "Albatros de frente blanca (Thalassarche cauta)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Thalassarche cauta (Q1262700)",
       "locator": "Entity Q1262700 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481401/vernacularNames",
+      "title": "GBIF vernacular names: Thalassarche cauta",
+      "locator": "Vernacular names for taxon key 2481401",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Thalassarche cauta",
+        "locator": "GBIF 2481401 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1262700 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1262700 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1262700 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1262700 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

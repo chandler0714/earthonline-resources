@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "creagrus_furcatus",
   "name": {
-    "zh": "燕尾鷗（Creagrus furcatus）",
+    "zh": "燕尾鸥（Creagrus furcatus）",
     "en": "Swallow-tailed Gull (Creagrus furcatus)",
     "fr": "Mouette à queue fourchue (Creagrus furcatus)",
     "es": "Gaviota Tijereta (Creagrus furcatus)",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Creagrus furcatus (Q1052818)",
       "locator": "Entity Q1052818 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481225/vernacularNames",
+      "title": "GBIF vernacular names: Creagrus furcatus",
+      "locator": "Vernacular names for taxon key 2481225",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Creagrus furcatus",
+        "locator": "GBIF 2481225 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1052818 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1052818 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1052818 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1052818 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1052818 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

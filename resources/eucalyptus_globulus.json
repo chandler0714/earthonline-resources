@@ -4,8 +4,8 @@
   "name": {
     "zh": "蓝桉（Eucalyptus globulus）",
     "en": "Southern Blue-gum (Eucalyptus globulus)",
-    "fr": "Eucalyptus globulus",
-    "es": "Eucalyptus globulus",
+    "fr": "Eucalyptus à fruits globuleux, Gommier bleu (Eucalyptus globulus)",
+    "es": "calitro (Eucalyptus globulus)",
     "ja": "ユーカリノキ（Eucalyptus globulus）",
     "ko": "유칼립투스 (Eucalyptus globulus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Eucalyptus globulus (Q159528)",
       "locator": "Entity Q159528 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/3176787/vernacularNames",
+      "title": "GBIF vernacular names: Eucalyptus globulus",
+      "locator": "Vernacular names for taxon key 3176787",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Eucalyptus globulus",
+        "locator": "GBIF 3176787 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159528 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: DAISIE - Inventory of alien invasive species in Europe"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159528 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q159528 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "新疆落叶松（Larix sibirica）",
     "en": "Siberian Larch (Larix sibirica)",
     "fr": "Mélèze de Sibérie (Larix sibirica)",
-    "es": "Larix sibirica",
+    "es": "Alerce de Siberia (Larix sibirica)",
     "ja": "シベリアカラマツ（Larix sibirica）",
     "ko": "Larix sibirica"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Larix sibirica (Q754765)",
       "locator": "Entity Q754765 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2686276/vernacularNames",
+      "title": "GBIF vernacular names: Larix sibirica",
+      "locator": "Vernacular names for taxon key 2686276",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Larix sibirica",
+        "locator": "GBIF 2686276 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q754765 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q754765 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q754765 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q754765 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

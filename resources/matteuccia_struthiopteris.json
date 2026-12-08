@@ -7,7 +7,7 @@
     "fr": "Matteuccie fougère-à-l'autruche (Matteuccia struthiopteris)",
     "es": "Helecho avestruz (Matteuccia struthiopteris)",
     "ja": "草蘇鉄（Matteuccia struthiopteris）",
-    "ko": "청나래고사리속 (Matteuccia struthiopteris)"
+    "ko": "청나래고사리 (Matteuccia struthiopteris)"
   },
   "category": "biological",
   "description": "莢果蕨（Matteuccia struthiopteris）属于 Onocleaceae，为蕨类植物，在生态系统中属于初级生产者。文献与数据库记录其关联温带森林、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Matteuccia struthiopteris (Q304969)",
       "locator": "Entity Q304969 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2650999/vernacularNames",
+      "title": "GBIF vernacular names: Matteuccia struthiopteris",
+      "locator": "Vernacular names for taxon key 2650999",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Matteuccia struthiopteris",
+        "locator": "GBIF 2650999 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1130386 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1130386 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

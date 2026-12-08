@@ -5,7 +5,7 @@
     "zh": "环尾狐猴（Lemur catta）",
     "en": "Ring-tailed lemur (Lemur catta)",
     "fr": "Lémur catta (Lemur catta)",
-    "es": "lemur catta",
+    "es": "Lemur Colianillado (Lemur catta)",
     "ja": "ワオキツネザル（Lemur catta）",
     "ko": "호랑이꼬리여우원숭이 (Lemur catta)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Lemur catta (Q185385)",
       "locator": "Entity Q185385 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2436412/vernacularNames",
+      "title": "GBIF vernacular names: Lemur catta",
+      "locator": "Vernacular names for taxon key 2436412",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Lemur catta",
+        "locator": "GBIF 2436412 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q185385 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q185385 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q185385 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q185385 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q185385 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

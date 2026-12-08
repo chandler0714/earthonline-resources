@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "aechmea_bracteata",
   "name": {
-    "zh": "豔紅苞鳳梨（Aechmea bracteata）",
+    "zh": "艳红苞凤梨（Aechmea bracteata）",
     "en": "Vase bromeliad (Aechmea bracteata)",
     "fr": "Aechmea bracteata",
     "es": "Gallito (Aechmea bracteata)",
@@ -69,10 +69,66 @@
       "title": "Wikidata: Aechmea bracteata (Q2708835)",
       "locator": "Entity Q2708835 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2697927/vernacularNames",
+      "title": "GBIF vernacular names: Aechmea bracteata",
+      "locator": "Vernacular names for taxon key 2697927",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Aechmea bracteata",
+        "locator": "GBIF 2697927 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2708835 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

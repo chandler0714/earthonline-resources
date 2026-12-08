@@ -4,10 +4,10 @@
   "name": {
     "zh": "亚洲小爪水獭（Amblonyx cinereus）",
     "en": "Oriental small-clawed otter (Amblonyx cinereus)",
-    "fr": "Loutre cendrée (Amblonyx cinereus)",
-    "es": "Aonyx cinereus (Amblonyx cinereus)",
-    "ja": "コツメカワウソ（Amblonyx cinereus）",
-    "ko": "작은발톱수달 (Amblonyx cinereus)"
+    "fr": "Amblonyx cinereus",
+    "es": "Amblonyx cinereus",
+    "ja": "Amblonyx cinereus",
+    "ko": "Amblonyx cinereus"
   },
   "category": "biological",
   "description": "亚洲小爪水獭（Amblonyx cinereus）属于 Mustelidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,64 @@
       "title": "Wikidata: Amblonyx cinereus (Q244277)",
       "locator": "Entity Q244277 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5218899/vernacularNames",
+      "title": "GBIF vernacular names: Amblonyx cinereus",
+      "locator": "Vernacular names for taxon key 5218899",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Amblonyx cinereus",
+        "locator": "GBIF 5218899 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q107333229 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

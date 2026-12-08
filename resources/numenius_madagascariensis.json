@@ -5,7 +5,7 @@
     "zh": "大杓鹬（Numenius madagascariensis）",
     "en": "Far Eastern Curlew (Numenius madagascariensis)",
     "fr": "Courlis de Sibérie (Numenius madagascariensis)",
-    "es": "Zarapito siberiano (Numenius madagascariensis)",
+    "es": "Numenius madagascariensis",
     "ja": "ホウロクシギ（Numenius madagascariensis）",
     "ko": "알락꼬리마도요 (Numenius madagascariensis)"
   },
@@ -72,7 +72,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Numenius madagascariensis",
+        "locator": "GBIF 2481791 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q76496 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q76496 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q76496 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q76496 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q76496 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

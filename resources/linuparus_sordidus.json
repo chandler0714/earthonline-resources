@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "linuparus_sordidus",
   "name": {
-    "zh": "褐黃脊龍蝦（Linuparus sordidus）",
+    "zh": "褐黄脊龙虾（Linuparus sordidus）",
     "en": "Oriental Spear Lobster (Linuparus sordidus)",
     "fr": "Linuparus sordidus",
     "es": "Linuparus sordidus",
@@ -62,10 +62,71 @@
       "title": "World Register of Marine Species (WoRMS): Linuparus sordidus",
       "locator": "AphiaID 382882; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q8062530",
+      "title": "Wikidata: Linuparus sordidus (Q8062530)",
+      "locator": "Entity Q8062530 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2221618/vernacularNames",
+      "title": "GBIF vernacular names: Linuparus sordidus",
+      "locator": "Vernacular names for taxon key 2221618",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Linuparus sordidus",
+        "locator": "GBIF 2221618 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q8062530 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,8 +4,8 @@
   "name": {
     "zh": "Crangon nigromaculata",
     "en": "Blackspotted bay shrimp (Crangon nigromaculata)",
-    "fr": "Crevette de baie (Crangon nigromaculata)",
-    "es": "Quisquilla de caleta (Crangon nigromaculata)",
+    "fr": "Crangon nigromaculata",
+    "es": "Camarón de Manchas Negras (Crangon nigromaculata)",
     "ja": "Crangon nigromaculata",
     "ko": "Crangon nigromaculata"
   },
@@ -62,10 +62,64 @@
       "title": "World Register of Marine Species (WoRMS): Crangon nigromaculata",
       "locator": "AphiaID 515552; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2222174/vernacularNames",
+      "title": "GBIF vernacular names: Crangon nigromaculata",
+      "locator": "Vernacular names for taxon key 2222174",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Crangon nigromaculata",
+        "locator": "GBIF 2222174 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: World Register of Marine Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

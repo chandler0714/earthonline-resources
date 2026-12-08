@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "turdus_grayi",
   "name": {
-    "zh": "褐背鶇（Turdus grayi）",
+    "zh": "褐背鸫（Turdus grayi）",
     "en": "Clay-colored Thrush (Turdus grayi)",
     "fr": "Merle fauve (Turdus grayi)",
-    "es": "Mirlo pardo (Turdus grayi)",
+    "es": "Chonta (Turdus grayi)",
     "ja": "バフムジツグミ（Turdus grayi）",
     "ko": "Turdus grayi"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Turdus grayi (Q551736)",
       "locator": "Entity Q551736 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2490716/vernacularNames",
+      "title": "GBIF vernacular names: Turdus grayi",
+      "locator": "Vernacular names for taxon key 2490716",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Turdus grayi",
+        "locator": "GBIF 2490716 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q551736 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q551736 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q551736 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q551736 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "非洲象（Loxodonta africana）",
     "en": "African bush elephant (Loxodonta africana)",
     "fr": "Éléphant de savane d'Afrique (Loxodonta africana)",
-    "es": "Loxodonta africana",
+    "es": "Elefante Africano (Loxodonta africana)",
     "ja": "アフリカゾウ（Loxodonta africana）",
     "ko": "아프리카코끼리 (Loxodonta africana)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Loxodonta africana (Q36557)",
       "locator": "Entity Q36557 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2435350/vernacularNames",
+      "title": "GBIF vernacular names: Loxodonta africana",
+      "locator": "Vernacular names for taxon key 2435350",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Loxodonta africana",
+        "locator": "GBIF 2435350 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q36557 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q36557 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q36557 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q36557 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

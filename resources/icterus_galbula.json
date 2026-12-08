@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "icterus_galbula",
   "name": {
-    "zh": "州鳥（Icterus galbula）",
+    "zh": "州鸟（Icterus galbula）",
     "en": "Baltimore Oriole (Icterus galbula)",
     "fr": "Oriole de Baltimore (Icterus galbula)",
     "es": "Bolsero de Baltimore (Icterus galbula)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Icterus galbula (Q805774)",
       "locator": "Entity Q805774 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2484340/vernacularNames",
+      "title": "GBIF vernacular names: Icterus galbula",
+      "locator": "Vernacular names for taxon key 2484340",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Icterus galbula",
+        "locator": "GBIF 2484340 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q805774 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q805774 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q805774 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q805774 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

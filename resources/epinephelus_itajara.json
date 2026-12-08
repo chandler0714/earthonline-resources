@@ -4,8 +4,8 @@
   "name": {
     "zh": "伊氏石斑鱼（Epinephelus itajara）",
     "en": "Atlantic goliath grouper (Epinephelus itajara)",
-    "fr": "Epinephelus itajara",
-    "es": "Epinephelus itajara",
+    "fr": "Mérou (Epinephelus itajara)",
+    "es": "Cherna (Epinephelus itajara)",
     "ja": "イタヤラ（Epinephelus itajara）",
     "ko": "대서양골리앗참바리 (Epinephelus itajara)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Epinephelus itajara (Q1920243)",
       "locator": "Entity Q1920243 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2388456/vernacularNames",
+      "title": "GBIF vernacular names: Epinephelus itajara",
+      "locator": "Vernacular names for taxon key 2388456",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Epinephelus itajara",
+        "locator": "GBIF 2388456 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1920243 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1920243 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1920243 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

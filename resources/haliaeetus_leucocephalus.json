@@ -5,7 +5,7 @@
     "zh": "白头海雕（Haliaeetus leucocephalus）",
     "en": "Bald eagle (Haliaeetus leucocephalus)",
     "fr": "Pygargue à tête blanche (Haliaeetus leucocephalus)",
-    "es": "Haliaeetus leucocephalus",
+    "es": "Águila cabeza blanca (Haliaeetus leucocephalus)",
     "ja": "ハクトウワシ（Haliaeetus leucocephalus）",
     "ko": "흰머리수리 (Haliaeetus leucocephalus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Haliaeetus leucocephalus (Q127216)",
       "locator": "Entity Q127216 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2480446/vernacularNames",
+      "title": "GBIF vernacular names: Haliaeetus leucocephalus",
+      "locator": "Vernacular names for taxon key 2480446",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Haliaeetus leucocephalus",
+        "locator": "GBIF 2480446 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q127216 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q127216 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q127216 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q127216 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q127216 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -3,9 +3,9 @@
   "id": "dryophytes_versicolor",
   "name": {
     "zh": "灰树蛙（Dryophytes versicolor）",
-    "en": "Hyla versicolor (Dryophytes versicolor)",
-    "fr": "Hyla versicolor (Dryophytes versicolor)",
-    "es": "Hyla versicolor (Dryophytes versicolor)",
+    "en": "Gray Treefrog (Dryophytes versicolor)",
+    "fr": "rainette versicolore (Dryophytes versicolor)",
+    "es": "rana arbórea gris (Dryophytes versicolor)",
     "ja": "ハイイロアマガエル（Dryophytes versicolor）",
     "ko": "Dryophytes versicolor"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Dryophytes versicolor (Q2543130)",
       "locator": "Entity Q2543130 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10806364/vernacularNames",
+      "title": "GBIF vernacular names: Dryophytes versicolor",
+      "locator": "Vernacular names for taxon key 10806364",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dryophytes versicolor",
+        "locator": "GBIF 10806364 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Checklist of the Reptiles and Amphibians of Vermont, USA"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

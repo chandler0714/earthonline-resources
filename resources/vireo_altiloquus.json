@@ -5,7 +5,7 @@
     "zh": "黑髭莺雀（Vireo altiloquus）",
     "en": "Black-whiskered Vireo (Vireo altiloquus)",
     "fr": "Viréo à moustaches (Vireo altiloquus)",
-    "es": "Vireo bigotudo (Vireo altiloquus)",
+    "es": "Julián Chiví (Vireo altiloquus)",
     "ja": "ホオヒゲモズモドキ（Vireo altiloquus）",
     "ko": "Vireo altiloquus"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Vireo altiloquus (Q2667746)",
       "locator": "Entity Q2667746 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2487463/vernacularNames",
+      "title": "GBIF vernacular names: Vireo altiloquus",
+      "locator": "Vernacular names for taxon key 2487463",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Vireo altiloquus",
+        "locator": "GBIF 2487463 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2667746 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2667746 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

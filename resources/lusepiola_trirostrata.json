@@ -3,9 +3,9 @@
   "id": "lusepiola_trirostrata",
   "name": {
     "zh": "Lusepiola trirostrata",
-    "en": "Knobby bobtail squid (Lusepiola trirostrata)",
-    "fr": "Sépiole bosselée (Lusepiola trirostrata)",
-    "es": "Sepiola nudosa (Lusepiola trirostrata)",
+    "en": "Knobby Bobtail (Lusepiola trirostrata)",
+    "fr": "Lusepiola trirostrata",
+    "es": "Lusepiola trirostrata",
     "ja": "ミツユビダンゴイカ（Lusepiola trirostrata）",
     "ko": "Lusepiola trirostrata"
   },
@@ -62,10 +62,64 @@
       "title": "World Register of Marine Species (WoRMS): Lusepiola trirostrata",
       "locator": "AphiaID 1437798; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10954535/vernacularNames",
+      "title": "GBIF vernacular names: Lusepiola trirostrata",
+      "locator": "Vernacular names for taxon key 10954535",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Lusepiola trirostrata",
+        "locator": "GBIF 10954535 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "欧洲对开蕨（Asplenium scolopendrium）",
     "en": "Hartstonque (Asplenium scolopendrium)",
     "fr": "Scolopendre (Asplenium scolopendrium)",
-    "es": "Asplenium scolopendrium",
+    "es": "Asplenium sarelii f. altajense (Asplenium scolopendrium)",
     "ja": "コタニワタリ（Asplenium scolopendrium）",
     "ko": "골고사리 (Asplenium scolopendrium)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Asplenium scolopendrium (Q1130272)",
       "locator": "Entity Q1130272 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2650669/vernacularNames",
+      "title": "GBIF vernacular names: Asplenium scolopendrium",
+      "locator": "Vernacular names for taxon key 2650669",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Asplenium scolopendrium",
+        "locator": "GBIF 2650669 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1130272 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Belgian Species List"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1130272 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1130272 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1130272 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1130272 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

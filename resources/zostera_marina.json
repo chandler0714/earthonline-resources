@@ -5,7 +5,7 @@
     "zh": "大叶藻（Zostera marina）",
     "en": "Eelgrass (Zostera marina)",
     "fr": "Zostère marine (Zostera marina)",
-    "es": "Zostera marina",
+    "es": "Ceba (Zostera marina)",
     "ja": "アマモ（Zostera marina）",
     "ko": "거머리말 (Zostera marina)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Zostera marina (Q21128)",
       "locator": "Entity Q21128 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2863967/vernacularNames",
+      "title": "GBIF vernacular names: Zostera marina",
+      "locator": "Vernacular names for taxon key 2863967",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Zostera marina",
+        "locator": "GBIF 2863967 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q21128 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q21128 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q21128 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q21128 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q21128 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

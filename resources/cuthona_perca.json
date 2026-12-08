@@ -3,9 +3,9 @@
   "id": "cuthona_perca",
   "name": {
     "zh": "Cuthona perca",
-    "en": "Trinchesia perca (Cuthona perca)",
-    "fr": "Trinchesia perca (Cuthona perca)",
-    "es": "Trinchesia perca (Cuthona perca)",
+    "en": "Lake Merritt aeolis (Cuthona perca)",
+    "fr": "Cuthona perca",
+    "es": "Cuthona perca",
     "ja": "コウワンミノウミウシ（Cuthona perca）",
     "ko": "Cuthona perca"
   },
@@ -77,10 +77,64 @@
       "title": "Wikidata: Cuthona perca (Q3798420)",
       "locator": "Entity Q3798420 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2292317/vernacularNames",
+      "title": "GBIF vernacular names: Cuthona perca",
+      "locator": "Vernacular names for taxon key 2292317",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cuthona perca",
+        "locator": "GBIF 2292317 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Global Register of Introduced and Invasive Species - United States (Contiguous) (ver.2.0, 2022)"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

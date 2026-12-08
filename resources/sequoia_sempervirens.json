@@ -4,8 +4,8 @@
   "name": {
     "zh": "红杉（Sequoia sempervirens）",
     "en": "Coast redwood (Sequoia sempervirens)",
-    "fr": "Sequoia sempervirens",
-    "es": "Sequoia sempervirens",
+    "fr": "Séquoia Redwood (Sequoia sempervirens)",
+    "es": "Sequoia (Sequoia sempervirens)",
     "ja": "セコイア（Sequoia sempervirens）",
     "ko": "세쿼이아 (Sequoia sempervirens)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Sequoia sempervirens (Q150129)",
       "locator": "Entity Q150129 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2683909/vernacularNames",
+      "title": "GBIF vernacular names: Sequoia sempervirens",
+      "locator": "Vernacular names for taxon key 2683909",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sequoia sempervirens",
+        "locator": "GBIF 2683909 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q150129 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: IUCN Red List Vascular Plants (2018, metropolitan France) - IUCN Liste Rouge de la Flore Vasculaire (2018, métropolitaine France)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q150129 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q150129 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

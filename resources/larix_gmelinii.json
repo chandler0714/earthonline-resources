@@ -5,7 +5,7 @@
     "zh": "落叶松（Larix gmelinii）",
     "en": "Dahurian Larch (Larix gmelinii)",
     "fr": "Mélèze de Dahurie (Larix gmelinii)",
-    "es": "Larix gmelinii",
+    "es": "Alerce de Gmelin (Larix gmelinii)",
     "ja": "グイマツ（Larix gmelinii）",
     "ko": "시베리아잎갈나무 (Larix gmelinii)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Larix gmelinii (Q756334)",
       "locator": "Entity Q756334 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2686170/vernacularNames",
+      "title": "GBIF vernacular names: Larix gmelinii",
+      "locator": "Vernacular names for taxon key 2686170",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Larix gmelinii",
+        "locator": "GBIF 2686170 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q756334 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q756334 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q756334 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q756334 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q756334 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "pluvianellus_socialis",
   "name": {
-    "zh": "麥哲倫鴴科（Pluvianellus socialis）",
+    "zh": "麦哲伦鸻科（Pluvianellus socialis）",
     "en": "Magellanic Plover (Pluvianellus socialis)",
-    "fr": "Pluvianelle magellanique (Pluvianellus socialis)",
+    "fr": "Pluvianellidae (Pluvianellus socialis)",
     "es": "Pluvial magallánico (Pluvianellus socialis)",
     "ja": "マゼランチドリ（Pluvianellus socialis）",
     "ko": "마젤란물떼새 (Pluvianellus socialis)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Pluvianellus socialis (Q845621)",
       "locator": "Entity Q845621 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482087/vernacularNames",
+      "title": "GBIF vernacular names: Pluvianellus socialis",
+      "locator": "Vernacular names for taxon key 2482087",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pluvianellus socialis",
+        "locator": "GBIF 2482087 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q845621 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q845621 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q845621 alias fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q845621 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q845621 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

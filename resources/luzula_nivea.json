@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "luzula_nivea",
   "name": {
-    "zh": "Luzula nivea",
+    "zh": "雪白地杨梅（Luzula nivea）",
     "en": "Snow-white Wood-rush (Luzula nivea)",
-    "fr": "Luzule nivale (Luzula nivea)",
+    "fr": "luzule des neiges (Luzula nivea)",
     "es": "Luzula nivea",
     "ja": "Luzula nivea",
     "ko": "Luzula nivea"
@@ -69,10 +69,66 @@
       "title": "Wikidata: Luzula nivea (Q162447)",
       "locator": "Entity Q162447 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2700768/vernacularNames",
+      "title": "GBIF vernacular names: Luzula nivea",
+      "locator": "Vernacular names for taxon key 2700768",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Luzula nivea",
+        "locator": "GBIF 2700768 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q162447 alias zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

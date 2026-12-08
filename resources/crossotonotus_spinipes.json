@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "crossotonotus_spinipes",
   "name": {
-    "zh": "Crossotonotus spinipes",
+    "zh": "刺足刺缘蟹（Crossotonotus spinipes）",
     "en": "Crossotonotus spinipes",
     "fr": "Crossotonotus spinipes",
     "es": "Crossotonotus spinipes",
     "ja": "アシブトイトアシガニ（Crossotonotus spinipes）",
-    "ko": "Crossotonotus spinipes"
+    "ko": "털다발죽마게 (Crossotonotus spinipes)"
   },
   "category": "biological",
   "description": "Crossotonotus spinipes属于 Crossotonotidae，为海洋甲壳动物，在生态系统中属于消费者。文献与数据库记录其关联海岸潮间带、珊瑚礁等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -62,10 +62,73 @@
       "title": "World Register of Marine Species (WoRMS): Crossotonotus spinipes",
       "locator": "AphiaID 442176; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4473206",
+      "title": "Wikidata: Crossotonotus spinipes (Q4473206)",
+      "locator": "Entity Q4473206 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2221559/vernacularNames",
+      "title": "GBIF vernacular names: Crossotonotus spinipes",
+      "locator": "Vernacular names for taxon key 2221559",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Crossotonotus spinipes",
+        "locator": "GBIF 2221559 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4473206 label zh"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4473206 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

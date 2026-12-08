@@ -5,7 +5,7 @@
     "zh": "苍头燕雀（Fringilla coelebs）",
     "en": "Eurasian Chaffinch (Fringilla coelebs)",
     "fr": "Pinson des arbres (Fringilla coelebs)",
-    "es": "Fringilla coelebs",
+    "es": "Pinzón Vulgar (Fringilla coelebs)",
     "ja": "ズアオアトリ（Fringilla coelebs）",
     "ko": "푸른머리되새 (Fringilla coelebs)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Fringilla coelebs (Q25383)",
       "locator": "Entity Q25383 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2494422/vernacularNames",
+      "title": "GBIF vernacular names: Fringilla coelebs",
+      "locator": "Vernacular names for taxon key 2494422",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fringilla coelebs",
+        "locator": "GBIF 2494422 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25383 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25383 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25383 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25383 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q25383 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

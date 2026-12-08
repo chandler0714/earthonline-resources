@@ -3,7 +3,7 @@
   "id": "mytilus_californianus",
   "name": {
     "zh": "加州壳菜蛤（Mytilus californianus）",
-    "en": "California mussel (Mytilus californianus)",
+    "en": "Californian Mussel (Mytilus californianus)",
     "fr": "moule californienne (Mytilus californianus)",
     "es": "Mejillón de California (Mytilus californianus)",
     "ja": "カルフォルニアイガイ（Mytilus californianus）",
@@ -81,8 +81,8 @@
   "review": {
     "status": "catalog_checked",
     "catalog": {
-      "checked": "2026-12-08",
-      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
       "identity": {
         "source_ids": [
           "gbif"
@@ -103,7 +103,7 @@
           "source_ids": [
             "gbif_vernacular"
           ],
-          "locator": "GBIF vernacular eng preferred California mussel"
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
         },
         "fr": {
           "basis": "source_vernacular",

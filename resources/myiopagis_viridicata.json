@@ -5,7 +5,7 @@
     "zh": "绿伊拉鹟（Myiopagis viridicata）",
     "en": "Greenish elaenia (Myiopagis viridicata)",
     "fr": "Élénie verdâtre (Myiopagis viridicata)",
-    "es": "Elenia verdosa (Myiopagis viridicata)",
+    "es": "Elainia Verdosa (Myiopagis viridicata)",
     "ja": "ミドリキクイタダキモドキ（Myiopagis viridicata）",
     "ko": "Myiopagis viridicata"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Myiopagis viridicata (Q942878)",
       "locator": "Entity Q942878 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482947/vernacularNames",
+      "title": "GBIF vernacular names: Myiopagis viridicata",
+      "locator": "Vernacular names for taxon key 2482947",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Myiopagis viridicata",
+        "locator": "GBIF 2482947 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q942878 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q942878 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

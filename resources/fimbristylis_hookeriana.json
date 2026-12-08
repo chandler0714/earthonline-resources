@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "fimbristylis_hookeriana",
   "name": {
-    "zh": "Fimbristylis hookeriana",
-    "en": "Rocky fimbristylis (Fimbristylis hookeriana)",
+    "zh": "金色飘拂草（Fimbristylis hookeriana）",
+    "en": "Fimbristylis hookeriana",
     "fr": "Fimbristylis hookeriana",
     "es": "Fimbristylis hookeriana",
     "ja": "Fimbristylis hookeriana",
@@ -54,10 +54,62 @@
       "title": "GBIF Backbone Taxonomy: Fimbristylis hookeriana Boeckeler",
       "locator": "Taxon key 2708554 (Fimbristylis hookeriana); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q15238226",
+      "title": "Wikidata: Fimbristylis hookeriana (Q15238226)",
+      "locator": "Entity Q15238226 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis hookeriana",
+        "locator": "GBIF 2708554 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15238226 label zh-cn"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

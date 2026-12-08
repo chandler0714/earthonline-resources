@@ -4,9 +4,9 @@
   "name": {
     "zh": "普通蚯蚓（Lumbricus terrestris）",
     "en": "Common Earthworm (Lumbricus terrestris)",
-    "fr": "Lumbricus terrestris",
-    "es": "Lumbricus terrestris",
-    "ja": "Lumbricus terrestris",
+    "fr": "Lombric commun, Ver de terre commun (Lumbricus terrestris)",
+    "es": "Lombriz de tierra europea (Lumbricus terrestris)",
+    "ja": "オウシュウツリミミズ（Lumbricus terrestris）",
     "ko": "이슬지렁이 (Lumbricus terrestris)"
   },
   "category": "biological",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Lumbricus terrestris (Q30092)",
       "locator": "Entity Q30092 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/4410657/vernacularNames",
+      "title": "GBIF vernacular names: Lumbricus terrestris",
+      "locator": "Vernacular names for taxon key 4410657",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Lumbricus terrestris",
+        "locator": "GBIF 4410657 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q30092 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q30092 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

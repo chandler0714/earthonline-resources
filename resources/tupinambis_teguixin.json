@@ -5,7 +5,7 @@
     "zh": "金泰加蜥（Tupinambis teguixin）",
     "en": "Gold tegu (Tupinambis teguixin)",
     "fr": "Tégu commun (Tupinambis teguixin)",
-    "es": "Lobo pollero (Tupinambis teguixin)",
+    "es": "Tupinambis teguixin",
     "ja": "キタテグー（Tupinambis teguixin）",
     "ko": "Tupinambis teguixin"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Tupinambis teguixin (Q546279)",
       "locator": "Entity Q546279 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2471948/vernacularNames",
+      "title": "GBIF vernacular names: Tupinambis teguixin",
+      "locator": "Vernacular names for taxon key 2471948",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tupinambis teguixin",
+        "locator": "GBIF 2471948 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q546279 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q546279 label fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

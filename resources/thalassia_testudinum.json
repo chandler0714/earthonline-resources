@@ -4,8 +4,8 @@
   "name": {
     "zh": "龟裂泰来草（Thalassia testudinum）",
     "en": "Turtle-grass (Thalassia testudinum)",
-    "fr": "Thalassia testudinum",
-    "es": "Thalassia testudinum",
+    "fr": "Herbe à tortue (Thalassia testudinum)",
+    "es": "hierba de tortuga (Thalassia testudinum)",
     "ja": "タートルグラス（Thalassia testudinum）",
     "ko": "Thalassia testudinum"
   },
@@ -77,10 +77,70 @@
       "title": "Wikidata: Thalassia testudinum (Q3519445)",
       "locator": "Entity Q3519445 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5329591/vernacularNames",
+      "title": "GBIF vernacular names: Thalassia testudinum",
+      "locator": "Vernacular names for taxon key 5329591",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Thalassia testudinum",
+        "locator": "GBIF 5329591 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3519445 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3519445 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3519445 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

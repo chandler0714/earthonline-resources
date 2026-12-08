@@ -3,11 +3,11 @@
   "id": "macropus_dorsalis",
   "name": {
     "zh": "Macropus dorsalis",
-    "en": "Notamacropus dorsalis",
-    "fr": "Notamacropus dorsalis",
-    "es": "Notamacropus dorsalis",
-    "ja": "Macropus dorsalis",
-    "ko": "Macropus dorsalis"
+    "en": "Black-striped Wallaby (Macropus dorsalis)",
+    "fr": "Wallaby à raie noire (Macropus dorsalis)",
+    "es": "Macropus dorsalis",
+    "ja": "セスジワラビー（Macropus dorsalis）",
+    "ko": "등줄무늬왈라비 (Macropus dorsalis)"
   },
   "category": "biological",
   "description": "Macropus dorsalis属于 Macropodidae，为陆生哺乳动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,68 @@
       "title": "Wikidata: Macropus dorsalis (Q109262315)",
       "locator": "Entity Q109262315 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5219980/vernacularNames",
+      "title": "GBIF vernacular names: Macropus dorsalis",
+      "locator": "Vernacular names for taxon key 5219980",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Macropus dorsalis",
+        "locator": "GBIF 5219980 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Mammal Species of the World"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209156 alias fr"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209156 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q209156 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

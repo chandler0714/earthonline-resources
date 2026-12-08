@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "hemitheconyx_caudicinctus",
   "name": {
-    "zh": "非洲肥尾守宮（Hemitheconyx caudicinctus）",
+    "zh": "非洲肥尾守宫（Hemitheconyx caudicinctus）",
     "en": "African fat-tailed gecko (Hemitheconyx caudicinctus)",
     "fr": "Gecko à queue grasse africain (Hemitheconyx caudicinctus)",
     "es": "Geco africano de cola gorda (Hemitheconyx caudicinctus)",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Hemitheconyx caudicinctus (Q2087254)",
       "locator": "Entity Q2087254 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2445005/vernacularNames",
+      "title": "GBIF vernacular names: Hemitheconyx caudicinctus",
+      "locator": "Vernacular names for taxon key 2445005",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Hemitheconyx caudicinctus",
+        "locator": "GBIF 2445005 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2087254 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2087254 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2087254 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

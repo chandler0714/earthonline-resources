@@ -5,7 +5,7 @@
     "zh": "小麂（Muntiacus reevesi）",
     "en": "Reeves's muntjac (Muntiacus reevesi)",
     "fr": "Muntjac de Reeve (Muntiacus reevesi)",
-    "es": "Muntjac chino (Muntiacus reevesi)",
+    "es": "Muntíaco de Reeves (Muntiacus reevesi)",
     "ja": "キョン（Muntiacus reevesi）",
     "ko": "아기사슴 (Muntiacus reevesi)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Muntiacus reevesi (Q695973)",
       "locator": "Entity Q695973 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2440946/vernacularNames",
+      "title": "GBIF vernacular names: Muntiacus reevesi",
+      "locator": "Vernacular names for taxon key 2440946",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Muntiacus reevesi",
+        "locator": "GBIF 2440946 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695973 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695973 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695973 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695973 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q695973 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -5,7 +5,7 @@
     "zh": "路氏双髻鲨（Sphyrna lewini）",
     "en": "Scalloped hammerhead (Sphyrna lewini)",
     "fr": "Requin-marteau halicorne (Sphyrna lewini)",
-    "es": "Sphyrna lewini",
+    "es": "Cachona (Sphyrna lewini)",
     "ja": "アカシュモクザメ（Sphyrna lewini）",
     "ko": "홍살귀상어 (Sphyrna lewini)"
   },
@@ -77,10 +77,72 @@
       "title": "Wikidata: Sphyrna lewini (Q873701)",
       "locator": "Entity Q873701 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2418789/vernacularNames",
+      "title": "GBIF vernacular names: Sphyrna lewini",
+      "locator": "Vernacular names for taxon key 2418789",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sphyrna lewini",
+        "locator": "GBIF 2418789 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q873701 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q873701 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q873701 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q873701 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q873701 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

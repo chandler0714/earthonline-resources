@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "nothotsuga_longibracteata",
   "name": {
-    "zh": "Nothotsuga longibracteata",
+    "zh": "长苞铁杉（Nothotsuga longibracteata）",
     "en": "Bristlecone Hemlock (Nothotsuga longibracteata)",
     "fr": "Nothotsuga longibracteata",
-    "es": "Nothotsuga longibracteata",
+    "es": "Nothotsuga (Nothotsuga longibracteata)",
     "ja": "Nothotsuga longibracteata",
     "ko": "Nothotsuga longibracteata"
   },
@@ -69,10 +69,66 @@
       "title": "Wikidata: Nothotsuga longibracteata (Q63255706)",
       "locator": "Entity Q63255706 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2685693/vernacularNames",
+      "title": "GBIF vernacular names: Nothotsuga longibracteata",
+      "locator": "Vernacular names for taxon key 2685693",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Nothotsuga longibracteata",
+        "locator": "GBIF 2685693 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q135182 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q135182 label es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

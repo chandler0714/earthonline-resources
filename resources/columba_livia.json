@@ -5,7 +5,7 @@
     "zh": "原鸽（Columba livia）",
     "en": "Rock Dove (Columba livia)",
     "fr": "Pigeon biset (Columba livia)",
-    "es": "Columba livia",
+    "es": "Paloma Bravía (Columba livia)",
     "ja": "カワラバト（Columba livia）",
     "ko": "바위비둘기 (Columba livia)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Columba livia (Q42326)",
       "locator": "Entity Q42326 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2495414/vernacularNames",
+      "title": "GBIF vernacular names: Columba livia",
+      "locator": "Vernacular names for taxon key 2495414",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Columba livia",
+        "locator": "GBIF 2495414 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42326 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42326 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42326 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42326 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q42326 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "xanthocephalus_xanthocephalus",
   "name": {
-    "zh": "黃頭黑鸝（Xanthocephalus xanthocephalus）",
+    "zh": "黄头黑鹂（Xanthocephalus xanthocephalus）",
     "en": "Yellow-headed Blackbird (Xanthocephalus xanthocephalus)",
     "fr": "Carouge à tête jaune (Xanthocephalus xanthocephalus)",
     "es": "Yellow-headed Blackbird (Xanthocephalus xanthocephalus)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Xanthocephalus xanthocephalus (Q527750)",
       "locator": "Entity Q527750 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2484195/vernacularNames",
+      "title": "GBIF vernacular names: Xanthocephalus xanthocephalus",
+      "locator": "Vernacular names for taxon key 2484195",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Xanthocephalus xanthocephalus",
+        "locator": "GBIF 2484195 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527750 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527750 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527750 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Yanayacu Natural History Research Group"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q527750 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

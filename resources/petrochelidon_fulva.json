@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "petrochelidon_fulva",
   "name": {
-    "zh": "黃石燕（Petrochelidon fulva）",
+    "zh": "黄石燕（Petrochelidon fulva）",
     "en": "Cave Swallow (Petrochelidon fulva)",
     "fr": "Hirondelle à front brun (Petrochelidon fulva)",
     "es": "Golondrina pueblera (Petrochelidon fulva)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Petrochelidon fulva (Q1587890)",
       "locator": "Entity Q1587890 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2489166/vernacularNames",
+      "title": "GBIF vernacular names: Petrochelidon fulva",
+      "locator": "Vernacular names for taxon key 2489166",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Petrochelidon fulva",
+        "locator": "GBIF 2489166 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1587890 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1587890 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1587890 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1587890 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

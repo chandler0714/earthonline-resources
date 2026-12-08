@@ -5,7 +5,7 @@
     "zh": "暗冠蓝鸦（Cyanocitta stelleri）",
     "en": "Steller's Jay (Cyanocitta stelleri)",
     "fr": "Geai de Steller (Cyanocitta stelleri)",
-    "es": "Chara crestada (Cyanocitta stelleri)",
+    "es": "Chara Copetona (Cyanocitta stelleri)",
     "ja": "ステラーカケス（Cyanocitta stelleri）",
     "ko": "Cyanocitta stelleri"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Cyanocitta stelleri (Q838749)",
       "locator": "Entity Q838749 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2482598/vernacularNames",
+      "title": "GBIF vernacular names: Cyanocitta stelleri",
+      "locator": "Vernacular names for taxon key 2482598",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cyanocitta stelleri",
+        "locator": "GBIF 2482598 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838749 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838749 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838749 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q838749 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

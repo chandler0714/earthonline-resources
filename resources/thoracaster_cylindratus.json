@@ -3,7 +3,7 @@
   "id": "thoracaster_cylindratus",
   "name": {
     "zh": "Thoracaster cylindratus",
-    "en": "Thoracaster cylindratus",
+    "en": "Thoracaster cylindratus Sladen, 1883 (Thoracaster cylindratus)",
     "fr": "Thoracaster cylindratus",
     "es": "Thoracaster cylindratus",
     "ja": "Thoracaster cylindratus",
@@ -62,10 +62,62 @@
       "title": "World Register of Marine Species (WoRMS): Thoracaster cylindratus",
       "locator": "AphiaID 123947; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q3202378",
+      "title": "Wikidata: Thoracaster cylindratus (Q3202378)",
+      "locator": "Entity Q3202378 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Thoracaster cylindratus",
+        "locator": "GBIF 2269943 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q3202378 alias en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

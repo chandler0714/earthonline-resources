@@ -4,8 +4,8 @@
   "name": {
     "zh": "川蔓藻（Ruppia maritima）",
     "en": "Beaked Tasselweed (Ruppia maritima)",
-    "fr": "Ruppia maritima",
-    "es": "Ruppia maritima",
+    "fr": "ruppie maritime (Ruppia maritima)",
+    "es": "ocoshal de agua (Ruppia maritima)",
     "ja": "カワツルモ（Ruppia maritima）",
     "ko": "Ruppia maritima"
   },
@@ -77,10 +77,70 @@
       "title": "Wikidata: Ruppia maritima (Q164107)",
       "locator": "Entity Q164107 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2864004/vernacularNames",
+      "title": "GBIF vernacular names: Ruppia maritima",
+      "locator": "Vernacular names for taxon key 2864004",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Ruppia maritima",
+        "locator": "GBIF 2864004 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q164107 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Database of Vascular Plants of Canada (VASCAN)"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q164107 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

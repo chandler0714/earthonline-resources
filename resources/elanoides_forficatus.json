@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "elanoides_forficatus",
   "name": {
-    "zh": "燕尾鳶（Elanoides forficatus）",
+    "zh": "燕尾鸢（Elanoides forficatus）",
     "en": "Swallow-tailed Kite (Elanoides forficatus)",
     "fr": "Milan à queue fourchue (Elanoides forficatus)",
     "es": "Elanio tijereta (Elanoides forficatus)",
@@ -72,7 +72,62 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Elanoides forficatus",
+        "locator": "GBIF 2480461 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q430540 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q430540 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q430540 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q430540 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q430540 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q430540 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

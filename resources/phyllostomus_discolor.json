@@ -4,7 +4,7 @@
   "name": {
     "zh": "苍白矛吻蝠（Phyllostomus discolor）",
     "en": "Pale spear-nosed bat (Phyllostomus discolor)",
-    "fr": "Phyllostome des fleurs (Phyllostomus discolor)",
+    "fr": "Phyllostomus discolor",
     "es": "Murciélago zorro nectarívoro (Phyllostomus discolor)",
     "ja": "ウスイロオオヘラコウモリ（Phyllostomus discolor）",
     "ko": "엷은색창코박쥐 (Phyllostomus discolor)"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Phyllostomus discolor (Q919087)",
       "locator": "Entity Q919087 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2433280/vernacularNames",
+      "title": "GBIF vernacular names: Phyllostomus discolor",
+      "locator": "Vernacular names for taxon key 2433280",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phyllostomus discolor",
+        "locator": "GBIF 2433280 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q919087 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q919087 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

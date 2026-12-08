@@ -5,7 +5,7 @@
     "zh": "大斑啄木鸟（Dendrocopos major）",
     "en": "Great Spotted Woodpecker (Dendrocopos major)",
     "fr": "Pic épeiche (Dendrocopos major)",
-    "es": "Dendrocopos major",
+    "es": "Pico Picapinos (Dendrocopos major)",
     "ja": "アカゲラ（Dendrocopos major）",
     "ko": "오색딱따구리 (Dendrocopos major)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Dendrocopos major (Q26209)",
       "locator": "Entity Q26209 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2477968/vernacularNames",
+      "title": "GBIF vernacular names: Dendrocopos major",
+      "locator": "Vernacular names for taxon key 2477968",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dendrocopos major",
+        "locator": "GBIF 2477968 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26209 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26209 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26209 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: EUNIS Biodiversity Database"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26209 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q26209 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

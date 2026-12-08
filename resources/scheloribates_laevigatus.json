@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "scheloribates_laevigatus",
   "name": {
-    "zh": "扁捲翼蟎（Scheloribates laevigatus）",
+    "zh": "扁卷翼螨（Scheloribates laevigatus）",
     "en": "Scheloribates laevigatus",
     "fr": "Scheloribates laevigatus",
     "es": "Scheloribates laevigatus",
@@ -54,10 +54,64 @@
       "title": "GBIF Backbone Taxonomy: Scheloribates laevigatus (Koch, 1835)",
       "locator": "Taxon key 2190295 (Scheloribates laevigatus); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Arachnida > Sarcoptiformes > Scheloribatidae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q6474278",
+      "title": "Wikidata: Scheloribates laevigatus (Q6474278)",
+      "locator": "Entity Q6474278 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Scheloribates laevigatus",
+        "locator": "GBIF 2190295 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q6474278 label zh"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q6474278 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

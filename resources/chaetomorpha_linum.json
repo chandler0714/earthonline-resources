@@ -4,10 +4,10 @@
   "name": {
     "zh": "线形硬毛藻（Chaetomorpha linum）",
     "en": "Sea Hair (Chaetomorpha linum)",
-    "fr": "Chaetomorpha linum",
+    "fr": "Crinière flottante (Chaetomorpha linum)",
     "es": "Chaetomorpha linum",
     "ja": "Chaetomorpha linum",
-    "ko": "Chaetomorpha linum"
+    "ko": "실염주말 (Chaetomorpha linum)"
   },
   "category": "biological",
   "description": "线形硬毛藻（Chaetomorpha linum）属于 Cladophoraceae，为海洋大型绿藻，在生态系统中属于初级生产者。文献记录其可能出现于海岸潮间带等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -77,10 +77,68 @@
       "title": "Wikidata: Chaetomorpha linum (Q2947555)",
       "locator": "Entity Q2947555 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2644592/vernacularNames",
+      "title": "GBIF vernacular names: Chaetomorpha linum",
+      "locator": "Vernacular names for taxon key 2644592",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Chaetomorpha linum",
+        "locator": "GBIF 2644592 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2947555 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Martha's Vineyard species checklist"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

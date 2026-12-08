@@ -5,9 +5,9 @@
     "zh": "条斑赤蜻（Sympetrum striolatum）",
     "en": "Common darter (Sympetrum striolatum)",
     "fr": "Sympétrum strié (Sympetrum striolatum)",
-    "es": "Sympetrum striolatum",
+    "es": "Libélula Flecha Roja (Sympetrum striolatum)",
     "ja": "タイリクアカネ（Sympetrum striolatum）",
-    "ko": "Sympetrum striolatum"
+    "ko": "대륙좀잠자리 (Sympetrum striolatum)"
   },
   "category": "biological",
   "description": "条斑赤蜻（Sympetrum striolatum）属于 Libellulidae，为有翅飞行昆虫，在生态系统中属于消费者。文献记录其可能出现于湿地、湖泊与池塘等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,72 @@
       "title": "Wikidata: Sympetrum striolatum (Q1548239)",
       "locator": "Entity Q1548239 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/1428345/vernacularNames",
+      "title": "GBIF vernacular names: Sympetrum striolatum",
+      "locator": "Vernacular names for taxon key 1428345",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Sympetrum striolatum",
+        "locator": "GBIF 1428345 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1548239 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1548239 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1548239 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -4,8 +4,8 @@
   "name": {
     "zh": "Palmaria palmata",
     "en": "Dulse (Palmaria palmata)",
-    "fr": "Palmaria palmata",
-    "es": "Palmaria palmata",
+    "fr": "Dulse (Palmaria palmata)",
+    "es": "Dulse (Palmaria palmata)",
     "ja": "ダルス（Palmaria palmata）",
     "ko": "덜스 (Palmaria palmata)"
   },
@@ -77,10 +77,70 @@
       "title": "Wikidata: Palmaria palmata (Q864648)",
       "locator": "Entity Q864648 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/7843860/vernacularNames",
+      "title": "GBIF vernacular names: Palmaria palmata",
+      "locator": "Vernacular names for taxon key 7843860",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Palmaria palmata",
+        "locator": "GBIF 7843860 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q864648 alias fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q864648 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q864648 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q864648 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

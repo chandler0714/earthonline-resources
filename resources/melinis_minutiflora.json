@@ -3,7 +3,7 @@
   "id": "melinis_minutiflora",
   "name": {
     "zh": "糖蜜草（Melinis minutiflora）",
-    "en": "Molasses grass, Brazilian stinkgrass, Brazilian stink grass, Efwatakala grass, Honey grass, Stink grass, Stinkgrass, Wynne grass (Melinis minutiflora)",
+    "en": "Dordura Grass (Melinis minutiflora)",
     "fr": "Mélinis, Herbe collante (Melinis minutiflora)",
     "es": "Pasto de gordura (Melinis minutiflora)",
     "ja": "モラセスグラス（Melinis minutiflora）",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Melinis minutiflora (Q6812536)",
       "locator": "Entity Q6812536 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2702503/vernacularNames",
+      "title": "GBIF vernacular names: Melinis minutiflora",
+      "locator": "Vernacular names for taxon key 2702503",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Melinis minutiflora",
+        "locator": "GBIF 2702503 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q6812536 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Catalogue of Life"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Germplasm Resources Information Network (GRIN) Taxonomy"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

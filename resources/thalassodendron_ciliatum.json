@@ -3,8 +3,8 @@
   "id": "thalassodendron_ciliatum",
   "name": {
     "zh": "全楔草（Thalassodendron ciliatum）",
-    "en": "Thalassodendron ciliatum",
-    "fr": "Thalassodendron ciliatum",
+    "en": "Species code: Tc (Thalassodendron ciliatum)",
+    "fr": "Herbe-éventail (Thalassodendron ciliatum)",
     "es": "Thalassodendron ciliatum",
     "ja": "Thalassodendron ciliatum",
     "ko": "Thalassodendron ciliatum"
@@ -77,10 +77,66 @@
       "title": "Wikidata: Thalassodendron ciliatum (Q15301624)",
       "locator": "Entity Q15301624 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5328510/vernacularNames",
+      "title": "GBIF vernacular names: Thalassodendron ciliatum",
+      "locator": "Vernacular names for taxon key 5328510",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Thalassodendron ciliatum",
+        "locator": "GBIF 5328510 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15301624 label zh"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

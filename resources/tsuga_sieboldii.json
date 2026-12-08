@@ -5,7 +5,7 @@
     "zh": "日本铁杉（Tsuga sieboldii）",
     "en": "Southern Japanese Hemlock (Tsuga sieboldii)",
     "fr": "Pruche de Siebold (Tsuga sieboldii)",
-    "es": "Tsuga sieboldii",
+    "es": "Tsuga del sur de Japon (Tsuga sieboldii)",
     "ja": "ツガ（Tsuga sieboldii）",
     "ko": "솔송나무 (Tsuga sieboldii)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Tsuga sieboldii (Q1145589)",
       "locator": "Entity Q1145589 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2687220/vernacularNames",
+      "title": "GBIF vernacular names: Tsuga sieboldii",
+      "locator": "Vernacular names for taxon key 2687220",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Tsuga sieboldii",
+        "locator": "GBIF 2687220 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1145589 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1145589 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1145589 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1145589 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

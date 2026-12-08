@@ -5,7 +5,7 @@
     "zh": "黑眉信天翁（Thalassarche melanophris）",
     "en": "Black-browed Albatross (Thalassarche melanophris)",
     "fr": "Albatros à sourcils noirs (Thalassarche melanophris)",
-    "es": "Thalassarche melanophrys (Thalassarche melanophris)",
+    "es": "\"Albatros Ojeroso, Albatros Ceja Negra\" (Thalassarche melanophris)",
     "ja": "マユグロアホウドリ（Thalassarche melanophris）",
     "ko": "검은눈썹알바트로스 (Thalassarche melanophris)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Thalassarche melanophris (Q602598)",
       "locator": "Entity Q602598 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481410/vernacularNames",
+      "title": "GBIF vernacular names: Thalassarche melanophris",
+      "locator": "Vernacular names for taxon key 2481410",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Thalassarche melanophris",
+        "locator": "GBIF 2481410 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q602598 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q602598 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q602598 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q602598 label ja"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

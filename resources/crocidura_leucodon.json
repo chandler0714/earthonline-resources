@@ -4,7 +4,7 @@
   "name": {
     "zh": "白齿麝鼩（Crocidura leucodon）",
     "en": "Bicolored Shrew (Crocidura leucodon)",
-    "fr": "Crocidure leucode (Crocidura leucodon)",
+    "fr": "musaraigne (Crocidura leucodon)",
     "es": "Musaraña Bicolor (Crocidura leucodon)",
     "ja": "シロハラジネズミ（Crocidura leucodon）",
     "ko": "이색땃쥐 (Crocidura leucodon)"
@@ -69,10 +69,72 @@
       "title": "Wikidata: Crocidura leucodon (Q626921)",
       "locator": "Entity Q626921 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2435723/vernacularNames",
+      "title": "GBIF vernacular names: Crocidura leucodon",
+      "locator": "Vernacular names for taxon key 2435723",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Crocidura leucodon",
+        "locator": "GBIF 2435723 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q626921 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q626921 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Belgian Species List"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q626921 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

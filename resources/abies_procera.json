@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "abies_procera",
   "name": {
-    "zh": "壯麗冷杉（Abies procera）",
+    "zh": "壮丽冷杉（Abies procera）",
     "en": "Noble Fir (Abies procera)",
-    "fr": "Sapin noble (Abies procera)",
-    "es": "Abeto noble (Abies procera)",
+    "fr": "Sapin élevé (Abies procera)",
+    "es": "Abeto azul de Oregon (Abies procera)",
     "ja": "ノーブルモミ（Abies procera）",
     "ko": "Abies procera"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Abies procera (Q1283223)",
       "locator": "Entity Q1283223 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2685308/vernacularNames",
+      "title": "GBIF vernacular names: Abies procera",
+      "locator": "Vernacular names for taxon key 2685308",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Abies procera",
+        "locator": "GBIF 2685308 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: United Kingdom Species Inventory (UKSI)"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: TAXREF"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1283223 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1283223 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

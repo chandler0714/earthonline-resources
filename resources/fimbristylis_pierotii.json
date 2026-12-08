@@ -2,8 +2,8 @@
   "schema_version": "1.0",
   "id": "fimbristylis_pierotii",
   "name": {
-    "zh": "Fimbristylis pierotii",
-    "en": "Field flat fimbristylis (Fimbristylis pierotii)",
+    "zh": "东南飘拂草（Fimbristylis pierotii）",
+    "en": "Fimbristylis pierotii",
     "fr": "Fimbristylis pierotii",
     "es": "Fimbristylis pierotii",
     "ja": "ノハラテンツキ（Fimbristylis pierotii）",
@@ -54,10 +54,73 @@
       "title": "GBIF Backbone Taxonomy: Fimbristylis pierotii Miq.",
       "locator": "Taxon key 2709084 (Fimbristylis pierotii); rank SPECIES, status ACCEPTED; classification: Plantae > Tracheophyta > Liliopsida > Poales > Cyperaceae.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q10869730",
+      "title": "Wikidata: Fimbristylis pierotii (Q10869730)",
+      "locator": "Entity Q10869730 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2709084/vernacularNames",
+      "title": "GBIF vernacular names: Fimbristylis pierotii",
+      "locator": "Vernacular names for taxon key 2709084",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Fimbristylis pierotii",
+        "locator": "GBIF 2709084 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q10869730 label zh-cn"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: GreenList ver. 2.02rc"
+        },
+        "ko": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular kor source: Catalogue of Life"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

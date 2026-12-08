@@ -5,7 +5,7 @@
     "zh": "迷迭香（Salvia rosmarinus）",
     "en": "Rosemary (Salvia rosmarinus)",
     "fr": "Romarin (Salvia rosmarinus)",
-    "es": "Salvia rosmarinus",
+    "es": "romareda (Salvia rosmarinus)",
     "ja": "ローズマリー（Salvia rosmarinus）",
     "ko": "로즈메리 (Salvia rosmarinus)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Salvia rosmarinus (Q102240169)",
       "locator": "Entity Q102240169 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10902460/vernacularNames",
+      "title": "GBIF vernacular names: Salvia rosmarinus",
+      "locator": "Vernacular names for taxon key 10902460",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Salvia rosmarinus",
+        "locator": "GBIF 10902460 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q102240169 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q102240169 label fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q102240169 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q102240169 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q102240169 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

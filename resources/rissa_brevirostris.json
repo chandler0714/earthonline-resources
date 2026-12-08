@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "rissa_brevirostris",
   "name": {
-    "zh": "紅腳三趾鷗（Rissa brevirostris）",
+    "zh": "红脚三趾鸥（Rissa brevirostris）",
     "en": "Red-legged Kittiwake (Rissa brevirostris)",
-    "fr": "Mouette des brumes (Rissa brevirostris)",
-    "es": "Gaviota piquicorta (Rissa brevirostris)",
+    "fr": "Mouette à pattes rouges (Rissa brevirostris)",
+    "es": "Gaviota de patas rojas (Rissa brevirostris)",
     "ja": "アカアシミツユビカモメ（Rissa brevirostris）",
     "ko": "Rissa brevirostris"
   },
@@ -72,7 +72,60 @@
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Rissa brevirostris",
+        "locator": "GBIF 2481204 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1274310 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1274310 label en"
+        },
+        "fr": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1274310 alias fr"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1274310 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1274310 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

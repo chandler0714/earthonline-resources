@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "phytoseiulus_persimilis",
   "name": {
-    "zh": "小植綏蟎屬（Phytoseiulus persimilis）",
+    "zh": "智利小植绥螨（Phytoseiulus persimilis）",
     "en": "Mite (Phytoseiulus persimilis)",
     "fr": "Phytoseiulus persimilis",
     "es": "Phytoseiulus persimilis",
-    "ja": "Phytoseiulus persimilis",
-    "ko": "Phytoseiulus persimilis"
+    "ja": "チリカブリダニ（Phytoseiulus persimilis）",
+    "ko": "칠레이리응애 (Phytoseiulus persimilis)"
   },
   "category": "biological",
   "description": "小植綏蟎屬（Phytoseiulus persimilis）属于 Phytoseiidae，为陆生或淡水无脊椎动物，在生态系统中属于消费者。文献与数据库记录其关联温带森林、草原、灌丛等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,68 @@
       "title": "Wikidata: Phytoseiulus persimilis (Q2700913)",
       "locator": "Entity Q2700913 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2186348/vernacularNames",
+      "title": "GBIF vernacular names: Phytoseiulus persimilis",
+      "locator": "Vernacular names for taxon key 2186348",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Phytoseiulus persimilis",
+        "locator": "GBIF 2186348 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q9059274 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: Global Register of Introduced and Invasive Species - Hawaii, United States (ver.2.0, 2022)"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q9059274 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q9059274 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,9 +2,9 @@
   "schema_version": "1.0",
   "id": "pandalus_latirostris",
   "name": {
-    "zh": "Pandalus latirostris",
-    "en": "Hokkai shrimp (Pandalus latirostris)",
-    "fr": "Crevette hokkai (Pandalus latirostris)",
+    "zh": "北海海老（Pandalus latirostris）",
+    "en": "Pandalus latirostris",
+    "fr": "Pandalus latirostris",
     "es": "Camarón de Hokkai (Pandalus latirostris)",
     "ja": "ホッカイエビ（Pandalus latirostris）",
     "ko": "줄무늬도화새우 (Pandalus latirostris)"
@@ -62,10 +62,75 @@
       "title": "World Register of Marine Species (WoRMS): Pandalus latirostris",
       "locator": "AphiaID 107650; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q4046383",
+      "title": "Wikidata: Pandalus latirostris (Q4046383)",
+      "locator": "Entity Q4046383 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2222364/vernacularNames",
+      "title": "GBIF vernacular names: Pandalus latirostris",
+      "locator": "Vernacular names for taxon key 2222364",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pandalus latirostris",
+        "locator": "GBIF 2222364 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4046383 label zh"
+        },
+        "en": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced en common name; display accepted scientific name"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4046383 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q4046383 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

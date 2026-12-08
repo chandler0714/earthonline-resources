@@ -2,10 +2,10 @@
   "schema_version": "1.0",
   "id": "geothlypis_poliocephala",
   "name": {
-    "zh": "灰頂黃喉地鶯（Geothlypis poliocephala）",
+    "zh": "灰顶黄喉地莺（Geothlypis poliocephala）",
     "en": "Grey-crowned Yellowthroat (Geothlypis poliocephala)",
     "fr": "Paruline à calotte grise (Geothlypis poliocephala)",
-    "es": "Mascarita pico grueso (Geothlypis poliocephala)",
+    "es": "Mascarita coronigrís (Geothlypis poliocephala)",
     "ja": "ハシブトアメリカムシクイ（Geothlypis poliocephala）",
     "ko": "Geothlypis poliocephala"
   },
@@ -69,10 +69,70 @@
       "title": "Wikidata: Geothlypis poliocephala (Q1585627)",
       "locator": "Entity Q1585627 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2489655/vernacularNames",
+      "title": "GBIF vernacular names: Geothlypis poliocephala",
+      "locator": "Vernacular names for taxon key 2489655",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Geothlypis poliocephala",
+        "locator": "GBIF 2489655 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1585627 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1585627 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Integrated Taxonomic Information System (ITIS)"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1585627 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

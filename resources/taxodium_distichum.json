@@ -3,9 +3,9 @@
   "id": "taxodium_distichum",
   "name": {
     "zh": "落羽杉（Taxodium distichum）",
-    "en": "Bald cypress, Swamp cypress, White cypress, Tidewater red cypress, Gulf cypress, Red cypress (Taxodium distichum)",
-    "fr": "Cypres chauve (Taxodium distichum)",
-    "es": "Taxodium distichum",
+    "en": "Bald Cypress (Taxodium distichum)",
+    "fr": "Cyprès chauve (Taxodium distichum)",
+    "es": "Ciprés calvo (Taxodium distichum)",
     "ja": "ラクウショウ（Taxodium distichum）",
     "ko": "낙우송 (Taxodium distichum)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Taxodium distichum (Q148950)",
       "locator": "Entity Q148950 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2684191/vernacularNames",
+      "title": "GBIF vernacular names: Taxodium distichum",
+      "locator": "Vernacular names for taxon key 2684191",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Taxodium distichum",
+        "locator": "GBIF 2684191 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q148950 label zh-hans"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: IUCN Red List Vascular Plants (2018, metropolitan France) - IUCN Liste Rouge de la Flore Vasculaire (2018, métropolitaine France)"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q148950 alias es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q148950 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q148950 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

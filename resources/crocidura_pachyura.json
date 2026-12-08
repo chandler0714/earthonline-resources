@@ -5,7 +5,7 @@
     "zh": "Crocidura pachyura",
     "en": "North African White-toothed Shrew (Crocidura pachyura)",
     "fr": "Crocidure méditerranéenne (Crocidura pachyura)",
-    "es": "Crocidura ichnusae (Crocidura pachyura)",
+    "es": "Crocidura pachyura",
     "ja": "イクヌーサジネズミ（Crocidura pachyura）",
     "ko": "북아프리카땃쥐 (Crocidura pachyura)"
   },
@@ -69,10 +69,68 @@
       "title": "Wikidata: Crocidura pachyura (Q1765793)",
       "locator": "Entity Q1765793 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5787823/vernacularNames",
+      "title": "GBIF vernacular names: Crocidura pachyura",
+      "locator": "Vernacular names for taxon key 5787823",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Crocidura pachyura",
+        "locator": "GBIF 5787823 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1765793 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1765793 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

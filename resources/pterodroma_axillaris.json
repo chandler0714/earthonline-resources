@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "pterodroma_axillaris",
   "name": {
-    "zh": "新西蘭圓尾鸌（Pterodroma axillaris）",
+    "zh": "新西兰圆尾鹱（Pterodroma axillaris）",
     "en": "Chatham Petrel (Pterodroma axillaris)",
     "fr": "Pétrel des Chatham (Pterodroma axillaris)",
     "es": "Petrel de las Chatham (Pterodroma axillaris)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Pterodroma axillaris (Q860375)",
       "locator": "Entity Q860375 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2481447/vernacularNames",
+      "title": "GBIF vernacular names: Pterodroma axillaris",
+      "locator": "Vernacular names for taxon key 2481447",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Pterodroma axillaris",
+        "locator": "GBIF 2481447 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q860375 label zh"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q860375 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q860375 label fr"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q860375 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

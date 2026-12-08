@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "dryophytes_cinereus",
   "name": {
-    "zh": "美国绿树蛙（Dryophytes cinereus）",
+    "zh": "美国绿雨蛙（Dryophytes cinereus）",
     "en": "American green tree frog (Dryophytes cinereus)",
-    "fr": "Hyla cinerea (Dryophytes cinereus)",
-    "es": "Hyla cinerea (Dryophytes cinereus)",
+    "fr": "Rainette d'Amérique du Nord (Dryophytes cinereus)",
+    "es": "Rana arbórea verde (Dryophytes cinereus)",
     "ja": "アメリカアマガエル（Dryophytes cinereus）",
-    "ko": "미국청개구리 (Dryophytes cinereus)"
+    "ko": "Dryophytes cinereus"
   },
   "category": "biological",
   "description": "美国绿树蛙（Dryophytes cinereus）属于 Hylidae，为两栖动物，在生态系统中属于消费者。文献与数据库记录其关联湿地、温带森林、湖泊与池塘等生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Dryophytes cinereus (Q1640189)",
       "locator": "Entity Q1640189 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/10810025/vernacularNames",
+      "title": "GBIF vernacular names: Dryophytes cinereus",
+      "locator": "Vernacular names for taxon key 10810025",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Dryophytes cinereus",
+        "locator": "GBIF 10810025 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular jpn source: Catalogue of Life"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

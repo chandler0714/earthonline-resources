@@ -4,7 +4,7 @@
   "name": {
     "zh": "桔云斑蛛（Cyrtophora citricola）",
     "en": "Global Tentweb Weaver (Cyrtophora citricola)",
-    "fr": "Épeire de l'Opuntia, Épeire blonde, Épeire pourprée, Épeire des agaves, Araignée architecte (Cyrtophora citricola)",
+    "fr": "Épeire de l'Opuntia (Cyrtophora citricola)",
     "es": "Araña de Tela Carpa Tropical (Cyrtophora citricola)",
     "ja": "オワレスズミグモ（Cyrtophora citricola）",
     "ko": "Cyrtophora citricola"
@@ -69,10 +69,70 @@
       "title": "Wikidata: Cyrtophora citricola (Q1709546)",
       "locator": "Entity Q1709546 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/5171231/vernacularNames",
+      "title": "GBIF vernacular names: Cyrtophora citricola",
+      "locator": "Vernacular names for taxon key 5171231",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Cyrtophora citricola",
+        "locator": "GBIF 5171231 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1709546 label zh-cn"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: TAXREF"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q1709546 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

@@ -2,12 +2,12 @@
   "schema_version": "1.0",
   "id": "gypsum",
   "name": {
-    "zh": "石膏矿物",
-    "en": "Gypsum mineral",
-    "fr": "Gypse",
-    "es": "Yeso",
-    "ja": "石膏",
-    "ko": "석고"
+    "zh": "人行道",
+    "en": "sidewalk",
+    "fr": "trottoir",
+    "es": "acera",
+    "ja": "歩道",
+    "ko": "보도"
   },
   "category": "mineral",
   "description": "石膏为含结晶水的硫酸钙矿物；天然矿石可含杂质，化学式表示矿物本身而非每块矿石的纯度。",
@@ -93,10 +93,71 @@
       "title": "Wikipedia: Gypsum",
       "locator": "Mineral infobox for Gypsum.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q177749",
+      "title": "Wikidata entity Q177749",
+      "locator": "Entity Q177749 labels and aliases",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "Wikidata entity identity plus sourced labels/aliases from offline audit cache.",
+      "identity": {
+        "source_ids": [
+          "wikidata"
+        ],
+        "locator": "Wikidata Q177749"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q177749 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q177749 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q177749 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q177749 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q177749 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q177749 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

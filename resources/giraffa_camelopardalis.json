@@ -5,7 +5,7 @@
     "zh": "努比亚长颈鹿（Giraffa camelopardalis）",
     "en": "Northern giraffe (Giraffa camelopardalis)",
     "fr": "Girafe du Nord (Giraffa camelopardalis)",
-    "es": "Giraffa camelopardalis",
+    "es": "Jirafa (Giraffa camelopardalis)",
     "ja": "キタキリン（Giraffa camelopardalis）",
     "ko": "기린 (Giraffa camelopardalis)"
   },
@@ -69,10 +69,72 @@
       "title": "Wikidata: Giraffa camelopardalis (Q15083)",
       "locator": "Entity Q15083 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2441205/vernacularNames",
+      "title": "GBIF vernacular names: Giraffa camelopardalis",
+      "locator": "Vernacular names for taxon key 2441205",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Giraffa camelopardalis",
+        "locator": "GBIF 2441205 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15083 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15083 label en"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: Catalogue of Life"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Catalogue of Life"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15083 label ja"
+        },
+        "ko": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q15083 label ko"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

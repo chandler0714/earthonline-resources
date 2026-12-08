@@ -2,7 +2,7 @@
   "schema_version": "1.0",
   "id": "chloroceryle_amazona",
   "name": {
-    "zh": "亞馬遜魚狗（Chloroceryle amazona）",
+    "zh": "亚马逊鱼狗（Chloroceryle amazona）",
     "en": "Amazon Kingfisher (Chloroceryle amazona)",
     "fr": "Martin-pêcheur d'Amazonie (Chloroceryle amazona)",
     "es": "Martín pescador amazónico (Chloroceryle amazona)",
@@ -69,10 +69,70 @@
       "title": "Wikidata: Chloroceryle amazona (Q456421)",
       "locator": "Entity Q456421 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2475482/vernacularNames",
+      "title": "GBIF vernacular names: Chloroceryle amazona",
+      "locator": "Vernacular names for taxon key 2475482",
+      "accessed": "2026-12-08"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Chloroceryle amazona",
+        "locator": "GBIF 2475482 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular zho source: Catalogue of Life"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q456421 label en"
+        },
+        "fr": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q456421 label fr"
+        },
+        "es": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q456421 label es"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q456421 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

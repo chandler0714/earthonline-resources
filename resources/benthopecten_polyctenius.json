@@ -3,7 +3,7 @@
   "id": "benthopecten_polyctenius",
   "name": {
     "zh": "Benthopecten polyctenius",
-    "en": "Benthopecten polyctenius",
+    "en": "Benthopecten polyctenius Fisher, 1913 (Benthopecten polyctenius)",
     "fr": "Benthopecten polyctenius",
     "es": "Benthopecten polyctenius",
     "ja": "Benthopecten polyctenius",
@@ -62,10 +62,62 @@
       "title": "World Register of Marine Species (WoRMS): Benthopecten polyctenius",
       "locator": "AphiaID 380762; marine flag isMarine=1, isBrackish=0, status=accepted.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q2461327",
+      "title": "Wikidata: Benthopecten polyctenius (Q2461327)",
+      "locator": "Entity Q2461327 labels and aliases for multilingual taxon names.",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Benthopecten polyctenius",
+        "locator": "GBIF 2269666 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q2461327 alias en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced es common name; display accepted scientific name"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",

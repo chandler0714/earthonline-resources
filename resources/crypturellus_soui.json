@@ -4,7 +4,7 @@
   "name": {
     "zh": "小穴䳍（Crypturellus soui）",
     "en": "Little Tinamou (Crypturellus soui)",
-    "fr": "Tinamou soui (Crypturellus soui)",
+    "fr": "Crypturellus soui",
     "es": "Tinamú Chico (Crypturellus soui)",
     "ja": "コシギダチョウ（Crypturellus soui）",
     "ko": "Crypturellus soui"
@@ -69,10 +69,68 @@
       "title": "Wikidata: Crypturellus soui (Q609761)",
       "locator": "Entity Q609761 labels and sitelinks for multilingual taxon names.",
       "accessed": "2026-11-29"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/2477507/vernacularNames",
+      "title": "GBIF vernacular names: Crypturellus soui",
+      "locator": "Vernacular names for taxon key 2477507",
+      "accessed": "2026-12-09"
     }
   ],
   "review": {
-    "status": "unreviewed"
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-09",
+      "method": "GBIF accepted identity plus sourced Wikidata/GBIF vernacular names from offline audit cache; hyphen/spelling variants aligned to GBIF canonical where needed.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Crypturellus soui",
+        "locator": "GBIF 2477507 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q609761 label zh-hans"
+        },
+        "en": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q609761 label en"
+        },
+        "fr": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced fr common name; display accepted scientific name"
+        },
+        "es": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular spa source: Lista Roja de las Aves de Ecuador"
+        },
+        "ja": {
+          "basis": "source_label",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q609761 label ja"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
   },
   "provenance": {
     "license": "CC0-1.0",
