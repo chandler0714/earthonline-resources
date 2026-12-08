@@ -1,0 +1,137 @@
+{
+  "schema_version": "1.0",
+  "id": "nicrophorus_americanus",
+  "name": {
+    "zh": "Nicrophorus americanus",
+    "en": "American Burying Beetle (Nicrophorus americanus)",
+    "fr": "Nécrophore d'Amérique (Nicrophorus americanus)",
+    "es": "Escarabajo carroñero (Nicrophorus americanus)",
+    "ja": "Nicrophorus americanus",
+    "ko": "Nicrophorus americanus"
+  },
+  "category": "biological",
+  "description": "Nicrophorus americanus（Nicrophorus americanus）属于 Staphylinidae，为陆生昆虫，在生态系统中属于分解者。文献与数据库记录其关联相关生境；具体生态关系与现场观察须经独立核实并遵守所在地规范。",
+  "descriptions": {
+    "en": "American Burying Beetle (Nicrophorus americanus) is a terrestrial insect species in family Staphylinidae and functions as a decomposer. Reference records associate this taxon with listed habitats; local occurrence and ecological links require independent verification.",
+    "fr": "Nécrophore d'Amérique (Nicrophorus americanus) est une espèce de la famille Staphylinidae, jouant un rôle de décomposeur. Les données de référence doivent être vérifiées indépendamment.",
+    "es": "Escarabajo carroñero (Nicrophorus americanus) es una especie de la familia Staphylinidae que actúa como descomponedor. Su presencia local requiere verificación independiente.",
+    "ja": "Nicrophorus americanus（Nicrophorus americanus）は Staphylinidae に属し、生態系では分解者として位置づけられる。現地の分布や生態関係は個別に確認する必要がある。",
+    "ko": "Nicrophorus americanus (Nicrophorus americanus)는 Staphylinidae에 속하며 생태계에서 분해자 역할을 한다. 현지 분포와 생태적 관계는 별도의 검증이 필요하다."
+  },
+  "appearance": {
+    "phase": "solid",
+    "description": "陆生节肢动物；野外辨认需结合体型、体色斑纹与翅或附肢特征。（分类归属：Animalia > Arthropoda > Insecta > Coleoptera > Staphylinidae）。"
+  },
+  "properties": [],
+  "formation": "生物繁殖与种群动态依类群与生境而异；条目级生态参数须经独立证据核实。",
+  "storage": "本条目用于原地观察记录；保存观测日期、地点、生境类型与物种辨认依据，个体保留在原处。",
+  "applications": [
+    "识别相关生境中的分解者（Nicrophorus americanus）",
+    "记录 Nicrophorus americanus 与其所在生态系统的基础生物名录关联"
+  ],
+  "acquisition": [
+    {
+      "kind": "observation",
+      "operation": "other",
+      "description": "在许可进入的对应生境中，保持适当距离原地观察并记录 Nicrophorus americanus 的形态特征与生境背景。",
+      "conditions": [
+        "已核实观测对象属于 Nicrophorus americanus（Staphylinidae），并遵守当地进入与野生动植物保护规定。",
+        "保持安全观察距离，不采摘、惊扰或带离自然生境中的个体。"
+      ],
+      "inputs": [],
+      "equipment": [
+        "相机"
+      ],
+      "source_ids": [
+        "gbif",
+        "wikipedia_en"
+      ]
+    }
+  ],
+  "sources": [
+    {
+      "id": "gbif",
+      "url": "https://www.gbif.org/species/1038971",
+      "title": "GBIF Backbone Taxonomy: Nicrophorus americanus",
+      "locator": "Taxon key 1038971 (Nicrophorus americanus); rank SPECIES, status ACCEPTED; classification: Animalia > Arthropoda > Insecta > Coleoptera > Staphylinidae.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikipedia_en",
+      "url": "https://en.wikipedia.org/wiki/American_burying_beetle",
+      "title": "Wikipedia: American Burying Beetle",
+      "locator": "Summary and taxobox for taxon Nicrophorus americanus.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "wikidata",
+      "url": "https://www.wikidata.org/wiki/Q7030592",
+      "title": "Wikidata: Nicrophorus americanus (Q7030592)",
+      "locator": "Entity Q7030592 labels and sitelinks for multilingual taxon names.",
+      "accessed": "2026-12-08"
+    },
+    {
+      "id": "gbif_vernacular",
+      "url": "https://api.gbif.org/v1/species/1038971/vernacularNames",
+      "title": "GBIF vernacular names: Nicrophorus americanus",
+      "locator": "Vernacular names endpoint for taxon key 1038971.",
+      "accessed": "2026-12-08"
+    }
+  ],
+  "review": {
+    "status": "catalog_checked",
+    "catalog": {
+      "checked": "2026-12-08",
+      "method": "GBIF accepted taxon key plus sourced display names from Wikidata labels and/or GBIF vernacular names; languages without a sourced common name use the accepted scientific name.",
+      "identity": {
+        "source_ids": [
+          "gbif"
+        ],
+        "accepted_name": "Nicrophorus americanus",
+        "locator": "GBIF 1038971 ACCEPTED"
+      },
+      "names": {
+        "zh": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced zh common name; display accepted scientific name"
+        },
+        "en": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular eng source: The IUCN Red List of Threatened Species"
+        },
+        "fr": {
+          "basis": "source_vernacular",
+          "source_ids": [
+            "gbif_vernacular"
+          ],
+          "locator": "GBIF vernacular fra source: The IUCN Red List of Threatened Species"
+        },
+        "es": {
+          "basis": "source_alias",
+          "source_ids": [
+            "wikidata"
+          ],
+          "locator": "Q7030592 alias es"
+        },
+        "ja": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ja common name; display accepted scientific name"
+        },
+        "ko": {
+          "basis": "scientific_name",
+          "source_ids": [],
+          "locator": "no sourced ko common name; display accepted scientific name"
+        }
+      }
+    }
+  },
+  "provenance": {
+    "license": "CC0-1.0",
+    "contributor": "EarthOnline maintainers (catalog-tier missing-entry backfill from private program usage + public name registries)"
+  }
+}

@@ -7652,6 +7652,21 @@
       ]
     },
     {
+      "id": "bombus_impatiens",
+      "path": "resources/bombus_impatiens.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "temperate_forest",
+        "grassland",
+        "shrubland"
+      ],
+      "ecological_roles": [
+        "consumer"
+      ]
+    },
+    {
       "id": "bombus_terrestris",
       "path": "resources/bombus_terrestris.json",
       "domains": [
@@ -15057,6 +15072,20 @@
       ]
     },
     {
+      "id": "clupea_pallasii",
+      "path": "resources/clupea_pallasii.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "open_ocean",
+        "coastal_intertidal"
+      ],
+      "ecological_roles": [
+        "consumer"
+      ]
+    },
+    {
       "id": "clynotis_barresi",
       "path": "resources/clynotis_barresi.json",
       "domains": [
@@ -16789,6 +16818,20 @@
       ],
       "ecosystems": [
         "coastal_intertidal"
+      ],
+      "ecological_roles": [
+        "consumer"
+      ]
+    },
+    {
+      "id": "crassostrea_virginica",
+      "path": "resources/crassostrea_virginica.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "coastal_intertidal",
+        "wetland"
       ],
       "ecological_roles": [
         "consumer"
@@ -22005,6 +22048,19 @@
       ]
     },
     {
+      "id": "emiliania_huxleyi",
+      "path": "resources/emiliania_huxleyi.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "open_ocean"
+      ],
+      "ecological_roles": [
+        "producer"
+      ]
+    },
+    {
       "id": "empetrum_nigrum",
       "path": "resources/empetrum_nigrum.json",
       "domains": [
@@ -26011,6 +26067,21 @@
       "ecosystems": [
         "coastal_intertidal",
         "coral_reef"
+      ],
+      "ecological_roles": [
+        "producer"
+      ]
+    },
+    {
+      "id": "fragaria_virginiana",
+      "path": "resources/fragaria_virginiana.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "temperate_forest",
+        "grassland",
+        "wetland"
       ],
       "ecological_roles": [
         "producer"
@@ -43982,6 +44053,19 @@
       ]
     },
     {
+      "id": "mytilus_californianus",
+      "path": "resources/mytilus_californianus.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "coastal_intertidal"
+      ],
+      "ecological_roles": [
+        "consumer"
+      ]
+    },
+    {
       "id": "mytilus_edulis",
       "path": "resources/mytilus_edulis.json",
       "domains": [
@@ -45003,6 +45087,21 @@
       ]
     },
     {
+      "id": "nicrophorus_americanus",
+      "path": "resources/nicrophorus_americanus.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "temperate_forest",
+        "grassland",
+        "boreal_forest"
+      ],
+      "ecological_roles": [
+        "decomposer"
+      ]
+    },
+    {
       "id": "nienburgia_andersoniana",
       "path": "resources/nienburgia_andersoniana.json",
       "domains": [
@@ -45606,6 +45705,20 @@
       ],
       "ecological_roles": [
         "producer"
+      ]
+    },
+    {
+      "id": "ochotona_princeps",
+      "path": "resources/ochotona_princeps.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "tundra",
+        "boreal_forest"
+      ],
+      "ecological_roles": [
+        "consumer"
       ]
     },
     {
@@ -58242,6 +58355,19 @@
       ]
     },
     {
+      "id": "riftia_pachyptila",
+      "path": "resources/riftia_pachyptila.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "deep_sea"
+      ],
+      "ecological_roles": [
+        "consumer"
+      ]
+    },
+    {
       "id": "rimicaris_exoculata",
       "path": "resources/rimicaris_exoculata.json",
       "domains": [
@@ -58856,6 +58982,20 @@
         "temperate_forest",
         "grassland",
         "shrubland"
+      ],
+      "ecological_roles": [
+        "consumer"
+      ]
+    },
+    {
+      "id": "salvelinus_fontinalis",
+      "path": "resources/salvelinus_fontinalis.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "river_stream",
+        "lake_pond"
       ],
       "ecological_roles": [
         "consumer"
@@ -60723,6 +60863,20 @@
       ]
     },
     {
+      "id": "sebastes_melanops",
+      "path": "resources/sebastes_melanops.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "temperate_kelp_forest",
+        "coastal_intertidal"
+      ],
+      "ecological_roles": [
+        "consumer"
+      ]
+    },
+    {
       "id": "sebastes_ruberrimus",
       "path": "resources/sebastes_ruberrimus.json",
       "domains": [
@@ -61208,6 +61362,20 @@
       ],
       "ecological_roles": [
         "consumer"
+      ]
+    },
+    {
+      "id": "silene_acaulis",
+      "path": "resources/silene_acaulis.json",
+      "domains": [
+        "biosphere"
+      ],
+      "ecosystems": [
+        "tundra",
+        "snow_ice"
+      ],
+      "ecological_roles": [
+        "producer"
       ]
     },
     {
